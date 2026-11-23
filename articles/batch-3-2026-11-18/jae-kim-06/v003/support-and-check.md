@@ -1,0 +1,17 @@
+# Support and Check — Jae Kim, MD Facial Plastic Surgery, Prompt 06, v003
+
+**Status** Ready for Review locally. Assessed November 23, 2026. [Article](article.md) · [v002 source evidence and original assessment](../v002/support-and-check.md).
+
+**Production inputs** Same governing requirements as agent version `9bbe5b41865c81d32d895519ccab425c24385db4`. Revised the v002 text in response to Vikas’s instruction to tighten repeated points and keep the distinctive examples. The assignment context remains “Help the reader choose between Botox and filler for a specific concern. Use examples that show how the cause of a line, hollow, or change in contour affects which treatment makes sense.” The prior record identifies the dossier and retains its restricted provenance and the public claim support used for this revision.
+
+**Assignment** [Peter’s original email](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Numbered follow-up](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied reference](https://www.healthline.com/health/dermal-fillers).
+
+## Final Assessment
+
+- **Editorial, assignment, and practice checks passed.** The v002 opening made the movement-versus-volume distinction twice. The revision states it once and consolidates the expression lines, resting crease, and combination sections. The chin example still distinguishes dimpling during movement from the desire for more forward contour. It keeps the off-label qualification. The cheek example still shows why a clinician assesses the structure above a fold. YAB’s approach to forehead lines and its two clinician profiles keep the explanation specific to the practice. The exact assigned title and Fairfax consultation path are intact. Reviewed the body and FAQ for coherence after the cuts and checked that the remaining examples answer the revised assignment.
+- **Factual support passed.** Rechecked the shortened mechanism and resting-crease wording against the Botox label, practice expression-line article, and support for lines visible at rest. Rechecked that the filler discussion preserves treatment-site limits and retains the off-label and combination caveats. The duration, rare vascular risk, and urgent filler symptoms remain in the article. [Botox label](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?lang=en&setid=485d9b71-6881-42c5-a620-a4360c7192ab) · [FDA filler guidance](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers) · [YAB service descriptions](https://www.jaekimmd.com/non-surgical-procedures#injectables).
+- **Length and readability passed.** 912 main-body words, down from 1,122 in v002, excluding headings and FAQ. 21 of 22 main prose paragraphs have one or two sentences. The shorter article retains the examples, practice details, and qualifications needed for the answer. Reviewed sentences for plain language and proofread the exact final version.
+- **Local presentation passed.** Four internal and two external links retain their v002 destinations. The full local render shows the title first, visible links and emphasis, and 3 FAQ questions after the phone-based consultation invitation. The local render uses Arial, a 12-point body, and the template’s heading sizes. Customer Doc and review-index checks belong to delivery.
+- **Open items.** Required client facts are resolved for this local comparison.
+
+Article SHA-256 `ffa2bee20a41fdd90e7dccaa0a2024a95f3efb0dc9967ae24ba4c0282661bc9a`.

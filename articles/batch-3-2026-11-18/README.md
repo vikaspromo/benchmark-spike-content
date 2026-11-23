@@ -37,9 +37,9 @@ These local v001 drafts are **Ready for Review**. The surgical articles each hav
 
 ## Revised assignment candidates
 
-Prompts 06 and 08 were drafted independently from revised assignment briefs using the same agent version as the originals, `9bbe5b41865c81d32d895519ccab425c24385db4`. Both v002 candidates are **Ready for Review** locally. The v001 links above remain available for comparison.
+Prompts 06 and 08 were drafted independently from revised assignment briefs using the same agent version as the originals, `9bbe5b41865c81d32d895519ccab425c24385db4`. V003 trims repeated explanations from v002 and keeps the examples that distinguish the articles. Both versions are **Ready for Review** locally. The v001 links above remain available for comparison.
 
-| Prompt | Revised reader question | Local v002 |
-|---|---|---|
-| 06 | Which injectable fits the cause of a specific concern? | [Article](jae-kim-06/v002/article.md) · [Checks](jae-kim-06/v002/support-and-check.md) |
-| 08 | How much visible change is realistic without surgery, and what does maintenance involve? | [Article](jae-kim-08/v002/article.md) · [Checks](jae-kim-08/v002/support-and-check.md) |
+| Prompt | Revised reader question | Local v002 | Local v003 |
+|---|---|---|---|
+| 06 | Which injectable fits the cause of a specific concern? | [Article](jae-kim-06/v002/article.md) · [Checks](jae-kim-06/v002/support-and-check.md) | [Article](jae-kim-06/v003/article.md) · [Checks](jae-kim-06/v003/support-and-check.md) |
+| 08 | How much visible change is realistic without surgery, and what does maintenance involve? | [Article](jae-kim-08/v002/article.md) · [Checks](jae-kim-08/v002/support-and-check.md) | [Article](jae-kim-08/v003/article.md) · [Checks](jae-kim-08/v003/support-and-check.md) |
