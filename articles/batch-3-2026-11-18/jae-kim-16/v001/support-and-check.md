@@ -2,7 +2,7 @@
 
 **Status** Ready for Review. Assessed November 23, 2026. [Article](article.md).
 
-**Assignment** Facelift Cost in Great Falls, VA: How Much Should You Expect to Pay for Facial Rejuvenation Surgery and Neck Lift Procedures? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/face-lift). The assignment requires 600 main-article words.
+**Assignment** Facelift Cost in Great Falls, VA: How Much Should You Expect to Pay for Facial Rejuvenation Surgery and Neck Lift Procedures? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/face-lift). See the [batch assignment scope](../../README.md) for Vikas’s clarification about the source email’s length labels.
 
 **Production inputs** Agent version `9bbe5b41865c81d32d895519ccab425c24385db4` and the operator's drafting handoff for prompts 05–17. Read Peter's November 18 Jae Kim dossier on November 23 before outlining, using [the restricted Dossiers index, row 3](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=453700240#gid=453700240). The batch used one drafting chat with article-specific research and checks. Drafts 01–04 served as batch records and were outside drafting scope.
 
@@ -16,7 +16,7 @@
 ## Final Assessment
 
 - **Assignment and editorial checks passed.** The article answers the budget question in its opening and explains why adding the standalone neck rate would misstate the combined starting rate. The price checklist gives the reader a way to compare equivalent quotes.
-- **Length and readability.** 600 words before the FAQ, excluding the title and all headings. Meets the assigned 600 words. 15 of 16 prose paragraphs contain one or two sentences (94%). Paragraph breaks follow changes in subject, examples, or qualifications. Technical terms are explained in context; no numerical reading-grade estimate was used.
+- **Length and readability.** 600 words before the FAQ, excluding the title and all headings. 15 of 16 prose paragraphs contain one or two sentences (94%). Paragraph breaks follow changes in subject, examples, or qualifications. Technical terms are explained in context; no numerical reading-grade estimate was used.
 - **Links and presentation passed.** Four internal content links, one consultation link, 2 external source links, and 3 FAQ questions after the call to action. Checked the exact title as the first visible element, heading hierarchy, links, and FAQ in a local HTML render with Arial and the article template's heading sizes and 12-point body.
 - **Source limits and open items.** The published fees establish a starting budget. Facility and anesthesia amounts, add-ons, and the final total depend on a written estimate. No required client fact is pending for this draft. This assessment covers the local article; a customer Doc, sharing, and review-index delivery are outside this pass.
 

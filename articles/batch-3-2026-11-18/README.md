@@ -1,5 +1,7 @@
 # Batch 3 — Jae Kim, MD Facial Plastic Surgery
 
+**Assignment scope for email review.** Vikas confirmed on November 23, 2026, that the 600-word labels in Peter’s November 18 brief and November 20 keyword follow-up were for other writers. They do not apply to this batch, including prompts 11–17. The initial checks treated those labels as a requirement in error. Use Peter’s emails for topics, target keywords, geographic targets and reference URLs. Check the approved assignment and operator clarifications before treating an instruction in a source email as a requirement for our drafts. Apply the batch’s approved [body word-count guidance](../../docs/writing-standards.md#body-word-count).
+
 Four articles from [Peter's original assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623), dated November 18, 2026. Vikas selected the full private comparison set as the Batch 3 replacement. All four v002 articles are **Ready for Review**. Production used agent version `28437b53fc10181817a1e5c91dbd026abfe97360` and the authorized dossier-assisted comparison instructions.
 
 [Article folder](https://drive.google.com/drive/folders/1POP8G5IcjUGecNC7RRjInm8oxggoJwdQ) · [Review index, rows 2–5](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282)
@@ -17,7 +19,7 @@ Original v001 records are preserved. [Prompt 01](jae-kim-01/v001/support-and-che
 
 ## Prompts 05–17
 
-These local v001 drafts are **Ready for Review**. The surgical articles each have 600 main-article words, measured before the FAQ and excluding headings. The assigned titles come from [Peter’s numbered follow-up](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3), with topic references from [his original assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623). Prompt 12 uses the follow-up wording. The rows below give the articles and their checks for this drafting pass.
+These local v001 drafts are **Ready for Review**. The assigned titles come from [Peter’s numbered follow-up](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3), with topic references from [his original assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623). Prompt 12 uses the follow-up wording. The rows below give the articles and their checks for this drafting pass.
 
 | Prompt | Article title | Main words | Local v001 |
 |---|---|---:|---|

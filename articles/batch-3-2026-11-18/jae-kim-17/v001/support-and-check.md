@@ -2,7 +2,7 @@
 
 **Status** Ready for Review. Assessed November 23, 2026. [Article](article.md).
 
-**Assignment** Best Revision Blepharoplasty Surgeon Near Tysons, VA: What Are Your Options for Correcting Eyelid Asymmetry, Scarring, or Previous Surgical Complications? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/blepharoplasty). The assignment requires 600 main-article words.
+**Assignment** Best Revision Blepharoplasty Surgeon Near Tysons, VA: What Are Your Options for Correcting Eyelid Asymmetry, Scarring, or Previous Surgical Complications? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/blepharoplasty). See the [batch assignment scope](../../README.md) for Vikas’s clarification about the source email’s length labels.
 
 **Production inputs** Agent version `9bbe5b41865c81d32d895519ccab425c24385db4` and the operator's drafting handoff for prompts 05–17. Read Peter's November 18 Jae Kim dossier on November 23 before outlining, using [the restricted Dossiers index, row 3](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=453700240#gid=453700240). The batch used one drafting chat with article-specific research and checks. Drafts 01–04 served as batch records and were outside drafting scope.
 
@@ -16,7 +16,7 @@
 ## Final Assessment
 
 - **Assignment and editorial checks passed.** The lead and best-fit guidance prioritize what the surgeon would address first. The repair-by-problem section explains how appearance, existing tissue, and eye closure affect that decision.
-- **Length and readability.** 600 words before the FAQ, excluding the title and all headings. Meets the assigned 600 words. 14 of 14 prose paragraphs contain one or two sentences (100%). Paragraph breaks follow changes in subject, examples, or qualifications. Technical terms are explained in context; no numerical reading-grade estimate was used.
+- **Length and readability.** 600 words before the FAQ, excluding the title and all headings. 14 of 14 prose paragraphs contain one or two sentences (100%). Paragraph breaks follow changes in subject, examples, or qualifications. Technical terms are explained in context; no numerical reading-grade estimate was used.
 - **Links and presentation passed.** Four internal content links, one consultation link, 1 external source link, and 3 FAQ questions after the call to action. Checked the exact title as the first visible element, heading hierarchy, links, and FAQ in a local HTML render with Arial and the article template's heading sizes and 12-point body.
 - **Source limits and open items.** Lower-lid repair options are general education. The local practice assesses such cases individually. No claim of a local ranking. No required client fact is pending for this draft. This assessment covers the local article; a customer Doc, sharing, and review-index delivery are outside this pass.
 
