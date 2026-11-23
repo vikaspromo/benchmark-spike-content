@@ -1,6 +1,6 @@
 # Support and Check — Jae Kim, MD Facial Plastic Surgery, Prompt 06, v003
 
-**Status** Ready for Review locally. Assessed November 23, 2026. [Article](article.md) · [v002 source evidence and original assessment](../v002/support-and-check.md).
+**Status** Ready for Review. Assessed November 23, 2026. [Article](article.md) · [v002 source evidence and original assessment](../v002/support-and-check.md).
 
 **Production inputs** Same governing requirements as agent version `9bbe5b41865c81d32d895519ccab425c24385db4`. Revised the v002 text in response to Vikas’s instruction to tighten repeated points and keep the distinctive examples. The assignment context remains “Help the reader choose between Botox and filler for a specific concern. Use examples that show how the cause of a line, hollow, or change in contour affects which treatment makes sense.” The prior record identifies the dossier and retains its restricted provenance and the public claim support used for this revision.
 
@@ -15,3 +15,7 @@
 - **Open items.** Required client facts are resolved for this local comparison.
 
 Article SHA-256 `ffa2bee20a41fdd90e7dccaa0a2024a95f3efb0dc9967ae24ba4c0282661bc9a`.
+
+## Shared Review
+
+Added v003 to Batch 3 on November 23, 2026. [Google Doc](https://docs.google.com/document/d/1FbmIuFipFMhReyGr9XT1XgQXHdZzfqkZFcw50JaiZRM/edit?usp=drivesdk) · [Review index, row 7](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A7:E7). Read back the title-first pageless Doc and matched 38 paragraphs and 6 hyperlinks to the assessed Markdown. Verified 2 native list items. Verified the 12-point body, heading hierarchy, bold emphasis, and FAQ placement. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing notifications were disabled. The review index has the article title and link, prompt number, client, batch, and agent version. Editorial acceptance is pending.

@@ -1,6 +1,6 @@
 # Jae Kim, MD Facial Plastic Surgery · Prompt 15 · v001
 
-**Status** Ready for Review as a local draft. Assessed November 23, 2026. [Article](article.md).
+**Status** Ready for Review. Assessed November 23, 2026. [Article](article.md).
 
 **Assignment** Best Rhinoplasty Surgeon in Ashburn, VA: How Do You Choose an Experienced Facial Plastic Surgeon for Natural-Looking Nose Surgery? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/rhinoplasty). The assignment requires 600 main-article words.
 
@@ -21,3 +21,7 @@
 - **Source limits and open items.** The practice's procedure scope is verified for first-time surgery. The assigned search title does not establish a local ranking. No required client fact is pending for this draft. This assessment covers the local article; a customer Doc, sharing, and review-index delivery are outside this pass.
 
 Article SHA-256 `f767845cb1bf46f33d6a3595745df497def8587b63584b6f38ae166fb93c6a6a`.
+
+## Shared Review
+
+Added v001 to Batch 3 on November 23, 2026. [Google Doc](https://docs.google.com/document/d/1lng7nmL0LpnC8RmKiaLmeyUyBvPD5fO46Goy0aSPN-E/edit?usp=drivesdk) · [Review index, row 16](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A16:E16). Read back the title-first pageless Doc and matched 29 paragraphs and 6 hyperlinks to the assessed Markdown. Verified the 12-point body, heading hierarchy, bold emphasis, and FAQ placement. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing notifications were disabled. The review index has the article title and link, prompt number, client, batch, and agent version. Editorial acceptance is pending.

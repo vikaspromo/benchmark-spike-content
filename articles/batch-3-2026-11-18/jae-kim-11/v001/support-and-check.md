@@ -1,6 +1,6 @@
 # Jae Kim, MD Facial Plastic Surgery · Prompt 11 · v001
 
-**Status** Ready for Review as a local draft. Assessed November 23, 2026. [Article](article.md).
+**Status** Ready for Review. Assessed November 23, 2026. [Article](article.md).
 
 **Assignment** Best Eyelid Surgery in McLean, VA: How Can Upper and Lower Blepharoplasty Restore a More Youthful Appearance? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/blepharoplasty). The assignment requires 600 main-article words.
 
@@ -21,3 +21,7 @@
 - **Source limits and open items.** The H1 retains the assigned search phrasing. The body gives clinician-selection criteria without making a local ranking claim. No required client fact is pending for this draft. This assessment covers the local article; a customer Doc, sharing, and review-index delivery are outside this pass.
 
 Article SHA-256 `952856b5991a3c23d85968e9a042260adaf5c9ece5ee0fae75309bca404312b7`.
+
+## Shared Review
+
+Added v001 to Batch 3 on November 23, 2026. [Google Doc](https://docs.google.com/document/d/18VChsk23mGAjYDlXzTCOYnUCaR_IAdi7HrmupUjKrxA/edit?usp=drivesdk) · [Review index, row 12](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A12:E12). Read back the title-first pageless Doc and matched 32 paragraphs and 6 hyperlinks to the assessed Markdown. Verified the 12-point body, heading hierarchy, bold emphasis, and FAQ placement. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing notifications were disabled. The review index has the article title and link, prompt number, client, batch, and agent version. Editorial acceptance is pending.

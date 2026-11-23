@@ -1,6 +1,6 @@
 # Jae Kim, MD Facial Plastic Surgery · Prompt 10 · v001
 
-**Status** Ready for Review as a local draft. Assessed November 23, 2026. [Article](article.md).
+**Status** Ready for Review. Assessed November 23, 2026. [Article](article.md).
 
 **Assignment** Cheek and Jawline Fillers in Fairfax, VA: How Can Injectable Facial Contouring Improve Definition and Symmetry? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/cheek-fillers). The Fairfax list has no 600-word instruction.
 
@@ -21,3 +21,7 @@
 - **Source limits and open items.** Product, volume, and placement depend on the person's anatomy and goals. No formula for making both sides identical is implied. No required client fact is pending for this draft. This assessment covers the local article; a customer Doc, sharing, and review-index delivery are outside this pass.
 
 Article SHA-256 `4a1e0cdf03d4658ee83219bbabe50f84b54950a26615a48ce3521f46fb38e592`.
+
+## Shared Review
+
+Added v001 to Batch 3 on November 23, 2026. [Google Doc](https://docs.google.com/document/d/1CLiipE9-oyPw9n7fjyC4CuFKPGSCyogRkb49UYwYMUE/edit?usp=drivesdk) · [Review index, row 11](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A11:E11). Read back the title-first pageless Doc and matched 36 paragraphs and 6 hyperlinks to the assessed Markdown. Verified the 12-point body, heading hierarchy, bold emphasis, and FAQ placement. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing notifications were disabled. The review index has the article title and link, prompt number, client, batch, and agent version. Editorial acceptance is pending.

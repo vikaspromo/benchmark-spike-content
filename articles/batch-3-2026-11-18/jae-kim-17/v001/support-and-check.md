@@ -1,6 +1,6 @@
 # Jae Kim, MD Facial Plastic Surgery · Prompt 17 · v001
 
-**Status** Ready for Review as a local draft. Assessed November 23, 2026. [Article](article.md).
+**Status** Ready for Review. Assessed November 23, 2026. [Article](article.md).
 
 **Assignment** Best Revision Blepharoplasty Surgeon Near Tysons, VA: What Are Your Options for Correcting Eyelid Asymmetry, Scarring, or Previous Surgical Complications? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/blepharoplasty). The assignment requires 600 main-article words.
 
@@ -21,3 +21,7 @@
 - **Source limits and open items.** Lower-lid repair options are general education. The local practice assesses such cases individually. No claim of a local ranking. No required client fact is pending for this draft. This assessment covers the local article; a customer Doc, sharing, and review-index delivery are outside this pass.
 
 Article SHA-256 `d628d11760b0f1b782a8d21158313509c9377d00764f7ef7904fb054a1e3e9fe`.
+
+## Shared Review
+
+Added v001 to Batch 3 on November 23, 2026. [Google Doc](https://docs.google.com/document/d/1wNzvVPwGiqL_ugsCOx-iL_pjEGIiIUzVD-fd8Tf9C_Q/edit?usp=drivesdk) · [Review index, row 18](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A18:E18). Read back the title-first pageless Doc and matched 28 paragraphs and 6 hyperlinks to the assessed Markdown. Verified 3 native list items. Verified the 12-point body, heading hierarchy, bold emphasis, and FAQ placement. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing notifications were disabled. The review index has the article title and link, prompt number, client, batch, and agent version. Editorial acceptance is pending.

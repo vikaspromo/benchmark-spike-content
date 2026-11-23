@@ -43,3 +43,7 @@ Prompts 06 and 08 were drafted independently from revised assignment briefs usin
 |---|---|---|---|
 | 06 | Which injectable fits the cause of a specific concern? | [Article](jae-kim-06/v002/article.md) · [Checks](jae-kim-06/v002/support-and-check.md) | [Article](jae-kim-06/v003/article.md) · [Checks](jae-kim-06/v003/support-and-check.md) |
 | 08 | How much visible change is realistic without surgery, and what does maintenance involve? | [Article](jae-kim-08/v002/article.md) · [Checks](jae-kim-08/v002/support-and-check.md) | [Article](jae-kim-08/v003/article.md) · [Checks](jae-kim-08/v003/support-and-check.md) |
+
+## Shared review for prompts 05–17
+
+Delivered the 13 articles for review on November 23, 2026. [Review index, rows 6–18](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A6:E18) links v003 for prompts 06 and 08 and v001 for the other eleven. The selected support-and-check records link the exact Google Docs and document the delivery checks. Alex and Peter have Commenter access.

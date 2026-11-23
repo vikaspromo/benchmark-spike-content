@@ -1,6 +1,6 @@
 # Jae Kim, MD Facial Plastic Surgery · Prompt 05 · v001
 
-**Status** Ready for Review as a local draft. Assessed November 23, 2026. [Article](article.md).
+**Status** Ready for Review. Assessed November 23, 2026. [Article](article.md).
 
 **Assignment** Laser Skin Resurfacing in Fairfax, VA: Which Treatments Are Best for Fine Lines, Sun Damage, and Uneven Skin Texture? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/beauty-skin-care/laser-skin-resurfacing). The Fairfax list has no 600-word instruction.
 
@@ -21,3 +21,7 @@
 - **Source limits and open items.** An individual treatment depth, session count, and recovery plan depend on the consultation. No required client fact is pending for this draft. This assessment covers the local article; a customer Doc, sharing, and review-index delivery are outside this pass.
 
 Article SHA-256 `c17339d04b3c66b2eb27f1ec5603705413c4993f4fd61256a5feb0eb4d239f43`.
+
+## Shared Review
+
+Added v001 to Batch 3 on November 23, 2026. [Google Doc](https://docs.google.com/document/d/14rYLXo3m5ApW2qfat6Q7P3RJobp0_Z85xjuXt8hq3wc/edit?usp=drivesdk) · [Review index, row 6](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A6:E6). Read back the title-first pageless Doc and matched 37 paragraphs and 6 hyperlinks to the assessed Markdown. Verified the 12-point body, heading hierarchy, bold emphasis, and FAQ placement. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing notifications were disabled. The review index has the article title and link, prompt number, client, batch, and agent version. Editorial acceptance is pending.

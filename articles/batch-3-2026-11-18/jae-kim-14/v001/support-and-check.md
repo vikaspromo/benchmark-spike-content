@@ -1,6 +1,6 @@
 # Jae Kim, MD Facial Plastic Surgery · Prompt 14 · v001
 
-**Status** Ready for Review as a local draft. Assessed November 23, 2026. [Article](article.md).
+**Status** Ready for Review. Assessed November 23, 2026. [Article](article.md).
 
 **Assignment** Eyelid Surgery Cost in Reston, VA: How Much Does Upper and Lower Blepharoplasty Cost, and What Determines Pricing? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/upper-blepharoplasty). The assignment requires 600 main-article words.
 
@@ -21,3 +21,7 @@
 - **Source limits and open items.** The local starting fees and consultation conditions are verified. A combined procedure quote, exam charge, and any specific insurer's coverage would require case-specific confirmation. No required client fact is pending for this draft. This assessment covers the local article; a customer Doc, sharing, and review-index delivery are outside this pass.
 
 Article SHA-256 `146f052d709d337edbcbb533aaa2a7306340a3ebfa9989b8c9ec14b579b7a129`.
+
+## Shared Review
+
+Added v001 to Batch 3 on November 23, 2026. [Google Doc](https://docs.google.com/document/d/1V1S325WGriYX80-qQw0IafryWXaHdjECNCs8CO0-RvA/edit?usp=drivesdk) · [Review index, row 15](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A15:E15). Read back the title-first pageless Doc and matched 33 paragraphs and 6 hyperlinks to the assessed Markdown. Verified the 12-point body, heading hierarchy, bold emphasis, and FAQ placement. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing notifications were disabled. The review index has the article title and link, prompt number, client, batch, and agent version. Editorial acceptance is pending.

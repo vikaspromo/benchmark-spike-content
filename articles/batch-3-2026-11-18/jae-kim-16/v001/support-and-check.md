@@ -1,6 +1,6 @@
 # Jae Kim, MD Facial Plastic Surgery · Prompt 16 · v001
 
-**Status** Ready for Review as a local draft. Assessed November 23, 2026. [Article](article.md).
+**Status** Ready for Review. Assessed November 23, 2026. [Article](article.md).
 
 **Assignment** Facelift Cost in Great Falls, VA: How Much Should You Expect to Pay for Facial Rejuvenation Surgery and Neck Lift Procedures? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/face-lift). The assignment requires 600 main-article words.
 
@@ -21,3 +21,7 @@
 - **Source limits and open items.** The published fees establish a starting budget. Facility and anesthesia amounts, add-ons, and the final total depend on a written estimate. No required client fact is pending for this draft. This assessment covers the local article; a customer Doc, sharing, and review-index delivery are outside this pass.
 
 Article SHA-256 `e021b9fac881ad48d0bca935e03e87172c711b4f4ab00527521f02511df7d693`.
+
+## Shared Review
+
+Added v001 to Batch 3 on November 23, 2026. [Google Doc](https://docs.google.com/document/d/10kFWHeR98Oq-zv26mO2Z9O3FKAmLA1KCIEjuBx4dhPA/edit?usp=drivesdk) · [Review index, row 17](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A17:E17). Read back the title-first pageless Doc and matched 31 paragraphs and 7 hyperlinks to the assessed Markdown. Verified 4 native list items. Verified the 12-point body, heading hierarchy, bold emphasis, and FAQ placement. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing notifications were disabled. The review index has the article title and link, prompt number, client, batch, and agent version. Editorial acceptance is pending.

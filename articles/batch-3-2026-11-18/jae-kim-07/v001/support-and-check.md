@@ -1,6 +1,6 @@
 # Jae Kim, MD Facial Plastic Surgery · Prompt 07 · v001
 
-**Status** Ready for Review as a local draft. Assessed November 23, 2026. [Article](article.md).
+**Status** Ready for Review. Assessed November 23, 2026. [Article](article.md).
 
 **Assignment** Best Injectable Consultation in Fairfax, VA: What Should You Expect During Your First Botox or Filler Appointment? [Original assignment and reference list](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623) · [Follow-up numbering and keywords](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3) · [Supplied Healthline reference](https://www.healthline.com/health/botox). The Fairfax list has no 600-word instruction.
 
@@ -21,3 +21,7 @@
 - **Source limits and open items.** The published waiver applies when treatment actually occurs. The exact clinician, product, and whether treatment can take place at a particular appointment depend on scheduling and evaluation. No required client fact is pending for this draft. This assessment covers the local article; a customer Doc, sharing, and review-index delivery are outside this pass.
 
 Article SHA-256 `19e617894816e8c7960009ec38ca7f7c61c8e66631faf9f5ca3ee9233c388477`.
+
+## Shared Review
+
+Added v001 to Batch 3 on November 23, 2026. [Google Doc](https://docs.google.com/document/d/1UIWy_QByEYpjNRptL3-QJGed1ZVlhj-omsEI101iUH0/edit?usp=drivesdk) · [Review index, row 8](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A8:E8). Read back the title-first pageless Doc and matched 36 paragraphs and 7 hyperlinks to the assessed Markdown. Verified the 12-point body, heading hierarchy, bold emphasis, and FAQ placement. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing notifications were disabled. The review index has the article title and link, prompt number, client, batch, and agent version. Editorial acceptance is pending.
