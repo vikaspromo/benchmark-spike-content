@@ -34,3 +34,12 @@ These local v001 drafts are **Ready for Review**. The surgical articles each hav
 | 15 | Best Rhinoplasty Surgeon in Ashburn, VA: How Do You Choose an Experienced Facial Plastic Surgeon for Natural-Looking Nose Surgery? | 600 | [Article](jae-kim-15/v001/article.md) · [Checks](jae-kim-15/v001/support-and-check.md) |
 | 16 | Facelift Cost in Great Falls, VA: How Much Should You Expect to Pay for Facial Rejuvenation Surgery and Neck Lift Procedures? | 600 | [Article](jae-kim-16/v001/article.md) · [Checks](jae-kim-16/v001/support-and-check.md) |
 | 17 | Best Revision Blepharoplasty Surgeon Near Tysons, VA: What Are Your Options for Correcting Eyelid Asymmetry, Scarring, or Previous Surgical Complications? | 600 | [Article](jae-kim-17/v001/article.md) · [Checks](jae-kim-17/v001/support-and-check.md) |
+
+## Revised assignment candidates
+
+Prompts 06 and 08 were drafted independently from revised assignment briefs using the same agent version as the originals, `9bbe5b41865c81d32d895519ccab425c24385db4`. Both v002 candidates are **Ready for Review** locally. The v001 links above remain available for comparison.
+
+| Prompt | Revised reader question | Local v002 |
+|---|---|---|
+| 06 | Which injectable fits the cause of a specific concern? | [Article](jae-kim-06/v002/article.md) · [Checks](jae-kim-06/v002/support-and-check.md) |
+| 08 | How much visible change is realistic without surgery, and what does maintenance involve? | [Article](jae-kim-08/v002/article.md) · [Checks](jae-kim-08/v002/support-and-check.md) |
