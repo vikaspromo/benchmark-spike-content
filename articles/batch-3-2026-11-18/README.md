@@ -14,3 +14,23 @@ Four articles from [Peter's original assignment](https://mail.google.com/mail/u/
 The existing Google Docs and spreadsheet rows were updated and verified. Alex and Peter retain Commenter access. The resolved pricing and clinician-quote threads remain in the Docs. Each article has four FAQ questions after its closing call to action.
 
 Original v001 records are preserved. [Prompt 01](jae-kim-01/v001/support-and-check.md) · [Prompt 02](jae-kim-02/v001/support-and-check.md) · [Prompt 03](jae-kim-03/v001/support-and-check.md) · [Prompt 04](jae-kim-04/v001/support-and-check.md)
+
+## Prompts 05–17
+
+These local v001 drafts are **Ready for Review**. The surgical articles each have 600 main-article words, measured before the FAQ and excluding headings. The assigned titles come from [Peter’s numbered follow-up](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1fac1125d3d1a3), with topic references from [his original assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a1ef06a570d7623). Prompt 12 uses the follow-up wording. The rows below give the articles and their checks for this drafting pass.
+
+| Prompt | Article title | Main words | Local v001 |
+|---|---|---:|---|
+| 05 | Laser Skin Resurfacing in Fairfax, VA: Which Treatments Are Best for Fine Lines, Sun Damage, and Uneven Skin Texture? | 779 | [Article](jae-kim-05/v001/article.md) · [Checks](jae-kim-05/v001/support-and-check.md) |
+| 06 | Botox vs. Dermal Fillers in Fairfax, VA: Which Injectable Treatment Is Right for Your Facial Rejuvenation Goals? | 760 | [Article](jae-kim-06/v001/article.md) · [Checks](jae-kim-06/v001/support-and-check.md) |
+| 07 | Best Injectable Consultation in Fairfax, VA: What Should You Expect During Your First Botox or Filler Appointment? | 632 | [Article](jae-kim-07/v001/article.md) · [Checks](jae-kim-07/v001/support-and-check.md) |
+| 08 | Non-Surgical Facial Rejuvenation in Fairfax, VA: Can Botox and Dermal Fillers Help You Look Younger Without Surgery? | 702 | [Article](jae-kim-08/v001/article.md) · [Checks](jae-kim-08/v001/support-and-check.md) |
+| 09 | Skin Resurfacing for Acne Scars in Fairfax, VA: Can Laser Treatments Improve Skin Texture and Collagen Production? | 756 | [Article](jae-kim-09/v001/article.md) · [Checks](jae-kim-09/v001/support-and-check.md) |
+| 10 | Cheek and Jawline Fillers in Fairfax, VA: How Can Injectable Facial Contouring Improve Definition and Symmetry? | 713 | [Article](jae-kim-10/v001/article.md) · [Checks](jae-kim-10/v001/support-and-check.md) |
+| 11 | Best Eyelid Surgery in McLean, VA: How Can Upper and Lower Blepharoplasty Restore a More Youthful Appearance? | 600 | [Article](jae-kim-11/v001/article.md) · [Checks](jae-kim-11/v001/support-and-check.md) |
+| 12 | Facelift Surgery in Vienna, VA: What Are the Benefits of a Deep Plane Facelift vs. Traditional Facelift? | 600 | [Article](jae-kim-12/v001/article.md) · [Checks](jae-kim-12/v001/support-and-check.md) |
+| 13 | Revision Eyelid Surgery in Arlington, VA: Can a Plastic Surgeon Correct Unsatisfactory Results From a Previous Blepharoplasty? | 600 | [Article](jae-kim-13/v001/article.md) · [Checks](jae-kim-13/v001/support-and-check.md) |
+| 14 | Eyelid Surgery Cost in Reston, VA: How Much Does Upper and Lower Blepharoplasty Cost, and What Determines Pricing? | 600 | [Article](jae-kim-14/v001/article.md) · [Checks](jae-kim-14/v001/support-and-check.md) |
+| 15 | Best Rhinoplasty Surgeon in Ashburn, VA: How Do You Choose an Experienced Facial Plastic Surgeon for Natural-Looking Nose Surgery? | 600 | [Article](jae-kim-15/v001/article.md) · [Checks](jae-kim-15/v001/support-and-check.md) |
+| 16 | Facelift Cost in Great Falls, VA: How Much Should You Expect to Pay for Facial Rejuvenation Surgery and Neck Lift Procedures? | 600 | [Article](jae-kim-16/v001/article.md) · [Checks](jae-kim-16/v001/support-and-check.md) |
+| 17 | Best Revision Blepharoplasty Surgeon Near Tysons, VA: What Are Your Options for Correcting Eyelid Asymmetry, Scarring, or Previous Surgical Complications? | 600 | [Article](jae-kim-17/v001/article.md) · [Checks](jae-kim-17/v001/support-and-check.md) |
