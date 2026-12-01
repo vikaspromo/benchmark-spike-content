@@ -2,21 +2,20 @@
 
 This document holds operator-requested notes and deferred ideas. Its entries do not establish requirements, authorize work, or guide current implementation decisions.
 
-## Batch 4 — December 2026 Assignments
+## Batch 4 — Remaining December 2026 Assignments
 
-[Marta's assignment email](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65) lists 64 pieces due December 20, 2026. The counts below are based on the individual prompts.
+The following 43 pieces remain from [Marta's December 20, 2026 assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65). The [DC Derm Docs articles](../articles/batch-4-2026-11-30/README.md) and [Lake Landing articles](../articles/batch-4-2026-11-30/lake-landing/README.md) have been delivered for review.
 
 | Client | SEO articles | AEO articles | Landing pages | Total |
 |---|---:|---:|---:|---:|
-| DC Derm Docs | 13 | 0 | 9 | 22 |
+| DC Derm Docs | 0 | 0 | 9 | 9 |
 | Dontage | 8 | 8 | 0 | 16 |
 | Dr. Narine / A New You Aesthetics | 18 | 0 | 0 | 18 |
-| Lake Landing Aesthetics & Wellness | 8 | 0 | 0 | 8 |
-| **Total** | **47** | **8** | **9** | **64** |
+| **Total** | **26** | **8** | **9** | **43** |
 
 Marta lists nine DC Derm Docs landing pages at 600 words each. [Peter's reply](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a2275625c04b34a) names six. Keep all nine in the batch inventory and confirm the scope of the three omitted from his reply: Dark Spots and Melasma Treatments, Ear Piercing Services, and Non-Surgical Skin Tightening.
 
-Proposed work split: group the 55 articles by client and use the existing article workflow. First compare [Peter's landing-page instructions](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a2275625c04b34a) and his [Botox service-page example](https://dc-dermdocs.com/botox-washington-dc/) with the current [Writing Standards](writing-standards.md). Use that comparison to propose a service-page output profile for review, then test it on the assigned Botox revamp and one other confirmed service page before applying it across the set.
+Use the existing article workflow for the 34 remaining articles, grouped by client. For the landing pages, compare [Peter's instructions](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a2275625c04b34a) and his [Botox service-page example](https://dc-dermdocs.com/botox-washington-dc/) with the current [Writing Standards](writing-standards.md). Use that comparison to propose a service-page output profile for review, then test it on the assigned Botox revamp and one other confirmed service page before applying it across the set.
 
 ## Dossier Fact-Checking Pilot
 
@@ -26,6 +25,4 @@ Retain the pushed `codex/dossier-pilot` branch at `92f4ce0` as the restart point
 
 ## Separate Article Overlap Checks
 
-Make a within-batch overlap check routine for every provider with multiple articles in the same batch. Compare the questions the articles answer and adjust the emphasis of overlapping articles within their assigned topics.
-
-Run a separate check for overlap between the batch articles and pages already published on that provider’s website. Identify the published page by title and link, and explain what the batch article adds. This would make the two comparisons explicit in the existing [article production flow](architecture.md#article-production-flow).
+The [article production flow](architecture.md#article-production-flow) already calls for comparing assignments with one another and checking the practice’s published pages. The deferred idea is to run those comparisons as two distinct checks for every provider with multiple articles in a batch.
