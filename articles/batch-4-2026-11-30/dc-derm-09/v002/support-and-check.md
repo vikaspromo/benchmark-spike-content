@@ -1,0 +1,11 @@
+# Support and Check — Batch 4, DC Derm Docs Prompt 09
+
+**Identity and inputs.** Article v002, SHA-256 `2f8864fbb7794c3bc2662a8b0dcb518b34d7eef30df19e92de55ab2dbdde07f0`. [Marta’s original assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65). Revised at agent version `259915b` following Vikas’s direction on Nov. 30, 2026, using [v001’s claim evidence, dossier leads, and assessment](../v001/support-and-check.md). Local review draft.
+
+**Revision.** Consolidated the scar-versus-pigment example and narrowed the article to what Dr. Pabby would assess first when acne scars and signs of aging coexist. Removed a second discussion of device depth and the tangential publication paragraph.
+
+**Evidence recheck.** The [AAD acne scars guide](https://www.aad.org/public/diseases/acne/derm-treat/scars/treatment) supports active-acne control and different choices for different scar shapes. Dr. Pabby’s published approach supports distinguishing surface concerns, movement lines, and lost volume. Kept the limits of resurfacing, pigment risk and examination of a changing spot. General examples do not claim she follows a fixed protocol.
+
+**Final checks.** 671 main-body words, excluding headings and FAQ. The shorter version retains the assigned clinician, supported practice details and the reader’s main decision. 13 of 16 main prose paragraphs have one or two sentences. Rechecked heading relevance, transitions, phone, emphasis, first service links, and the localized CTA. All four FAQs and all link destinations match v001. Inspected a local fixed-page PDF preview using Helvetica and verified each link annotation against the Markdown. Live Google Docs typography and delivery were outside this local review.
+
+**Open matters.** There is still audience overlap with the [live Pabby laser and acne-scarring article](https://dc-dermdocs.com/top-washington-dc-cosmetic-dermatologist-laser/). The new draft leads with treatment order for mixed concerns. Whether this should be a separate page remains an editorial decision. An approved example of what she addressed first could further distinguish it. Anchor the optional request at the end of “When Could One Treatment Address Both Concerns?”
