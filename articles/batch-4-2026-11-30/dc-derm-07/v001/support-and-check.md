@@ -38,3 +38,7 @@ Local search results included [Neely Dermatology](https://www.neelyderm.com/cosm
 ## Unresolved issues
 
 No required article fact is missing. The old and current public booking numbers differ as documented, and the current sources support the published choice. Optional enhancement for a later customer Doc comment at the end of the first clinician section, for Alex to source if available: “An approved example from Dr. Berzin or Dr. Pabby of what would lead them to advise against an RF tightening treatment could make the clinician distinction more concrete.” No quote, testimonial, or social post was needed for factual support.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on November 30, 2026. [Google Doc](https://docs.google.com/document/d/1YW9NeYQ_rPnerSI-cq-uZtkd3QbGSsmk6PvSigG3yV0/edit?usp=drivesdk) · [Review index, row 8](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A8:E8). Matched 37 paragraphs and 6 hyperlinks to the evaluated article. Verified the title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, and review-index entry. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing invitations were disabled. Verified the optional review comment (`doco.DL78X56wgDhud9Xo4pP8LQ`) with the quoted passage. Editorial acceptance is pending.

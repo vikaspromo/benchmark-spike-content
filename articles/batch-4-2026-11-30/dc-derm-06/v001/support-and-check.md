@@ -26,3 +26,7 @@
 | Local presentation | Pass on the draft. Inspected initial and final local Core Text renders with 12-point body text. Confirmed title-first hierarchy, heading spacing, readable text and links, bold key phrase, CTA, and FAQ. Exact customer template styling, transfer, review access, and index checks remain unperformed because no customer Doc was in scope. |
 
 **Unresolved issues** No required fact or local checklist failure. No customer acceptance has been established.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on November 30, 2026. [Google Doc](https://docs.google.com/document/d/1pUqAcWw47lr-0EtF9rncsiHM2-Nog-NSgwtBGtFTduk/edit?usp=drivesdk) · [Review index, row 7](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A7:E7). Matched 38 paragraphs and 6 hyperlinks to the evaluated article. Verified the title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, and review-index entry. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing invitations were disabled. Editorial acceptance is pending.

@@ -9,3 +9,7 @@
 **Final checks.** 779 main-body words, excluding headings and FAQ. The shorter version retains the assigned clinician, supported practice details and the reader’s main decision. 16 of 17 main prose paragraphs have one or two sentences. Rechecked heading relevance, transitions, phone, emphasis, first service links, and the localized CTA. All four FAQs and all link destinations match v001. Inspected a local fixed-page PDF preview using Helvetica and verified each link annotation against the Markdown. Live Google Docs typography and delivery were outside this local review.
 
 **Open matters.** The optional quote about what Dr. Pabby looks for in brown patches remains in the prior check record.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v002 to Batch 4 on November 30, 2026. [Google Doc](https://docs.google.com/document/d/13UnWeL2kfcw2Fp9fbNoyG4M_2Twzf21KCxGYJiONhdA/edit?usp=drivesdk) · [Review index, row 4](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A4:E4). Matched 34 paragraphs and 7 hyperlinks to the evaluated article. Verified the title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, and review-index entry. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing invitations were disabled. Verified the optional review comment (`doco.OoAq7X69rpRLiKraAIiS4A`) with the quoted passage. Editorial acceptance is pending.

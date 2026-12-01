@@ -43,3 +43,7 @@
 ## Unresolved issues
 
 No central factual gap remains in the article. The supplied Healthline URL and full text of some overlap pages were unavailable in the web tool, so those sources served as discovery inputs only. The public contact page resolved the booking-number choice. No customer question or comment is necessary to complete the local draft.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on November 30, 2026. [Google Doc](https://docs.google.com/document/d/1GEEXdwBm_LuOp-4GPJdUzGQbJoTXFDuZs0PbRD6HN_Q/edit?usp=drivesdk) · [Review index, row 2](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A2:E2). Matched 34 paragraphs and 7 hyperlinks to the evaluated article. Verified the title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, and review-index entry. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing invitations were disabled. Editorial acceptance is pending.

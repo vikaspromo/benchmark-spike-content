@@ -43,3 +43,7 @@ The closest live practice pages are the navigation-linked [Sculptra service page
 ## Unresolved issues
 
 No required fact or local content check remains open. There is no pending customer comment.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on November 30, 2026. [Google Doc](https://docs.google.com/document/d/1lvRR3KHPEY9tXTUe_KZWwkHUSG7XHJZxyE96z-VTPCg/edit?usp=drivesdk) · [Review index, row 5](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A5:E5). Matched 39 paragraphs and 7 hyperlinks to the evaluated article. Verified the title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, and review-index entry. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing invitations were disabled. Editorial acceptance is pending.

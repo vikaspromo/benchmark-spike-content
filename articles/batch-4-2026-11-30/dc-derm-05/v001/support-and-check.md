@@ -35,3 +35,7 @@
 **Unresolved required facts:** None.
 
 **Optional client detail:** The practice-specific after-hours pathway for time-sensitive symptoms was not established from the public pages. The article uses FDA patient guidance for urgent symptoms and advises confirming how to reach the office before treatment. If the coordinator advances the optional request at delivery, anchor this comment to “ask how the office handles a suspected blockage and how to reach the team.” Suggested comment for Alex: “If DC Derm Docs has a publishable number or instructions for urgent concerns after filler treatment, please confirm the details. We can include the office’s contact pathway alongside the FDA’s immediate-care guidance.”
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on November 30, 2026. [Google Doc](https://docs.google.com/document/d/1SzOP_wCoidTD-LI4gdBUv7phc8Lv61oPa5vymdBKlh0/edit?usp=drivesdk) · [Review index, row 6](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A6:E6). Matched 39 paragraphs and 7 hyperlinks to the evaluated article. Verified the title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, and review-index entry. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing invitations were disabled. Verified the optional review comment (`doco.MyC94J3VLcbeHMst7xDUyw`) with the quoted passage. Editorial acceptance is pending.

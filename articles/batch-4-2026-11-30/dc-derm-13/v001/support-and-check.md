@@ -34,3 +34,7 @@
 ## Optional information
 
 - **Current practice price.** A specific price or range from DC Derm Docs would sharpen the comparison. The districtwide answer is supported without it. Proposed comment at the paragraph beginning “DC Derm Docs does not publish a price”: “Alex, if DC Derm Docs has a current Thermage starting price or range it wants to publish, please share the treatment area, number of sessions and any separate consultation fee covered by that figure.” No marker is required for the optional detail.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on November 30, 2026. [Google Doc](https://docs.google.com/document/d/1Df4wRz99H_kdQYMQt_JcTRh4RIeAjlnHwLYNDXTGOTU/edit?usp=drivesdk) · [Review index, row 14](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A14:E14). Matched 41 paragraphs and 7 hyperlinks to the evaluated article. Verified the title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, and review-index entry. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing invitations were disabled. Verified the optional review comment (`doco.CMiBk_56Cg47nEvmwHj3Jg`) with the quoted passage. Editorial acceptance is pending.

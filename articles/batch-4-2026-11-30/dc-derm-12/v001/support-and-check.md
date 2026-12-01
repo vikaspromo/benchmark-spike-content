@@ -47,3 +47,7 @@ Sources reviewed Nov. 30, 2026. Evidence below paraphrases the identified public
 | Customer delivery and acceptance | Out of scope. No customer Doc, comments, access grants, review-index result, or acceptance was checked or created. |
 
 No required client fact remains unresolved for this angle. No optional customer comment is needed for the supported draft.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on November 30, 2026. [Google Doc](https://docs.google.com/document/d/1uhMAY7ZiBGsuafJjo6Oc2OnmB_fN3bW1NaFR9byKyZ4/edit?usp=drivesdk) · [Review index, row 13](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A13:E13). Matched 38 paragraphs and 7 hyperlinks to the evaluated article. Verified the title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, and review-index entry. Verified Vikas’s ownership and Alex and Peter’s Commenter access. Sharing invitations were disabled. Editorial acceptance is pending.
