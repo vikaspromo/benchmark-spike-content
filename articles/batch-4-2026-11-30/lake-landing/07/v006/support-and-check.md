@@ -1,0 +1,7 @@
+# Lake Landing · Batch 4 · Prompt 07 · Pricing clarification
+
+**Identity and inputs.** [Marta’s December assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65). Article v006, SHA-256 `eb3238c879faddefa6233d53d26fac60eaad5d17ed3938fa440f6a6f3301d8a4`. Agent version `9cd119cbc093a75613c97272c5b2d65baa1eba4e`. Vikas approved the pricing edits from the Lake Landing review. [Prior version and evidence](../v005/support-and-check.md).
+
+**Evidence and final checks.** Added the instruction to confirm the visit fee before selecting a time. The [Jane Medical Visit listing](https://botoxdealer.janeapp.com/#/discipline/5/treatment/5) showed $0.00 while its description listed a $200 first visit and $100 follow-up. The article retains the dated medication-only prices from NovoCare and LillyDirect and does not quote the conflicting clinic fees. Verified the exact assigned title, four FAQ entries, retained pricing figures, links, and formatting. The main article has 623 words before the FAQ, excluding headings. Inspected a rendered preview and verified the revised text, headings, links, and emphasis in the existing review Doc.
+
+**Delivery.** Ready for Review in the [existing review Doc](https://docs.google.com/document/d/1vIRvrsFBj6ytNN59HhoYh39HR7eBgNh-sOt4y-xOvFM/edit?usp=drivesdk) linked from [review index row 21](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=D21). Verified the version suffix and retained the existing review threads. No comment was added.
