@@ -1,0 +1,7 @@
+# Lake Landing · Batch 4 · Prompt 07 · Fact-check revision
+
+**Identity and inputs.** [Marta’s December assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65). Article v007, SHA-256 `a8fddae84998f7f9f7a7d9402d220bc9f05f08bfb598f1482e12d68d518d941f`. Agent version `be3221946f8406650eddaa6eb2d0bcaa2b0bc120`. Vikas approved the correction from the independent Lake Landing fact check. [Prior version and evidence](../v006/support-and-check.md).
+
+**Evidence and final checks.** Added direct links to the [Wegovy retail terms](https://www.novocare.com/eligibility/wegovy-savings-card.html) and [home-delivery terms](https://www.novocare.com/eligibility/obesity-delivery.html) next to the respective deadlines. All wording, eligibility details, and dollar figures match the prior version. Verified the exact assigned title, all four unchanged FAQ entries, links, and formatting. The main article has 623 words before the FAQ, excluding headings. Inspected a rendered preview of the revised passage and verified the text, headings, links, and emphasis in the existing review Doc.
+
+**Delivery.** Ready for Review in the [existing review Doc](https://docs.google.com/document/d/1vIRvrsFBj6ytNN59HhoYh39HR7eBgNh-sOt4y-xOvFM/edit?usp=drivesdk) linked from [review index row 21](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=D21). Verified the filename suffix and preserved the existing review threads. No comment was added.

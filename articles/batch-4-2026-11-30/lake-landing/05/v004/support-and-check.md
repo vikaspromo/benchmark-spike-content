@@ -1,0 +1,7 @@
+# Lake Landing · Batch 4 · Prompt 05 · Fact-check revision
+
+**Identity and inputs.** [Marta’s December assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65). Article v004, SHA-256 `6fabf287521fd3f4a238cf44d18922e17020a3af5719cec4452228a994fac87e`. Agent version `be3221946f8406650eddaa6eb2d0bcaa2b0bc120`. Vikas approved the correction from the independent Lake Landing fact check. [Prior version and evidence](../v003/support-and-check.md).
+
+**Evidence and final checks.** Added the coverage distinction for Original Medicare. The [Medicare coverage page](https://www.medicare.gov/coverage/yearly-wellness-visits) confirms that eligible patients have a covered yearly Wellness visit and describes a routine physical as outside that preventive benefit. Verified the exact assigned title, all four unchanged FAQ entries, links, and formatting. The main article has 892 words before the FAQ, excluding headings. Inspected a rendered preview of the revised passage and verified the text, headings, links, and emphasis in the existing review Doc.
+
+**Delivery.** Ready for Review in the [existing review Doc](https://docs.google.com/document/d/1ZZG16kkCUn6DLOzcy91zwtPSz9VBjd1jHQSd3h9yTMI/edit?usp=drivesdk) linked from [review index row 19](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=D19). Verified the filename suffix and preserved the existing review threads. No comment was added.

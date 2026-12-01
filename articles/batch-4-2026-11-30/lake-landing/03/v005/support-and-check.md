@@ -1,0 +1,7 @@
+# Lake Landing · Batch 4 · Prompt 03 · Fact-check revision
+
+**Identity and inputs.** [Marta’s December assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65). Article v005, SHA-256 `5fb19bfeb04b91c7019cda0f8bb7e665d8af4ed641d36d3e90fc333059f534fa`. Agent version `be3221946f8406650eddaa6eb2d0bcaa2b0bc120`. Vikas approved the correction from the independent Lake Landing fact check. [Prior version and evidence](../v004/support-and-check.md).
+
+**Evidence and final checks.** Clarified that combined hormonal birth control can make an FSH test unreliable for identifying menopause. [NICE guideline NG23, section 1.3.5](https://www.nice.org.uk/guidance/ng23/chapter/recommendations#identifying-perimenopause-and-menopause) advises against using the test for that purpose while taking combined estrogen and progestogen contraception. Verified the exact assigned title, all four unchanged FAQ entries, links, and formatting. The main article has 1,096 words before the FAQ, excluding headings. Inspected a rendered preview of the revised passage and verified the text, headings, links, and emphasis in the existing review Doc.
+
+**Delivery.** Ready for Review in the [existing review Doc](https://docs.google.com/document/d/1FDR8_DRMT-01LmCBqE137ycEcYYtlWebu12qCNs7GcI/edit?usp=drivesdk) linked from [review index row 17](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=D17). Verified the filename suffix and preserved the existing review threads. No comment was added.
