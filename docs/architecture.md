@@ -28,6 +28,8 @@ Review information returns to the revision work in [Deliver to Alex](#deliver-to
 
 Use the same [agent version](data-model.md#assignments-and-article-status) and shared production instructions for all new articles in a batch. Read that version's files if the checkout differs.
 
+Before individual article research begins, review the available assignments for the same client together and check the practice's related published pages. Where coverage overlaps, use what you find to give each affected article a different emphasis within its assigned topic. Record the planned emphasis and known overlap in each affected article's working brief so the agent starts research with that direction.
+
 Start each new article in a fresh agent context with those production inputs, its original assignment, applicable shared and client instructions, and relevant client feedback. Research and draft afresh without earlier article packages, research or trial critiques. Revisions use the existing article, supporting evidence and relevant feedback under [Deliver to Alex](#deliver-to-alex).
 
 Use the assignment to guide topic research, then develop the relevant practice context. Combine the findings and handle gaps under [Research and Resolve](#research-and-resolve) before outlining and drafting. Run the single evaluation and revision flow in [Evaluate and Revise](#evaluate-and-revise) before direct customer delivery under [User Design](userdesign.md#assignment-delivery-and-tracking).
@@ -65,6 +67,8 @@ Use the assignment brief and topic findings to establish the practice context th
 At the start of practice research for a new article, read the client's current [dossier](data-model.md#client-information) if Vikas supplied it or it is linked for that client in the Dossiers tab of the [review spreadsheet](userdesign.md#assignment-delivery-and-tracking). Use the assignment and topic findings to select relevant leads and turn them into practice questions. Use those questions to guide the website review and targeted searches. Continue with the usual practice research if no dossier is available or accessible. Keep nonpublic dossier details out of public search queries.
 
 Use the site's navigation and sitemap, when available, to discover likely pages for each main treatment or service in the assignment. Read relevant pages and follow links to more specific or complementary information. Search the site for important practice questions that remain unanswered. Combine relevant facts across pages; a service page, product page, clinician biography, gallery, or policy page may each supply different parts of the answer. Build on practice evidence already found during topic research.
+
+Record any material overlap that remains in the support-and-check record. Identify the related assignment by prompt number or the published page by title and link, and explain what the draft adds.
 
 Examine relevant practice information using Writing Standards' material categories to guide the search. Find useful service, clinician, educational, contact, and booking links, and investigate relevant practice claims from the brief and topic findings.
 
