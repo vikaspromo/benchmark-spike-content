@@ -4,6 +4,8 @@
 
 **Target keyword:** primary care practitioner near Bulverde and Spring Branch, TX. Opening phrase. The provider type and relevant locations identify the ongoing care search.
 
-**Introduction.** Prior emphasis: “primary care practitioner near Bulverde and Spring Branch, TX.” Candidate emphasis: “primary care practitioner near Bulverde and Spring Branch, TX.” The baseline already uses the exact phrase naturally in the final sentence and frames chronic follow-up and prevention as different needs. Checked the opening against the baseline’s source evidence and retained the exact assigned title, link destinations and complete text after the opening. The candidate is saved locally for comparison.
+**Introduction.** Prior emphasis: “primary care practitioner near Bulverde and Spring Branch, TX.” Candidate emphasis: “primary care practitioner near Bulverde and Spring Branch, TX.” The baseline already uses the exact phrase naturally in the final sentence and frames chronic follow-up and prevention as different needs. Checked the opening against the baseline’s source evidence and retained the exact assigned title, link destinations and complete text after the opening.
 
 **Presentation check.** Inspected the rendered opening for the assigned title, paragraph breaks, bold emphasis, and linked text. The main article has 1,156 words before the FAQ, excluding headings. All four FAQ entries match the baseline.
+
+**Delivery.** Ready for Review in the [review index, row 20](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A20:D20). Verified the [existing review Doc](https://docs.google.com/document/d/1y0QADbHKvIpkRj3bakt-IBD4IHTpM8ux_-eyu6y-QzQ/edit?usp=drivesdk) against this version, including text, heading structure, links, and introduction emphasis. Verified the version in the Doc filename and preserved existing comments and the review link.

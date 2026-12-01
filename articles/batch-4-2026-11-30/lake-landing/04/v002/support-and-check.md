@@ -4,6 +4,8 @@
 
 **Target keyword:** hormone replacement therapy cost near Boerne, TX. Opening phrase. The treatment, price question, and geographic target are all present.
 
-**Introduction.** Prior emphasis: “hormone replacement therapy.” Candidate emphasis: “cost of hormone replacement therapy.” Changes the bold emphasis from the treatment alone to the cost of treatment, with Boerne in the opening. Checked the opening against the baseline’s source evidence and retained the exact assigned title, link destinations and complete text after the opening. The candidate is saved locally for comparison.
+**Introduction.** Prior emphasis: “hormone replacement therapy.” Candidate emphasis: “cost of hormone replacement therapy.” Changes the bold emphasis from the treatment alone to the cost of treatment, with Boerne in the opening. Checked the opening against the baseline’s source evidence and retained the exact assigned title, link destinations and complete text after the opening.
 
 **Presentation check.** Inspected the rendered opening for the assigned title, paragraph breaks, bold emphasis, and linked text. The main article has 943 words before the FAQ, excluding headings. All four FAQ entries match the baseline.
+
+**Delivery.** Ready for Review in the [review index, row 18](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A18:D18). Verified the [existing review Doc](https://docs.google.com/document/d/1nmxrKBF4B4EPWqRFJjIbKAa9jNz2SD-eqAx-lz2_t_U/edit?usp=drivesdk) against this version, including text, heading structure, links, and introduction emphasis. Verified the version in the Doc filename and preserved existing comments and the review link.

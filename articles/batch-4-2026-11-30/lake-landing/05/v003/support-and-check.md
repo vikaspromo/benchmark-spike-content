@@ -4,6 +4,8 @@
 
 **Target keyword:** adult primary care appointments near New Braunfels, TX. Full title. The question is about which adult visit to book, and the practice evidence identifies a physician assistant.
 
-**Introduction.** Prior emphasis: “adult primary care.” Candidate emphasis: “adult primary care appointment.” Makes choosing an appointment the emphasis and uses the confirmed Spring Branch office for booking. Checked the opening against the baseline’s source evidence and retained the exact assigned title, link destinations and complete text after the opening. The candidate is saved locally for comparison.
+**Introduction.** Prior emphasis: “adult primary care.” Candidate emphasis: “adult primary care appointment.” Makes choosing an appointment the emphasis and uses the confirmed Spring Branch office for booking. Checked the opening against the baseline’s source evidence and retained the exact assigned title, link destinations and complete text after the opening.
 
 **Presentation check.** Inspected the rendered opening for the assigned title, paragraph breaks, bold emphasis, and linked text. The main article has 890 words before the FAQ, excluding headings. All four FAQ entries match the baseline.
+
+**Delivery.** Ready for Review in the [review index, row 19](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A19:D19). Verified the [existing review Doc](https://docs.google.com/document/d/1ZZG16kkCUn6DLOzcy91zwtPSz9VBjd1jHQSd3h9yTMI/edit?usp=drivesdk) against this version, including text, heading structure, links, and introduction emphasis. Verified the version in the Doc filename and preserved existing comments and the review link.
