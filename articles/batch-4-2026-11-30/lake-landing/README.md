@@ -2,6 +2,8 @@
 
 Eight article drafts in the order of [Marta’s December 2026 assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65). Production used the same Batch 4 article requirements at agent version `a036ecb38d483bdc7bbb942d7c081e00b9931625`, including the established length standards, title-first format, and four FAQs. The Dossiers tab and a targeted email search yielded no Lake Landing dossier. The article checks record the verified sources and any open questions.
 
+All eight v001 drafts are Ready for Review in the [review index, rows 15–22](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A15:D22). The index has overlap comments for prompts 01, 05, 07, and 08. Each check record links to its verified Google Doc.
+
 ## Overlap review
 
 Compared prompts before drafting and checked the practice’s related articles. Each draft answers a distinct patient question. The new angles address editorial duplication within this set. The closest existing site pages are listed for the publishing decision.

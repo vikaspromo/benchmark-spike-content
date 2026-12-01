@@ -40,3 +40,7 @@ The [assigned Healthline physical-exam reference](https://www.healthline.com/hea
 ## Open delivery item
 
 **Optional client information for Alex.** If useful, place this comment on the paragraph beginning “Lake Landing offers routine preventive care for adults” under “What Can Adults and Families Schedule at Lake Landing?” Comment text: “The public pages confirm adult primary care. Could you confirm the youngest age Lake Landing accepts for routine primary care and whether it offers well-child or teen preventive visits? A confirmed age range or service would let families choose where to book.” The current draft remains usable with confirmed adult services and a phone check for a minor.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on December 1, 2026. [Google Doc](https://docs.google.com/document/d/1y0QADbHKvIpkRj3bakt-IBD4IHTpM8ux_-eyu6y-QzQ/edit?usp=drivesdk) · [Review index, row 20](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A20:D20). Matched 40 paragraphs and 7 links to the evaluated draft. Verified title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, review-index title link, Vikas’s ownership, and Alex and Peter’s Commenter access. Sharing invitations were disabled. Verified the optional Google Doc comment (`doco.Z8cfO0mY9Jc-nx7A7_ABCw`). Editorial acceptance is pending.

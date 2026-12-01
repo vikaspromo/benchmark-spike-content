@@ -29,3 +29,7 @@
 ## Open matters
 
 - If a publishable clinic-wide branded fill price exists, it can strengthen the local answer. The checked sources support an individualized quote, so no placeholder or invented range is necessary. Suggested optional comment for Alex at the end of “What Can Lake Landing Help You Price in Spring Branch?”: “Can Lake Landing confirm whether it has any current medication-only price it publishes for the specific brands and doses discussed here? If prices vary by treatment plan, the current wording can stand.”
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on December 1, 2026. [Google Doc](https://docs.google.com/document/d/1vIRvrsFBj6ytNN59HhoYh39HR7eBgNh-sOt4y-xOvFM/edit?usp=drivesdk) · [Review index, row 21](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A21:D21). Matched 44 paragraphs and 7 links to the evaluated draft. Verified title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, review-index title link, Vikas’s ownership, and Alex and Peter’s Commenter access. Sharing invitations were disabled. Verified the optional Google Doc comment (`doco._94BDtOBj4J3WFVHZdQ5kg`). Verified the overlap comment on D21 (`doco.mrWHYkXexDx5tijbwr4Ssg`) with the existing page title and clickable link. Editorial acceptance is pending.

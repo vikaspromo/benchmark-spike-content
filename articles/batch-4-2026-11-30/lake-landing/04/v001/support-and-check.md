@@ -39,3 +39,7 @@ The assigned Healthline URL was unavailable through the web tool. A [closely mat
 ## Unresolved Issues
 
 - **Optional material for Alex** at the paragraph opening “Lake Landing’s new-patient hormone special…”: “If the practice has a publishable sample quote, could you confirm what the results review and first follow-up cost, and whether either is included in the $225 special? An example would help readers budget beyond the initial visit. Please also confirm the special is current at publication.” No required fact is pending for this draft. The published terms and used sources support the scoped opening answer and comparison.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on December 1, 2026. [Google Doc](https://docs.google.com/document/d/1nmxrKBF4B4EPWqRFJjIbKAa9jNz2SD-eqAx-lz2_t_U/edit?usp=drivesdk) · [Review index, row 18](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A18:D18). Matched 44 paragraphs and 7 links to the evaluated draft. Verified title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, review-index title link, Vikas’s ownership, and Alex and Peter’s Commenter access. Sharing invitations were disabled. Verified the optional Google Doc comment (`doco.SBwIXRuNoLdQPuYJc_sTVQ`). Editorial acceptance is pending.

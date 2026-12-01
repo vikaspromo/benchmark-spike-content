@@ -37,3 +37,7 @@ The supplied Healthline URL did not load. The [current Healthline primary care e
 ## Unresolved Issues
 
 No required missing fact prevents local review. The assessed article uses the office phone for appointment and suite confirmation. No customer comments are pending.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on December 1, 2026. [Google Doc](https://docs.google.com/document/d/1ZZG16kkCUn6DLOzcy91zwtPSz9VBjd1jHQSd3h9yTMI/edit?usp=drivesdk) · [Review index, row 19](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A19:D19). Matched 38 paragraphs and 6 links to the evaluated draft. Verified title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, review-index title link, Vikas’s ownership, and Alex and Peter’s Commenter access. Sharing invitations were disabled. Verified the overlap comment on D19 (`doco.AK7kD6iltleCuXg-gWQZLQ`) with the existing page title and clickable link. Editorial acceptance is pending.

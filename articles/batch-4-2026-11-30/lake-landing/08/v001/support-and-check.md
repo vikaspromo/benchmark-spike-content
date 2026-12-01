@@ -41,3 +41,7 @@ Overlap is high with Lake Landing’s [April 2026 Bulverde monthly cost and savi
 ## Unresolved issues
 
 No required fact or local check remains open. A separate current consultation fee and a practice-wide recurring price were not verified. The draft gives the published offer and directs readers to the clinic, pharmacy and insurer for their actual totals. If this draft later goes through customer delivery, an optional comment at the first-visit section could ask Alex to confirm any separately published GLP-1 visit fee and what it covers.
+
+## Google Docs delivery
+
+**Current status:** Ready for Review. Added v001 to Batch 4 on December 1, 2026. [Google Doc](https://docs.google.com/document/d/1Y_U964BFxZgL8qTth2a-vZIjejL6ByJLUQfrOIek1kU/edit?usp=drivesdk) · [Review index, row 22](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A22:D22). Matched 42 paragraphs and 6 links to the evaluated draft. Verified title-first pageless layout, heading hierarchy, 12-point body, emphasis, four FAQs, review-index title link, Vikas’s ownership, and Alex and Peter’s Commenter access. Sharing invitations were disabled. Verified the optional Google Doc comment (`doco.HxkjXYXUjUK77NZUHA04Rg`). Verified the overlap comment on D22 (`doco.-qxoi41Fl0VPZjYnHCYm5Q`) with the existing page title and clickable link. Editorial acceptance is pending.
