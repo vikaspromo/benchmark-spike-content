@@ -48,7 +48,7 @@ The final main article must not exceed 1,250 body words. It may contain fewer th
 
 Establish the reader's question and give a useful starting answer in the introduction. Choose an opening appropriate to the topic and reader.
 
-Start a new paragraph when the introduction shifts from general explanation to the practice’s relevant service, clinician, or approach. Include and bold the main service or topic phrase naturally in the introduction’s final sentence. Use the supplied keyword or key phrase for that emphasis when available.
+Start a new paragraph when the introduction shifts from general explanation to the practice’s relevant service, clinician, or approach. Use the Target keyword to guide the introduction. Cover its main topic and the reader’s question, and include the relevant location naturally when applicable. Bold the main topic phrase in the introduction’s final sentence. Use the exact Target keyword when it reads naturally.
 
 ### Section Focus
 

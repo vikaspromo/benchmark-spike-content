@@ -44,6 +44,8 @@ Read the original assignment and its applicable shared and client instructions i
 
 Use the supplied client, prompt number, original title, reference URLs, and special instructions in the working brief. Keep the supplied assignment distinct from its interpretation. Reference the original assignment in the support-and-check record rather than copy it into a separate permanent brief. Preserve the prompt number through revisions under [Data Model](data-model.md#assignments-and-article-status).
 
+Include a Target keyword field in the working brief. If the assigned title opens with a natural search phrase that captures the article’s main topic, the reader’s question, and the relevant location when applicable, use that phrase. Otherwise, derive a natural search phrase using those elements from the full title.
+
 Infer an initial target reader and main question or decision from the supplied assignment. Choose one working interpretation, state it in the brief as a hypothesis with supporting evidence, and use it to guide research. Refine the interpretation and target reader as topic and practice evidence develops; do not maintain competing interpretations.
 
 Identify claims implied by the title that need investigation, including superiority, permanence, pricing, availability, and clinician expertise. The title does not establish their truth. Record any material mismatch between the assigned title and the evidence in the support-and-check record for Alex’s review. Keep missing inputs explicit when they affect the article's answer or an applicable requirement. The brief must establish the audience, purpose, and supplied constraints without silently replacing the assigned topic; resolve a proposed topic change with Alex.
