@@ -48,11 +48,13 @@ The final main article must not exceed 1,250 body words. It may contain fewer th
 
 Establish the reader's question and give a useful starting answer in the introduction. Choose an opening appropriate to the topic and reader.
 
-Start a new paragraph when the introduction shifts from general explanation to the practice’s relevant service, clinician, or approach. Use the Target keyword to guide the introduction. Cover its main topic and the reader’s question, and include the relevant location naturally when applicable. Bold the main topic phrase in the introduction’s final sentence. Use the exact Target keyword when it reads naturally.
+Start a new paragraph when the introduction shifts from general explanation to the practice’s relevant service, clinician, or approach. Include the relevant location naturally. Use the primary keyword or a natural variation within the first 100 words. When the introduction’s final sentence falls within those 100 words, use the phrase there and bold it. If the introduction needs more room, use the keyword naturally within the first 100 words and bold the main topic phrase in the introduction’s final sentence.
 
 ### Section Focus
 
 Use descriptive, specific, reader-focused headings that answer relevant questions. Organize the main article into logical H2 sections. Use a clear H1/H2/H3 hierarchy as needed; H3s are conditional on improving organization or answering reader questions. Do not require every heading level.
+
+Use the primary keyword or a natural variation in at least one H2 where it helps identify the section’s subject. Use supporting keywords naturally in the sections that answer the related questions. Use the amount of repetition the explanation needs.
 
 Each section must answer the question or cover the subject stated in its heading and add distinct reader value. Every paragraph, bullet, and example must develop that answer through explanation, evidence, a relevant distinction, or a necessary qualification. Organize treatment details by the question they answer: appointment steps explain the visit, onset and duration explain results, and aftercare explains recovery. Choose headings and groupings suited to the article; these distinctions do not require separate sections or a fixed outline. Move useful material to the section it answers, combine overlapping sections, and remove tangents and repetition. Place necessary medical qualifications and safety advice beside the information they qualify under the relevant heading.
 

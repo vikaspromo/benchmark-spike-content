@@ -44,7 +44,7 @@ Read the original assignment and its applicable shared and client instructions i
 
 Use the supplied client, prompt number, original title, reference URLs, and special instructions in the working brief. Keep the supplied assignment distinct from its interpretation. Reference the original assignment in the support-and-check record rather than copy it into a separate permanent brief. Preserve the prompt number through revisions under [Data Model](data-model.md#assignments-and-article-status).
 
-Include a Target keyword field in the working brief. If the assigned title opens with a natural search phrase that captures the article’s main topic, the reader’s question, and the relevant location when applicable, use that phrase. Otherwise, derive a natural search phrase using those elements from the full title.
+Record one primary keyword and a short list of supporting keywords in the working brief. Use a primary keyword supplied by Benchmark when available. Otherwise, choose a natural search phrase from the assigned title that identifies the main topic and relevant location when applicable. Use the title opening when it fits that search. Use the full title to identify supporting terms for the specific questions, comparisons, or concerns the article must address.
 
 Infer an initial target reader and main question or decision from the supplied assignment. Choose one working interpretation, state it in the brief as a hypothesis with supporting evidence, and use it to guide research. Refine the interpretation and target reader as topic and practice evidence develops; do not maintain competing interpretations.
 
@@ -117,6 +117,8 @@ After drafting the main article, append the [FAQ](writing-standards.md#faq). Pas
 ### Evaluate and Revise
 
 Check the complete article against every applicable requirement in [Writing Standards](writing-standards.md), its assignment-specific instructions, and the presentation requirements in [User Design](userdesign.md#article-content-and-writing-standards). For a new article, use two passes within this stage before first delivery. The drafting agent runs the initial evaluation and correction pass as part of production. A different agent runs the final walkthrough.
+
+In the initial evaluation, check the primary and supporting keywords in the brief against [Understand the Assignment](#understand-the-assignment). Check how the draft uses them under [Opening](writing-standards.md#opening) and [Section Focus](writing-standards.md#section-focus).
 
 Complete the initial evaluation before starting the focused correction pass. Use [Engineering](engineering.md#article-verification) to perform the full checklist applicable to the local article. Establish an outcome for each applicable check before repair begins. Assess quality before measuring body words under [Writing Standards](writing-standards.md#body-word-count). Give the correction pass the combined findings from this evaluation. Identify unavailable evidence and unperformed checks explicitly, and handle required facts awaiting customer input under the process below. Actual customer-Doc preservation is checked during delivery. Do not add checks or delivery dependencies for unresolved customer questions.
 
