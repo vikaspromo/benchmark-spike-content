@@ -49,7 +49,7 @@ Inspect a rendered local preview of each evaluated version against the applicabl
 
 ### Customer Delivery Verification
 
-Verify that the actual customer Doc preserves the evaluated article’s text, headings, links, markers and required comments. Check the actual Doc and review index against [User Design’s delivery requirements](userdesign.md#assignment-delivery-and-tracking), including required presentation, access and information in the review index. Verify the recorded article status under [Data Model](data-model.md#assignments-and-article-status). A local preview, export or successful upload alone does not establish delivery.
+Verify that the actual customer Doc preserves the evaluated article’s text, headings and links. Check the actual Doc and review index against [User Design’s delivery requirements](userdesign.md#assignment-delivery-and-tracking), including access, the linked title, and the text and fill of the adjacent Status cell. Verify the recorded article status under [Data Model](data-model.md#assignments-and-article-status). A local preview, export or successful upload alone does not establish delivery.
 
 Handle transfer or rendering failures and resulting changes to the evaluated article through [Architecture’s delivery flow](architecture.md#deliver-to-alex).
 

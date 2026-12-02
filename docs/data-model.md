@@ -20,14 +20,14 @@ Identify an assignment by its original assignment reference, client and supplied
 
 An **article version** identifies a retained draft or revision of one assignment. The **agent version** is the repository commit identifying the governing requirements actually used to produce that article version. The customer Doc URL identifies the shared review document, which can contain later article versions under [User Design’s revision experience](userdesign.md#review-revision-and-writing-feedback).
 
-Retain two items for each drafted article version: the article and one compact support-and-check record. Keep posted customer comments in the linked Google Doc. The record contains:
+Retain the article and one compact support-and-check record for each drafted version. If a required fact prevents drafting, retain the record for the assignment. Keep posted customer comments in the linked Google Doc. The record contains:
 
-- **Identity:** A reference to the original assignment, the exact article version checked and the customer Doc URL once the Doc exists.
+- **Identity:** The original assignment reference, the exact article version checked when a draft exists and the customer Doc URL once the Doc exists.
 - **Article status:** The current status under the meanings below.
 - **Production inputs:** The agent version and exact references to any additional operator-approved production instructions used. If relevant production inputs were uncommitted, include their exact diff; the commit alone does not identify those inputs.
 - **Claim support:** The source evidence required by [Article Research Material](#article-research-material).
-- **Final checks:** The outcome for every applicable requirement, concise evidence sufficient to establish each result, and the measured body-word count. A failure identifies the requirement, location, and correction needed. Keep required facts awaiting customer input and the responsible contact, optional requests, and inapplicable requirements distinct from passes and other failures. Identify unperformed or unverified checks explicitly.
-- **Unresolved issues:** Only issues that still affect verification, revision or delivery. Until a prepared comment is posted to the customer Doc, retain its text and intended location here.
+- **Final checks:** The outcome and concise evidence for every applicable requirement, with the body-word count when a draft exists. For a failure, identify the affected requirement, the location when applicable and what would resolve it. Distinguish facts that prevent compliance from other failures, inapplicable requirements and checks that were unavailable or unverified.
+- **Unresolved issues:** Issues that still affect verification, revision or delivery. For a missing fact that prevents a compliant article, record the decision and evidence under [Architecture](architecture.md#research-and-resolve).
 
 The article assessment is the final-check portion of this record. [Engineering](engineering.md#checklist-and-evidence) owns how evidence establishes each result; [Architecture](architecture.md#evaluate-and-revise) owns checking and revision.
 
@@ -38,9 +38,7 @@ Briefs, plans, outlines, research for assignments not yet drafted, investigation
 Article status has the following meanings, using the labels defined in [User Design](userdesign.md#assignment-delivery-and-tracking):
 
 - Drafting: The article is being prepared for Alex's review; this includes unresolved checklist failures before delivery.
-- Needs Information: A draft is available with required facts still missing and no other unresolved checklist failures.
-- Ready for Review: Required facts are resolved and the resulting article has passed the applicable checks for Alex's editorial review.
-- Revising: Client information or editorial feedback is being incorporated.
-- Accepted: Alex has confirmed that the completed article meets his expectations, with no unresolved required facts.
+- Needs Information: Available evidence cannot support a fact essential to meeting the assignment or Writing Standards. Retain any supported draft and record the gap. When Vikas asks to put the articles on the sheet, include an available draft under [User Design’s review index rules](userdesign.md#assignment-delivery-and-tracking). Resume production when new evidence can resolve the gap.
+- Ready for Review: The resulting article meets the assignment and has passed the applicable checks for Alex’s editorial review. This is the final production status for that version.
 
-[User Design](userdesign.md#review-revision-and-writing-feedback) defines the customer review interactions and status changes.
+[User Design](userdesign.md#review-revision-and-writing-feedback) defines the customer review and revision process.
