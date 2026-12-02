@@ -1,0 +1,21 @@
+# Lake Landing Prompt 03 v009 support and checks
+
+**Status:** Ready for Review locally.
+
+**Production inputs:** Governing agent version `3aaf4eaf5ba7b4cd3dd16ca77abf3aad9e1d84cc`. Fresh draft on the same Lake Landing assignment and 900-word target as [Merged v008](../v008/support-and-check.md), governed by `269378213b9c45e706562b1d57f1e03f9132afc5`. The original assignment and starting reference are identified in that record. The fresh article was written from the assignment and refreshed source evidence. The prior brief’s phrases were kept for comparison and its body was used as the keyword-count and title baseline.
+
+**Exact checked article:** [Article](article.md), SHA-256 `c660885eab400ac8ab75005eb20ad0f3e4bee7aee50c51678afdc27509bfc81b`.
+
+## Checks and evidence
+
+- **Primary keyword:** Hormone specialist near Canyon Lake, TX. Bold opening uses the exact phrase. The local H2 uses “hormone evaluation near Canyon Lake.”
+- **Supporting keywords:** “Low estrogen” and “hormone testing” share the testing H2. “Menopause symptoms” appears in the age example and sleep-apnea FAQ. “Night sweats,” “sleep problems,” and “sleep apnea” are used where the article distinguishes symptoms or explains testing. The practice section and call to action describe a “menopause consultation in Spring Branch,” a natural variation of the planned menopause evaluation phrase.
+- **Post-draft edit:** Specify “evaluate low estrogen” in the existing hormone-testing heading. The same section explains when testing changes the plan and when an estrogen reading cannot explain a sleeping problem.
+- **Claim support:** [NICE’s guideline](https://www.nice.org.uk/guidance/ng23/chapter/recommendations#identifying-perimenopause-and-menopause) supports the age examples, FSH selection and limits of lab testing. [NHLBI](https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms) supports the specific sleep-apnea clues and a clinician-directed sleep study. The [practice’s menopause service](https://lakelandingondemand.health/menopause-specialist-in-bulverde-texas/), [team profiles](https://lakelandingondemand.health/our-team/), [Camplen’s article](https://lakelandingondemand.health/testosterone-in-women-what-you-need-to-know/) and [hormone care guide](https://lakelandingondemand.health/hormone-replacement-therapy-doctor-spring-branch/) support the local service, published clinician roles and contact.
+- **Reader’s answer:** The draft contrasts hot awakenings, cool awakenings and breathing symptoms, then explains when age and cycle history affect testing. The appointment preparation converts that distinction into a sleep history the reader can bring. The shorter body answers who can start the evaluation without implying the clinic runs sleep studies.
+- **Independent repair:** Fix the NICE section link and identify the context of Camplen’s published approach.
+
+- **Presentation and mechanics:** Exact assigned title, 750 body words, 21 of 22 prose body paragraphs with one or two sentences, one bold primary phrase at words 66–71 in the final introductory sentence, four unique practice content links, and 3 FAQ questions after the CTA. Exact supporting-phrase coverage by distinct term for the same brief, including the title and FAQ, was 6/7 → 6/7. This count excludes reworded phrases from the exact-match column.
+- **Public route:** The [practice’s hormone care guide](https://lakelandingondemand.health/hormone-replacement-therapy-doctor-spring-branch/) names Garcia and gives 726-233-8978. The article uses the phone route and leaves availability to the office.
+- **Search and overlap:** Direct Google query access failed in the web tool. Alternate search results showed local provider/service and topic pages. The article develops its assigned question using firsthand practice sources and keeps the adjacent Lake Landing prompts distinct. The prior Dossiers check found no Lake Landing entry. The new drafts use public claims only.
+- **Walkthrough and delivery:** Independent review verified the exact final title, reader answer, facts, keyword placement, phone/request route and material repairs. The coordinator inspected a local rendered preview with substitute fonts. Customer delivery was outside this comparison. The current shared review article remains [Merged v008](../v008/article.md).

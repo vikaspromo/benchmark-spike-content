@@ -2,6 +2,17 @@
 
 **Current review set:** All eight Merged articles in the [trial decision and version table](merged-trial-comparison.md) are available from [review index rows 15–22](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A15:D22). Each Merged check record links to the verified Google Doc. The earlier production notes and local files below describe the Baseline.
 
+### Post-draft keyword trial
+
+Four fresh drafts were written under agent version `3aaf4eaf5ba7b4cd3dd16ca77abf3aad9e1d84cc`. The comparison set uses exact-match coverage of distinct supporting keywords in the existing Merged versions, which were produced under `269378213b9c45e706562b1d57f1e03f9132afc5` and selected in `205b44d`. References to exact matches include the title and FAQ. Natural variants and the strength of the answer are assessed in each record.
+
+| Prompt | Current Merged | Fresh trial | Distinct supporting phrases used exactly |
+| --- | --- | --- | --- |
+| 03 · Hormones and sleep | [v008](03/v008/article.md) | [v009](03/v009/article.md) · [Checks](03/v009/support-and-check.md) | 6/7 → 6/7 |
+| 01 · Menopause consultation | [v007](01/v007/article.md) | [v008](01/v008/article.md) · [Checks](01/v008/support-and-check.md) | 2/3 → 2/3 |
+| 02 · Perimenopause | [v006](02/v006/article.md) | [v007](02/v007/article.md) · [Checks](02/v007/support-and-check.md) | 0/5 → 2/5 |
+| 08 · Full GLP-1 program cost | [v008](08/v008/article.md) | [v009](08/v009/article.md) · [Checks](08/v009/support-and-check.md) | 1/4 → 2/4 |
+
 Eight article drafts in the order of [Marta’s December 2026 assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65). Production used the same Batch 4 article requirements at agent version `a036ecb38d483bdc7bbb942d7c081e00b9931625`, including the established length standards, title-first format, and four FAQs. The Dossiers tab and a targeted email search yielded no Lake Landing dossier. The article checks record the verified sources and any open questions.
 
 The baseline was originally delivered through the same review index. The table links to the preserved local Baseline versions. See the [baseline and revised introductions](keyword-comparison.md).
