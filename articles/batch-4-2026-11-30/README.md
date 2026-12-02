@@ -8,7 +8,7 @@ The [reader’s-answer validation](dc-derm-readers-answer-validation.md) tests t
 
 The [rest-of-batch audit](dc-derm-readers-answer-batch-audit.md) records the local versions and decisions for the other nine SEO prompts.
 
-Thirteen article drafts from [Marta’s December 2026 assignments](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), in email order. Prompts 01–12 were updated in their existing Google review Docs on December 1, 2026. They are Ready for Review at the same links in the [review index](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A2:D14). Prompt 13 still shows v002 and its open pricing comment. The [v006 revision](dc-derm-13/v006/support-and-check.md) is Needs Information until Alex confirms the clinic's price or quoting policy.
+Thirteen article drafts from [Marta’s December 2026 assignments](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), in email order. Prompts 01–12 were updated in their existing Google review Docs on December 1, 2026. Prompt 13 was updated to v007 on December 2. All thirteen are Ready for Review at their existing links in the [review index](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A2:E14).
 
 | Prompt | Article title | Main words | Local files |
 |---|---|---:|---|
@@ -24,4 +24,4 @@ Thirteen article drafts from [Marta’s December 2026 assignments](https://mail.
 | 10 | Why Consult DC Derm Docs for Facial Balancing With Botox, Hyaluronic Acid Fillers, and Collagen-Stimulating Treatments? | 614 | [Draft](dc-derm-10/v006/article.md) · [Checks](dc-derm-10/v006/support-and-check.md) |
 | 11 | Can Dr. Anju Pabby and Dr. Marilyn Berzin Help Patients in Their 40s, 50s, and 60s Develop Long-Term Anti-Aging Treatment Plans? | 902 | [Draft](dc-derm-11/v005/article.md) · [Checks](dc-derm-11/v005/support-and-check.md) |
 | 12 | Why Choose DC Derm Docs for a Comprehensive Cosmetic Dermatology Consultation Instead of a Traditional Med Spa in Washington, DC? | 578 | [Draft](dc-derm-12/v005/article.md) · [Checks](dc-derm-12/v005/support-and-check.md) |
-| 13 | Thermage Skin Tightening in Washington, DC: How Much Does Non-Surgical Skin Tightening Cost and How Long Can Results Last? | 892 | [Draft](dc-derm-13/v002/article.md) · [Checks](dc-derm-13/v002/support-and-check.md) |
+| 13 | Thermage Skin Tightening in Washington, DC: How Much Does Non-Surgical Skin Tightening Cost and How Long Can Results Last? | 588 | [Draft](dc-derm-13/v007/article.md) · [Checks](dc-derm-13/v007/support-and-check.md) |
