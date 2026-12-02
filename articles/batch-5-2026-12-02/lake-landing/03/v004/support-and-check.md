@@ -46,6 +46,6 @@ Compared the exact v004 draft with the other seven Batch 5 drafts and the live p
 
 ## Customer Delivery
 
-Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/1sg4f5IXpk_9YJh9HSEgyabYeJUVb4GuaVnNkIz5BTV0/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.
+Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/1sg4f5IXpk_9YJh9HSEgyabYeJUVb4GuaVnNkIz5BTV0/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Verified Commenter access for Alex Burgos, Peter Psillos, and Marta. Vikas remains the owner. Sharing notifications were disabled for all three grants.
 
 Verified [review index row 4](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit#gid=301027282&range=A4:E4). The title links to the v004 Doc. The Status cell is blank with the standard fill for Ready for Review.
