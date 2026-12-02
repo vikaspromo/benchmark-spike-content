@@ -38,7 +38,7 @@ Briefs, plans, outlines, research for assignments not yet drafted, investigation
 Article status has the following meanings, using the labels defined in [User Design](userdesign.md#assignment-delivery-and-tracking):
 
 - Drafting: The article is being prepared for Alex's review; this includes unresolved checklist failures before delivery.
-- Needs Information: Available evidence cannot support a fact essential to meeting the assignment or Writing Standards. Retain any supported draft and record the gap. When Vikas asks to put the articles on the sheet, include an available draft under [User Design’s review index rules](userdesign.md#assignment-delivery-and-tracking). Resume production when new evidence can resolve the gap.
+- Missing Information: Available evidence cannot support a fact essential to meeting the assignment or Writing Standards. Retain any supported draft and record the gap. When Vikas asks to put the articles on the sheet, include an available draft under [User Design’s review index rules](userdesign.md#assignment-delivery-and-tracking). Resume production when new evidence can resolve the gap.
 - Ready for Review: The resulting article meets the assignment and has passed the applicable checks for Alex’s editorial review. This is the final production status for that version.
 
 [User Design](userdesign.md#review-revision-and-writing-feedback) defines the customer review and revision process.

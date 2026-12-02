@@ -76,7 +76,7 @@ Check dossier leads against relevant evidence. Use nonpublic dossier facts only 
 
 If a fact remains missing or conflicting, decide whether the available evidence can answer the assigned question and meet [Writing Standards](writing-standards.md). Use the strongest supported answer within the assignment. Omit optional details and qualify claims where the evidence supports a narrower answer.
 
-If the gap prevents a compliant article, mark the assignment [Needs Information](data-model.md#assignments-and-article-status). Record the missing fact, the checks already made and which requirement or part of the answer it prevents. Retain the supported draft when available and report the decision and evidence to Vikas in the support-and-check record. When Vikas asks to put the articles on the review index, include available Needs Information drafts under [User Design’s index rules](userdesign.md#assignment-delivery-and-tracking).
+If the gap prevents a compliant article, mark the assignment [Missing Information](data-model.md#assignments-and-article-status). Record the missing fact, the checks already made and which requirement or part of the answer it prevents. Retain the supported draft when available and report the decision and evidence to Vikas in the support-and-check record. When Vikas asks to put the articles on the review index, include available Missing Information drafts under [User Design’s index rules](userdesign.md#assignment-delivery-and-tracking).
 
 Use the supported central answer and practice context to guide [Build the Outline](#build-the-outline).
 
@@ -103,7 +103,7 @@ For the final walkthrough, give a different agent the exact revised draft, assig
 
 Give Vikas the evidenced findings and specific proposed corrections. Apply approved corrections, then have the independent agent recheck changed passages and affected requirements. Record the results and any remaining failures for the exact resulting article under [Data Model](data-model.md#assignments-and-article-status).
 
-Proceed to [delivery](#deliver-to-alex) when the article is Ready for Review. When Vikas asks to put the articles on the review index, include each available Needs Information draft that passes the applicable checks apart from its documented missing facts.
+Proceed to [delivery](#deliver-to-alex) when the article is Ready for Review. When Vikas asks to put the articles on the review index, include each available Missing Information draft that passes the applicable checks apart from its documented missing facts.
 
 ### Deliver to Alex
 
