@@ -20,9 +20,7 @@ Prioritize information according to the reader's main question:
 
 Include other information only when it helps answer that main question.
 
-Answer the assigned question clearly, accurately, and thoroughly for the intended reader. Give supported explanations, practical expectations, and distinctions that help the reader understand the topic or make the decision it addresses.
-
-Produce localized, treatment-specific education with useful subtopics, natural practice integration, authoritative support, and a localized call to action.
+Answer the assigned question clearly, accurately and thoroughly. Explain what the reader can understand or decide from the evidence, where the practice’s service or clinicians fit, and what remains to confirm. Use a concrete example when it helps a reader apply the answer, such as choosing an appointment or comparing itemized quotes.
 
 ## Article Voice
 
@@ -40,21 +38,21 @@ Create warmth through attention to the reader's concerns and specific explanatio
 
 ### Body Word Count
 
-The **main article** is the content before the appended [FAQ](#faq). For the initial workload, aim for 1,150–1,250 words of substantive body content in its first complete draft. Include the introduction, paragraphs, bullets, and closing call to action. Exclude the title, headings, and document comments. Quality guides coverage and writing; the target does not determine section content or word allocations. Never add filler or remove necessary information to meet the target.
+The **main article** is the content before the appended [FAQ](#faq). Count the introduction, paragraphs, bullets and closing call to action. Exclude the title, headings and document comments.
 
-The final main article must not exceed 1,250 body words. It may contain fewer than 1,150 words when editorial assessment and corrections remove unnecessary content or express useful meaning more concisely. The shorter main article must still answer the assigned question clearly, accurately, and thoroughly, with the required practice customization and necessary qualifications. Do not require a fixed reduction, restore removed material, or add replacement words solely to reach the drafting target. [Engineering](engineering.md#word-count-and-presentation) owns evidence for the final count and the completeness of a shorter article; [Architecture](architecture.md#evaluate-and-revise) owns evaluation, correction, and rechecking.
+For the initial workload, aim for 1,150–1,250 substantive body words in the first complete draft. For later assignments, use the supplied drafting target when available. The final main article must stay within 1,250 body words. A shorter article can pass when it answers the assignment thoroughly with useful practice detail and necessary qualifications. Use the length needed to develop the answer. [Engineering](engineering.md#word-count-and-presentation) defines how to verify length and coverage.
 
 ### Opening
 
-Establish the reader's question and give a useful starting answer in the introduction. Choose an opening appropriate to the topic and reader.
+Give the reader a direct starting answer to the assigned question in the introduction. Start a new paragraph when shifting to the practice’s relevant service, clinician or approach, and include the relevant location naturally.
 
-Start a new paragraph when the introduction shifts from general explanation to the practice’s relevant service, clinician, or approach. Include the relevant location naturally. Use the primary keyword or a natural variation within the first 100 words. When the introduction’s final sentence falls within those 100 words, use the phrase there and bold it. If the introduction needs more room, use the keyword naturally within the first 100 words and bold the main topic phrase in the introduction’s final sentence.
+Use the primary keyword or a natural variation within the first 100 words. If the final sentence of the introduction falls within that limit, put the phrase there. For a longer introduction, also give the main topic phrase in its final sentence. In the final sentence, bold only the phrase.
 
 ### Section Focus
 
 Use descriptive, specific, reader-focused headings that answer relevant questions. Organize the main article into logical H2 sections. Use a clear H1/H2/H3 hierarchy as needed; H3s are conditional on improving organization or answering reader questions. Do not require every heading level.
 
-Use the primary keyword or a natural variation in at least one H2 where it helps identify the section’s subject. Use supporting keywords naturally in the sections that answer the related questions. Use the amount of repetition the explanation needs.
+Use the primary keyword or a natural variation in at least one relevant H2. Use supporting keywords or natural variations where the article gives substantive answers to the questions they represent. Repeat a phrase when it helps the reader follow the answer.
 
 Each section must answer the question or cover the subject stated in its heading and add distinct reader value. Every paragraph, bullet, and example must develop that answer through explanation, evidence, a relevant distinction, or a necessary qualification. Organize treatment details by the question they answer: appointment steps explain the visit, onset and duration explain results, and aftercare explains recovery. Choose headings and groupings suited to the article; these distinctions do not require separate sections or a fixed outline. Move useful material to the section it answers, combine overlapping sections, and remove tangents and repetition. Place necessary medical qualifications and safety advice beside the information they qualify under the relevant heading.
 

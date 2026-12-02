@@ -26,39 +26,31 @@ Review information returns to the revision work in [Deliver to Alex](#deliver-to
 
 ## Article Production Flow
 
-Use the same [agent version](data-model.md#assignments-and-article-status) and shared production instructions for all new articles in a batch. Read that version's files if the checkout differs.
+Use the same [agent version](data-model.md#assignments-and-article-status) and shared production instructions for all new articles in a batch. Read the governing files at that revision if the checkout differs.
 
-Before individual article research begins, review the available assignments for the same client together and check the practice's related published pages. Where coverage overlaps, use what you find to give each affected article a different emphasis within its assigned topic. Record the planned emphasis and known overlap in each affected article's working brief so the agent starts research with that direction.
+Before individual research, the coordinating agent reviews the available assignments for the same client and the practice’s related published pages. For overlapping topics, give each affected article a distinct emphasis within its assignment. Include the overlap and planned emphasis in its working brief.
 
-Assign a separate drafting agent to each new article. In a fresh context, give that agent the shared production inputs, the original assignment, applicable client instructions, and relevant feedback. The same agent prepares the working brief, researches and drafts the article, and completes the initial evaluation and correction pass in [Evaluate and Revise](#evaluate-and-revise). Keep earlier article packages, research, and trial critiques out of the new article context. Revisions use the existing article, supporting evidence, and relevant feedback under [Deliver to Alex](#deliver-to-alex).
-
-Use the assignment to guide topic research, then develop the relevant practice context. Combine the findings and handle gaps under [Research and Resolve](#research-and-resolve) before outlining and drafting. Run the single evaluation and revision flow in [Evaluate and Revise](#evaluate-and-revise) before direct customer delivery under [User Design](userdesign.md#assignment-delivery-and-tracking).
-
-Use the assignment brief, research notes, and outline as working context and adjust them as useful.
-
-Later findings may change the working interpretation or require a return to topic or practice research. Production adjustments do not require separate compliance reviews at each stage.
+Assign one drafting agent to each new article. Give it a fresh context containing the shared production instructions, original assignment, applicable client instructions, relevant feedback and any overlap guidance. Keep earlier article packages, research and trial critiques outside that context. The drafting agent prepares the brief, researches, drafts and completes the initial evaluation and correction. A separate agent conducts the [final walkthrough](#evaluate-and-revise) before delivery under [User Design](userdesign.md#assignment-delivery-and-tracking). For revisions, use the existing article, its supporting evidence and relevant feedback under [Deliver to Alex](#deliver-to-alex).
 
 ### Understand the Assignment
 
-Read the original assignment and its applicable shared and client instructions in the [supplied assignment source](../sources/writing-standards/assignment.md). Apply [Writing Standards](writing-standards.md) where approved interpretations replace the source instructions. Produce a structured working brief that gives research and writing a clear target.
+Read the original assignment and applicable shared and client instructions. Apply [Writing Standards](writing-standards.md) where approved interpretations replace source instructions. In the working brief, distinguish supplied facts from interpretation. Retain the client, prompt number, exact title, reference URLs and special instructions. Reference the original assignment in the [support-and-check record](data-model.md#assignments-and-article-status).
 
-Use the supplied client, prompt number, original title, reference URLs, and special instructions in the working brief. Keep the supplied assignment distinct from its interpretation. Reference the original assignment in the support-and-check record rather than copy it into a separate permanent brief. Preserve the prompt number through revisions under [Data Model](data-model.md#assignments-and-article-status).
+Before individual topic research, identify the target reader and the main question or decision in the assignment. Record one working interpretation and the evidence for it. Refine it as topic and practice research develops.
 
-Record one primary keyword and a short list of supporting keywords in the working brief. Use a primary keyword supplied by Benchmark when available. Otherwise, choose a natural search phrase from the assigned title that identifies the main topic and relevant location when applicable. Use the title opening when it fits that search. Use the full title to identify supporting terms for the specific questions, comparisons, or concerns the article must address.
+Record one primary keyword and a short list of supporting keywords. Use Benchmark’s primary keyword when supplied. Otherwise, choose a natural phrase from the full title that captures the main search intent and relevant location. Use the title opening when it fits that intent. For each supporting keyword, record the specific question, comparison or concern it represents and the planned section that will answer it. Update the mapping as research and the outline develop.
 
-Infer an initial target reader and main question or decision from the supplied assignment. Choose one working interpretation, state it in the brief as a hypothesis with supporting evidence, and use it to guide research. Refine the interpretation and target reader as topic and practice evidence develops; do not maintain competing interpretations.
-
-Identify claims implied by the title that need investigation, including superiority, permanence, pricing, availability, and clinician expertise. The title does not establish their truth. Record any material mismatch between the assigned title and the evidence in the support-and-check record for Alex’s review. Keep missing inputs explicit when they affect the article's answer or an applicable requirement. The brief must establish the audience, purpose, and supplied constraints without silently replacing the assigned topic; resolve a proposed topic change with Alex.
+Identify implied claims that need support, such as superiority, permanence, price, availability or clinician expertise. Record material mismatches between the assigned title and the evidence in the support-and-check record. Identify missing inputs that affect the answer or a requirement. Resolve a proposed change to the assigned topic with Alex.
 
 ### Research the Assigned Topic
 
 Use the assignment brief to plan and carry out an article-specific investigation of the questions the article must answer and the claims it needs to support. The plan is working guidance and may change as research develops.
 
-Choose research questions and sources that fit the assignment. Topic research may concern treatments, clinician expertise, a practice's approach, professional training, or an alleged advantage. It is not limited to general medical education. Use practice sources during topic research when the assigned question concerns the practice or a named clinician; the research sequence stays the same.
+Choose research questions and sources that fit the assignment. Use practice sources during topic research when the question concerns the practice or a named clinician.
 
 Use supplied reference URLs as starting points rather than material to rewrite or the only sources to consult. Consult authoritative third-party sources for general treatment facts and practice sources for the practice's own services and care under [Writing Standards' Medical Claims](writing-standards.md#medical-claims). Investigate the claims rather than assume that a reference or the assignment title establishes them.
 
-Include a review of leading organic Google results for the same topic. Derive queries from the assignment and working interpretation, including geography when relevant. Examine reader questions, comparisons, considerations, answer structure, omissions, and weak explanations to inform a more useful original article. Search ranking does not establish medical accuracy, and competitor research does not permit competitor links in the delivered article under [Writing Standards](writing-standards.md#links).
+Review leading organic Google results for the same topic, using queries drawn from the assignment and relevant geography. Look for reader questions, useful distinctions and gaps the article can address. If direct access fails, use an alternate web search and record the attempted query, the alternative used and what it contributed. Keep any unverified Google review explicit. Use independent evidence for [medical claims](writing-standards.md#medical-claims) and apply the [article link rules](writing-standards.md#links).
 
 Develop supported answers, practical expectations, and relevant distinctions for the assigned reader. Identify the practice questions needed to develop those answers, and use them to guide [Understand the Practice](#understand-the-practice). Keep supporting evidence and material limits under [Data Model](data-model.md#article-research-material). Findings remain open to revision as practice research develops. Route questions that require customer input under [User Design](userdesign.md#review-revision-and-writing-feedback).
 
@@ -72,13 +64,9 @@ Use the site's navigation and sitemap, when available, to discover likely pages 
 
 Record any material overlap that remains in the support-and-check record. Identify the related assignment by prompt number or the published page by title and link, and explain what the draft adds.
 
-Examine relevant practice information using Writing Standards' material categories to guide the search. Find useful service, clinician, educational, contact, and booking links, and investigate relevant practice claims from the brief and topic findings.
-
 Stop expanding the website review when the needed practice questions have supported answers and additional relevant pages mostly repeat information, or when targeted searches yield no further usable evidence. Carry remaining gaps and conflicting facts into [Research and Resolve](#research-and-resolve) before relying on them in the article. Later research or drafting may identify a specific question that requires another website visit.
 
 Keep source evidence and limits needed to use the findings accurately under [Data Model](data-model.md#article-research-material). Preserve correct clinician associations and distinguish physical locations from article target geography and treatments from bookable appointments under [Client Information](data-model.md#client-information). Product-brand evidence does not establish every formulation or model.
-
-Use the supported material available. This stage does not require material from every category or a general client model.
 
 ### Research and Resolve
 
@@ -98,44 +86,28 @@ Base these decisions on the article's actual needs. Use the supported central an
 
 ### Build the Outline
 
-Build the outline from the combined research findings and supported central answer. Arrange reader questions into a useful sequence and plan headings with substantive answers under [Writing Standards](writing-standards.md#section-focus). Integrate supported practice material where it develops those answers. Do not assign section word budgets.
+Use the supported central answer and the working brief to order the reader questions and their planned sections. Give each section a substantive purpose under [Writing Standards](writing-standards.md#section-focus). Plan where clinician evidence, practice details, links and the call to action help the reader. Identify where any required information pending from the customer belongs.
 
-Plan clinician selection under [Writing Standards](writing-standards.md#clinician-selection), useful internal links, appropriate external links, and the closing call to action. Place useful practice material where it supports an explanation, and identify locations for unresolved required facts and comments.
-
-Adjust coverage or return to the relevant topic or practice research when the outline lacks a supported answer. Combine repetitive sections and omit material that does not support its heading. If research cannot support the assigned answer, bring the specific gap to the operator rather than invent material or silently change the topic. The outline guides drafting; customization is checked in [Evaluate and Revise](#evaluate-and-revise).
+When a section lacks a supported answer, return to the relevant research or adjust the outline. Resolve gaps that affect the central answer under [Research and Resolve](#research-and-resolve).
 
 ### Write the First Draft
 
-Produce a complete main article from the outline and supported research under [Writing Standards](writing-standards.md). Adjust the outline and material choices when that improves the article.
-
-Use relevant supported practice material, links, and a customized call to action under [User Design](userdesign.md#article-content-and-writing-standards). If optional material cannot be used, choose another supported approach and keep the evidence needed for the resulting article.
-
-Prepare markers and Google Doc comments for unresolved required facts and applicable optional-material requests under [User Design](userdesign.md#review-revision-and-writing-feedback). Preserve source support for factual claims, including claims introduced during writing.
-
-After drafting the main article, append the [FAQ](writing-standards.md#faq). Pass the complete article, including its FAQ, and supporting evidence to Evaluate and Revise. Drafting does not have its own compliance gate or checklist.
+Draft the complete article from the outline and supporting evidence under [Writing Standards](writing-standards.md). Append the FAQ after the call to action. Keep evidence for claims introduced during drafting and prepare any applicable markers and comments under [User Design](userdesign.md#review-revision-and-writing-feedback). Pass the complete draft and its supporting evidence to the initial evaluation.
 
 ### Evaluate and Revise
 
-Check the complete article against every applicable requirement in [Writing Standards](writing-standards.md), its assignment-specific instructions, and the presentation requirements in [User Design](userdesign.md#article-content-and-writing-standards). For a new article, use two passes within this stage before first delivery. The drafting agent runs the initial evaluation and correction pass as part of production. A different agent runs the final walkthrough.
+Check each new or revised article against [Writing Standards](writing-standards.md), the assignment and applicable [presentation requirements](userdesign.md#article-content-and-writing-standards). For a new article, use two passes before first delivery. The drafting agent completes the initial [assessment](engineering.md#article-verification) before repair. Record keyword use and the quality of the reader’s answer as separate results in the same assessment. Include unavailable evidence and unperformed checks.
 
-In the initial evaluation, check the primary and supporting keywords in the brief against [Understand the Assignment](#understand-the-assignment). Check how the draft uses them under [Opening](writing-standards.md#opening) and [Section Focus](writing-standards.md#section-focus).
+Make one focused correction pass from the combined findings. Recheck affected passages and requirements, then verify the body word count and rendered presentation under [Engineering](engineering.md#word-count-and-presentation).
 
-Complete the initial evaluation before starting the focused correction pass. Use [Engineering](engineering.md#article-verification) to perform the full checklist applicable to the local article. Establish an outcome for each applicable check before repair begins. Assess quality before measuring body words under [Writing Standards](writing-standards.md#body-word-count). Give the correction pass the combined findings from this evaluation. Identify unavailable evidence and unperformed checks explicitly, and handle required facts awaiting customer input under the process below. Actual customer-Doc preservation is checked during delivery. Do not add checks or delivery dependencies for unresolved customer questions.
+For the final walkthrough, give a different agent the exact revised draft, assignment and supporting sources in a fresh context. The agent fact-checks the article’s claims and verifies the supported answers to the assignment. One independent agent can check the articles in a batch.
 
-Identify each failed requirement, its location, and the correction needed. Use Engineering's check-specific repair criteria to decide whether affected content should be removed, rewritten, shortened, moved, combined, or supported through further research. Before recommending removal, check whether the deletion would lose a necessary answer, qualification, or connection in the explanation. Preserve useful meaning without keeping unnecessary wording. Develop missing or inadequately supported answers, returning to research or changing the outline when needed.
+- Follow each public booking route the article recommends. Verify the visit type, which clinician the reader can request, and whether the route books, sends a request or requires a call. Stop before entering personal information, submitting a request or selecting a time that may place a hold.
+- Reopen the source of each published price. Check current availability, expiry, eligibility, what it covers and any separate fees. For medication prices, check the prescription, dose, supply and device when they affect the quote. Distinguish medication costs from clinic charges. Omit expiring offers and amounts whose current availability cannot be verified. Use verified standard rates, an itemized breakdown or a clearly labeled hypothetical as evidence permits. Verify any calculations. State which charges the reader should confirm with the practice or pharmacy. Flag an unanswered pricing question before delivery.
 
-Make one focused correction pass that addresses the combined findings. Recheck the corrected passages and any affected requirements. Verify the resulting article’s body word count and rendered presentation under [Engineering](engineering.md#word-count-and-presentation). Apply Writing Standards’ length rule and address remaining failures before marking the article ready.
+Give Vikas the evidenced findings and specific proposed corrections. Apply approved corrections, then have the independent agent recheck changed passages and affected requirements. Record the results and any remaining failures for the exact resulting article under [Data Model](data-model.md#assignments-and-article-status).
 
-For the final walkthrough, have a different agent fact-check the exact revised draft in a fresh context. Give the agent the assignment and supporting sources. The same independent agent can check all articles in a batch.
-
-- When an article gives booking advice, follow the public booking flow. Verify the visit type, the clinician a patient can request, and whether the patient can book directly, submit a request, or needs to call.
-- When an article quotes a price, reopen its source. Check what the price covers, who qualifies, and whether it is temporary. Omit expiring offers and amounts whose current availability cannot be verified. Explain what the reader should ask the practice or pharmacy to confirm. For pricing articles, use verified standard rates, a breakdown of charges, or a clearly labeled hypothetical example as the evidence permits. If removing a temporary price leaves the article unable to answer its assigned pricing question, flag that gap before sending.
-
-Give Vikas only findings supported by evidence and a concrete correction. If there are findings to resolve, apply the corrections Vikas approves and verify the changed passages and any affected requirements within the walkthrough. Report any remaining failures before delivery. Retain the assessment for the exact resulting article under [Data Model](data-model.md#assignments-and-article-status).
-
-Handle required facts awaiting customer input through User Design's markers, comments, and Needs Information process. The checklist must distinguish these facts from passed requirements, other failures, optional requests, and requirements that do not apply. Missing information does not excuse other failures.
-
-Proceed to delivery only when no failures remain, apart from required facts permitted through the Needs Information process. With required facts resolved, the article may be delivered as Ready for Review. Verification does not establish customer acceptance.
+Proceed to delivery when the applicable checks pass. Required facts eligible for [Needs Information](userdesign.md#review-revision-and-writing-feedback) follow that process and remain distinct from other failures. [Deliver to Alex](#deliver-to-alex) covers verification of the actual customer Doc.
 
 ### Deliver to Alex
 
