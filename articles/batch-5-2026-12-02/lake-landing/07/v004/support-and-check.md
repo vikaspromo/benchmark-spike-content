@@ -1,7 +1,7 @@
 # Prompt 07 v004 Support and Check
 
 - **Identity:** Lake Landing Aesthetics & Wellness | Nick Garcia PA - 24, Batch 5, prompt 07, [Marta’s December 2026 Prompts](https://mail.google.com/mail/#all/1a223f88df74ea65), sent Nov. 28 and due Dec. 20. Assignment title appears exactly as the H1 in [article.md](article.md). Supplied reference: [Healthline’s Ozempic cost article](https://www.healthline.com/health/drugs/ozempic-cost). SEO article, 900-body-word drafting target.
-- **Status:** Needs Information. Lake Landing’s current visit fee, medication rates and billing terms require confirmation. The retained draft gives verified standard pharmacy benchmarks and the practice phone route.
+- **Status:** Missing Information. Lake Landing’s current visit fee, medication rates and billing terms require confirmation. The retained draft gives verified standard pharmacy benchmarks and the practice phone route.
 - **Production inputs:** Agent version `842768267baa4f34db5bb40c90d86afb0473f98c`. Applied operator instructions for the Batch 5 fresh-draft rerun as relayed by the coordinator. Earlier drafts and records were excluded. Coordinator checked the live Dossiers tab and found no Lake Landing dossier. Research date Dec. 2, 2026.
 - **Version checked:** `316166bae17613a23a69f788d84fca964422704270ecd36e84b9e6b47a93689a` (SHA-256).
 
@@ -44,12 +44,14 @@ The final main article contains 885 body words and four FAQ answers. The count i
 
 ## Batch Overlap Review
 
-Compared the exact v004 draft with the other seven Batch 5 drafts and the live practice site on December 2, 2026. The Spring Branch price comparison already discusses semaglutide, tirzepatide, dose, insurance and additional fees. The existing New Braunfels article also targets GLP-1 program and injection pricing. The v004 draft adds named manufacturer pharmacy rates by dose and device for four weekly injections. Prompt 08 shares starter versus refill prices, insurance and clinic fees, and uses those inputs to compare complete quotes. Recommend choosing an existing page to refresh with the medication figures and preserving the complete quote comparison as a distinct reader task. Clinic rates, products and billing remain Needs Information. [Weight Loss Injections Spring Branch, TX Pricing: Comparing Your Options](https://lakelandingondemand.health/weight-loss-injections-pricing-spring-branch/) [GLP-1 Weight Loss Program and Injection Pricing Near New Braunfels, TX](https://lakelandingondemand.health/glp-1-weight-loss-program-and-injection-pricing-near-new-braunfels-tx/)
+Compared the exact v004 draft with the other seven Batch 5 drafts and the live practice site on December 2, 2026. The Spring Branch price comparison already discusses semaglutide, tirzepatide, dose, insurance and additional fees. The existing New Braunfels article also targets GLP-1 program and injection pricing. The v004 draft adds named manufacturer pharmacy rates by dose and device for four weekly injections. Prompt 08 shares starter versus refill prices, insurance and clinic fees, and uses those inputs to compare complete quotes. Recommend choosing an existing page to refresh with the medication figures and preserving the complete quote comparison as a distinct reader task. Clinic rates, products and billing remain Missing Information. [Weight Loss Injections Spring Branch, TX Pricing: Comparing Your Options](https://lakelandingondemand.health/weight-loss-injections-pricing-spring-branch/) [GLP-1 Weight Loss Program and Injection Pricing Near New Braunfels, TX](https://lakelandingondemand.health/glp-1-weight-loss-program-and-injection-pricing-near-new-braunfels-tx/)
 
 ## Customer Delivery
 
 Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/1pKd60nqNhDf6RBZxc0t_XCj7ZTUeTJErXgRLgIjakGU/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.
 
-Verified [review index row 8](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit#gid=301027282&range=A8:E8). The title links to the v004 Doc. The Status cell displays the full text below with muted orange fill and wrapping.
+Verified [review index row 8](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit#gid=301027282&range=A8:E8). The title links to the v004 Doc. The Status cell displays the two lines below with muted orange fill and wrapping.
 
-> Needs Information: Confirm the price of the medical weight loss visit and who bills for the medication.
+> Missing Information: Confirm the price of the medical weight loss visit and who bills for the medication.
+>
+> Potential Overlap: The [Spring Branch GLP-1 pricing page](https://lakelandingondemand.health/weight-loss-injections-pricing-spring-branch/) and the [New Braunfels GLP-1 pricing page](https://lakelandingondemand.health/glp-1-weight-loss-program-and-injection-pricing-near-new-braunfels-tx/) already cover local medication pricing, and the draft adds manufacturer prices by dose and device.

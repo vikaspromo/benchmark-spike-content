@@ -46,4 +46,6 @@ Compared the exact v004 draft with the other seven Batch 5 drafts and the live p
 
 Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/16P64J7EMSYKZFnQFBHl6RyOe4lvFo8LNQb-JJzrTGAY/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.
 
-Verified [review index row 6](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit#gid=301027282&range=A6:E6). The title links to the v004 Doc. The Status cell is blank with the standard fill for Ready for Review.
+Verified [review index row 6](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit#gid=301027282&range=A6:E6). The title links to the v004 Doc. The Status cell displays the linked overlap finding below with standard fill and wrapping.
+
+> Potential Overlap: The [New Braunfels new-patient primary care page](https://lakelandingondemand.health/new-patient-internal-medicine-new-braunfels-tx/) already covers booking a first visit, and the draft adds how to choose among an intake, a physical, and a visit for a symptom.

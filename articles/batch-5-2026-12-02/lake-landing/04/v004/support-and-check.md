@@ -1,6 +1,6 @@
 # Support and Check — Lake Landing, Prompt 04, v004
 
-**Status:** Needs Information. Lake Landing’s current first-visit fee and inclusions require confirmation. The draft gives the verified inquiry route and a hypothetical comparison of separate consultation and treatment costs.
+**Status:** Missing Information. Lake Landing’s current first-visit fee and inclusions require confirmation. The draft gives the verified inquiry route and a hypothetical comparison of separate consultation and treatment costs.
 
 ## Assignment and Production Inputs
 
@@ -37,7 +37,7 @@ The final main article contains 899 body words and four FAQ answers. The count i
 
 ## Batch Overlap Review
 
-Compared the exact v004 draft with the other seven Batch 5 drafts and the live practice site on December 2, 2026. The published page focuses on when to seek a consultation and what happens during it. The v004 draft adds a fee and insurance comparison, medication and testing costs, and an illustrative three-month budget. Prompt 01 gives a first-visit overview and 08 uses a similar comparison method for a different treatment. The HRT price question has a distinct purpose. The current consultation fee and inclusions remain Needs Information. [Menopause Consultation Appointments in Boerne, TX](https://lakelandingondemand.health/menopause-consultation-appointments-boerne-tx/)
+Compared the exact v004 draft with the other seven Batch 5 drafts and the live practice site on December 2, 2026. The published page focuses on when to seek a consultation and what happens during it. The v004 draft adds a fee and insurance comparison, medication and testing costs, and an illustrative three-month budget. Prompt 01 gives a first-visit overview and 08 uses a similar comparison method for a different treatment. The HRT price question has a distinct purpose. The current consultation fee and inclusions remain Missing Information. [Menopause Consultation Appointments in Boerne, TX](https://lakelandingondemand.health/menopause-consultation-appointments-boerne-tx/)
 
 ## Customer Delivery
 
@@ -45,4 +45,4 @@ Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.c
 
 Verified [review index row 5](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit#gid=301027282&range=A5:E5). The title links to the v004 Doc. The Status cell displays the full text below with muted orange fill and wrapping.
 
-> Needs Information: Ask what the first visit costs if you pay yourself, what is due when you schedule, and whether the quote covers anything beyond the visit.
+> Missing Information: Ask what the first visit costs if you pay yourself, what is due when you schedule, and whether the quote covers anything beyond the visit.
