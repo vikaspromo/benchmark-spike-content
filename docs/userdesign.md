@@ -10,7 +10,7 @@ Always start the doc with the exact title from the assignment.
 
 ## Assignment Delivery and Tracking
 
-The system prepares and delivers assigned articles directly to Alex without requiring Vikas to review or approve individual articles. Give Alex Burgos (alex@bmpteam.com) and Peter Psillos (peter@bmpteam.com) Commenter access to each article Doc, with sharing email notifications disabled. Commenter access permits comments and suggested edits while preventing direct text changes. Vikas retains Owner access. The reusable article template remains private.
+The system prepares and delivers assigned articles directly to Alex without requiring Vikas to review or approve individual articles. Give Alex Burgos (alex@bmpteam.com), Peter Psillos (peter@bmpteam.com), and Marta (marta@bmpteam.com) Commenter access to each article Doc, with sharing email notifications disabled. Commenter access permits comments and suggested edits while preventing direct text changes. Vikas retains Owner access. The reusable article template remains private.
 
 Keep the articles in a dedicated Benchmark folder on Vikas’s personal Google Drive, with a folder for each batch, client subfolders and one Google Doc per article. Each Doc’s filename includes the client name, assignment prompt number, article title and article version. [Data Model](data-model.md#assignments-and-article-status) defines assignment identity and production inputs.
 
