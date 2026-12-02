@@ -11,3 +11,7 @@ Pabby’s published example gives a concrete way to start and reassess a subtle 
 ## Exact checks
 
 The coordinator checked the localized diff, exact title, structure, keyword placement and body count. The independent reviewer verified the exact hash and the sole revised Pabby paragraph against indexed public practice text. The scoped cheek gel example does not imply a universal schedule or change the separately sourced Sculptra interval. The reviewer counted 902 main body words, 23 of 25 short prose paragraphs, a 93-word opening, four internal and two AAD links, the verified contact CTA and four FAQs. The local continuous render was inspected using Arial fallback. Actual appointment availability and any indicated individual care remain for the practice to confirm. Customer Docs, review-index entries and delivery are outside this local audit.
+
+## Delivery
+
+Delivered **v005** in the [existing Google Doc](https://docs.google.com/document/d/1BRlISH7NgPzPGaCbofuY1qR8mdbk8aLlEwySwU1B4zo/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 12](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A12:D12) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. No open comments remain. Status is Ready for Review.

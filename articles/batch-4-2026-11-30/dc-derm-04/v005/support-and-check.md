@@ -11,3 +11,7 @@ Berzin’s front-and-profile assessment is documented for facial balancing. The 
 ## Exact checks
 
 The coordinator verified the localized changes, original title, existing keyword placement and public call route, and counted 710 visible body words. The opening ends at word 82. The independent reviewer confirmed the exact hash, the cited front-and-profile assessment and the distinction between the two consultation contexts. The reviewer found that the supported example gives a more concrete reason to choose Berzin, verified 710 body words and 14 of 17 short prose paragraphs, and inspected the complete continuous render with Arial fallback. The four internal links, two external links, public call instruction and three FAQs passed. No required fact is pending.
+
+## Delivery
+
+Delivered **v005** in the [existing Google Doc](https://docs.google.com/document/d/1lvRR3KHPEY9tXTUe_KZWwkHUSG7XHJZxyE96z-VTPCg/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 5](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A5:D5) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. No open comments remain. Status is Ready for Review.

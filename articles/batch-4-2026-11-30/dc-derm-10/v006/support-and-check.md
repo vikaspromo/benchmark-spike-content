@@ -11,3 +11,7 @@ The practice documents how Pabby assesses the whole profile and sometimes distri
 ## Exact checks
 
 The coordinator checked the localized diff, exact title, structure, keyword placement and body count. The independent reviewer verified the exact hash and directly reopened both practice accounts. The only changes are the two scoped clinician paragraphs and one practice link. The reviewer counted 614 main body words, 11 of 12 short prose paragraphs, an opening ending at word 78 with only the primary phrase bold, four internal and two FDA links, the verified telephone CTA and three FAQs. The local continuous render was inspected using Arial fallback and approximate bullet wrapping. Actual appointment availability and any indicated individual care remain for the practice to confirm. Customer Docs, review-index entries and delivery are outside this local audit.
+
+## Delivery
+
+Delivered **v006** in the [existing Google Doc](https://docs.google.com/document/d/1VmhlY-TD5pGU-yUtF7oBJmEPD55Ou4l35WWVUKakzcc/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 11](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A11:D11) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. No open comments remain. Status is Ready for Review.

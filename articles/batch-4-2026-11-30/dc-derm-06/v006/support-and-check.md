@@ -11,3 +11,7 @@ The practice documents Pabby’s mirror-based discussion of what to treat first 
 ## Exact checks
 
 The coordinator checked the localized diff, exact title, structure, keyword placement and body count. The independent reviewer confirmed the exact hash and both practice examples, including the option to arrange treatment separately. The scope of the named procedure and who performs it remain explicit. The reviewer verified 796 body words, 16 of 19 short prose paragraphs, three FAQs, six links and the separate telephone instruction. The exact continuous local render preserved hierarchy, emphasis, links and all text with Arial fallback. Actual appointment availability and any indicated individual care remain for the practice to confirm. Customer Docs, review-index entries and delivery are outside this local audit.
+
+## Delivery
+
+Delivered **v006** in the [existing Google Doc](https://docs.google.com/document/d/1pUqAcWw47lr-0EtF9rncsiHM2-Nog-NSgwtBGtFTduk/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 7](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A7:D7) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. No open comments remain. Status is Ready for Review.

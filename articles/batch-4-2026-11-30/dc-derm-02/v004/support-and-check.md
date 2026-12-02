@@ -11,3 +11,7 @@ The opening gives a supported reason to request each doctor, names the practice 
 ## Exact checks
 
 The coordinator checked the localized diff, exact title, structure, keyword placement and body count. The independent reviewer verified the exact hash, the clinic choice, product-label duration and temporary droop wording. The title, seven links, CTA and four FAQs passed. The reviewer counted 900 main body words and 16 of 18 short prose paragraphs. The exact local render was inspected from the title through the last FAQ using Arial as a fallback. Actual appointment availability and any indicated individual care remain for the practice to confirm. Customer Docs, review-index entries and delivery are outside this local audit.
+
+## Delivery
+
+Delivered **v004** in the [existing Google Doc](https://docs.google.com/document/d/1dPET3xnjWkY-bhGAcUVn0brrnT4ag7qlVYtLTrTdJn4/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 3](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A3:D3) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. No open comments remain. Status is Ready for Review.

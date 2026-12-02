@@ -13,3 +13,7 @@ The approved edit applies the roles questions to repeat injections, gives Pabbyâ
 ## Exact version checks
 
 The coordinator verified the limited differences against [v004](../v004/article.md), exact title, contact pathway, structure and unchanged hyperlinks, and counted the visible body. Native Docs and customer delivery remain outside this trial. The independent reviewer checked the hash above and the three approved changes. The FDA supports the symptoms, examples and timing in the urgent warning. Indexed public practice text confirms Pabbyâ€™s medication, allergy and treatment history review. The roles questions cover repeat injections. The reviewer verified 578 body words, 10 of 12 short prose paragraphs, the six destinations, the keyword and CTA, and three FAQs. The exact pageless Arial preview showed the complete text and links. No required fact is pending.
+
+## Delivery
+
+Delivered **v005** in the [existing Google Doc](https://docs.google.com/document/d/1uhMAY7ZiBGsuafJjo6Oc2OnmB_fN3bW1NaFR9byKyZ4/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 13](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A13:D13) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. No open comments remain. Status is Ready for Review.

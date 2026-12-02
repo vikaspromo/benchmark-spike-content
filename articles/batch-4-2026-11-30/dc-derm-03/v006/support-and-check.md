@@ -11,3 +11,7 @@ The practice describes Pabby examining spots and reviewing their history at medi
 ## Exact checks
 
 The coordinator checked the localized diff, exact title, structure, keyword placement and body count. The independent reviewer confirmed the exact hash, the medical-visit scope and the AAD time frame for flat marks with the cause controlled. The reviewer verified 680 body words, 12 of 13 short prose paragraphs, four FAQs, seven links and the public contact route. The exact continuous local render preserved hierarchy, emphasis, links and all text with Arial fallback. Actual appointment availability and any indicated individual care remain for the practice to confirm. Customer Docs, review-index entries and delivery are outside this local audit.
+
+## Delivery
+
+Delivered **v006** in the [existing Google Doc](https://docs.google.com/document/d/13UnWeL2kfcw2Fp9fbNoyG4M_2Twzf21KCxGYJiONhdA/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 4](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A4:D4) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. Resolved one prior review thread. No open comments remain. Status is Ready for Review.

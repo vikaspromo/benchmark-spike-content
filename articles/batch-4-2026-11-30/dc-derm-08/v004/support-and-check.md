@@ -11,3 +11,7 @@ The clinic’s published description connects Berzin to current evaluation of lo
 ## Exact checks
 
 The coordinator checked the localized diff, exact title, structure, keyword placement and body count. The independent reviewer confirmed the exact hash, Berzin’s practice example and the difference between requesting her for a consultation and confirming the treatment clinician. The reviewer verified 696 body words, 12 of 15 short prose paragraphs, four FAQs, seven links and the phone CTA. The exact continuous local render preserved hierarchy, emphasis, links and all text with Arial fallback. Actual appointment availability and any indicated individual care remain for the practice to confirm. Customer Docs, review-index entries and delivery are outside this local audit.
+
+## Delivery
+
+Delivered **v004** in the [existing Google Doc](https://docs.google.com/document/d/1PU5asWZePIRYo9CizfE8Ya2rs8hthbioAwNBbZ9TQOU/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 9](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A9:D9) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. Resolved one prior review thread. No open comments remain. Status is Ready for Review.

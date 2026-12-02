@@ -54,3 +54,7 @@ The [v003 assessment](../v003/support-and-check.md) records the initial evaluati
 ## Independent recheck
 
 The reviewer verified the v005 SHA-256 above and the sole change from v004. The plain-language Fraxel sentence preserves the supported comparison between smoother texture or more even tone and a noticeable wrinkle change. The title, 85-word opening, keyword, seven link targets, public phone route and three FAQs remained intact. The reviewer counted 820 main-body words and 15 of 18 short prose paragraphs. The continuous local presentation rendered cleanly through the last FAQ, with Arial fallback. No required fact or optional comment remains. Staff confirmation, doctor availability and actual customer delivery are outside this trial.
+
+## Delivery
+
+Delivered **v005** in the [existing Google Doc](https://docs.google.com/document/d/1GEEXdwBm_LuOp-4GPJdUzGQbJoTXFDuZs0PbRD6HN_Q/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 2](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A2:D2) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. No open comments remain. Status is Ready for Review.

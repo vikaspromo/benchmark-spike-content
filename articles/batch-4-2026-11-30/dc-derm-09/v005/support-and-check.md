@@ -13,3 +13,7 @@ The clinic guide’s timing is an example for planning. The reader still needs t
 ## Exact recheck
 
 The coordinator verified that the changes are localized and preserve the title, keyword, existing link destinations, CTA and FAQ. A different agent verified the exact hash, source scopes, first-mention link, at-rest Fraxel example and typical treatment course with its limits. The reviewer counted 806 body words, 19 of 20 short prose paragraphs, an 82-word opening, four FAQs, four internal and two external content links and the telephone CTA. The reviewer inspected the full continuous local preview and its seven link destinations. Native customer Doc, permissions, comments, review index and acceptance are outside this trial.
+
+## Delivery
+
+Delivered **v005** in the [existing Google Doc](https://docs.google.com/document/d/1ZGjQhX8QzcH7v6UteHgdQ5NSmAfq55v29Xix9HSVQFI/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 10](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A10:D10) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. Resolved one prior review thread. No open comments remain. Status is Ready for Review.
