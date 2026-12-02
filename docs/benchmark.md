@@ -13,6 +13,7 @@ This document records company facts provided by Vikas. It supplies context for p
 - Benchmark Medical Partners has more than 100 clients.
 - The company writes more than 1,000 pieces of content per month.
 - Alex assigns content based on SEO and AEO keyword research that he performs with third-party tools.
+- Marta (marta@bmpteam.com) is the content manager and creates the writing assignments.
 
 ## User for This Product Version
 
