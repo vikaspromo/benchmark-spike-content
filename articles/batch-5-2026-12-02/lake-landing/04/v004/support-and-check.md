@@ -33,4 +33,12 @@
 
 The independent walkthrough verified the supported fee inquiry, consultation and follow-up descriptions, and both sample totals. Rechecked the more direct price wording in line 11. Direct retrieval of the Boerne page confirmed the practice phone, nonhormonal options and follow-up. The live Specials page served a November flyer without the earlier $225 offers still present in indexed text. The standard current consultation fee and inclusions remain unresolved.
 
-The final main article contains 899 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ. Customer Docs, sharing and review-index delivery are outside this rewrite.
+The final main article contains 899 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ.
+
+## Customer Delivery
+
+Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/18D8uv9iYByBrG3ceHtcnDr3FeWgCi3yXQ4Hk6eQoTi8/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.
+
+Verified [review index row 5](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit#gid=301027282&range=A5:E5). The title links to the v004 Doc. The Status cell displays the full text below with muted orange fill and wrapping.
+
+> Needs Information: Ask what the first visit costs if you pay yourself, what is due when you schedule, and whether the quote covers anything beyond the visit.

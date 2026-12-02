@@ -40,4 +40,12 @@ The coordinator needs a current Lake Landing price sheet or publishable clinic c
 
 The independent walkthrough confirmed standard 28-day tiers from NovoCare and Lilly, the clinic phone route and the arithmetic. Rechecked the pharmacy versus clinic distinction and separate supplies in lines 5 and 16. The [LillyDirect FAQ](https://www.lilly.com/lillydirect/faq) confirms needles and syringes for vials and pen needles for KwikPen. Actual first-visit fees, clinic product availability and billing terms remain unresolved.
 
-The final main article contains 885 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ. Customer Docs, sharing and review-index delivery are outside this rewrite.
+The final main article contains 885 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ.
+
+## Customer Delivery
+
+Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/1pKd60nqNhDf6RBZxc0t_XCj7ZTUeTJErXgRLgIjakGU/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.
+
+Verified [review index row 8](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit#gid=301027282&range=A8:E8). The title links to the v004 Doc. The Status cell displays the full text below with muted orange fill and wrapping.
+
+> Needs Information: Confirm the price of the medical weight loss visit and who bills for the medication.

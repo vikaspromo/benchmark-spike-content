@@ -3,7 +3,7 @@
 **Status:** Ready for Review. Local factual, editorial and presentation checks are complete.
 - Assignment: Marta’s [December 2026 Prompts](https://mail.google.com/mail/#all/1a223f88df74ea65), emailed Nov. 28, 2026, due Dec. 20, 2026. Client: Lake Landing Aesthetics & Wellness | Nick Garcia PA - 24. Prompt 02 is a 900-word SEO article.
 - Exact title: Perimenopause Specialist Near Bulverde, TX: Where Can Women Get Help for Irregular Periods, Hot Flashes, and Hormonal Changes?
-- Article: `article.md`. SHA-256 `266d34c35ff39d392530ee11a6f16ba6de721755002f22acb4075f50b7525ca6`. No customer Doc exists for this version.
+- Article: `article.md`. SHA-256 `266d34c35ff39d392530ee11a6f16ba6de721755002f22acb4075f50b7525ca6`.
 - Production inputs: Agent version `842768267baa4f34db5bb40c90d86afb0473f98c`. Batch 5 operator instructions relayed in the prompt 02 handoff require a fresh draft without consulting earlier drafts or support records. The coordinator checked the review index’s Dossiers tab and found no client dossier.
 
 ## Brief and discovery
@@ -38,11 +38,17 @@ The draft overlaps with Lake Landing’s [Perimenopause Doctor in Spring Branch,
 | Structure and word count | Pass. Exact H1, four main H2 sections, four H3 questions beneath the FAQ H2 after the CTA. **900 body words**, including bullets and CTA and excluding headings and the FAQ. The customer article has no word-count note. |
 | Readability and proofreading | Pass on initial proofread. **17 of 20 body prose paragraphs (85%)** contain one or two sentences. Timing instructions use three parallel bullets. Flow and spotting have concrete examples, and anemia is placed beside iron loss and fatigue. Reviewed title capitalization, number treatment, state abbreviations, business name, phone and Oxford commas. |
 | Links and CTA | Pass on initial link check. Four unique practice content links at the first pertinent mentions, two independent medical links, and a separate clinic telephone CTA. The public practice pages support the stated visit reasons. Online booking rules and live appointment availability are outside the claim. |
-| Local rendered presentation | Pass. Core Text preview with 12-point article body, separate heading styles, link styling, and FAQ after the CTA. Visually inspected the rendered title wrap, paragraph spacing, links and FAQ, and matched extracted preview text to the exact article text. Actual Google Doc template styling and delivery are pending. |
+| Local rendered presentation | Pass. Core Text preview with 12-point article body, separate heading styles, link styling, and FAQ after the CTA. Visually inspected the rendered title wrap, paragraph spacing, links and FAQ, and matched extracted preview text to the exact article text. |
 | Inapplicable and unverified | No price, offer, clinical case, testimonial, named product, device, or fixed visit timing requires verification. A Google ranking and supplied Healthline page were unavailable in the web tool. No required fact remains missing for this draft. |
 
 ## Final Walkthrough
 
 Passed the independent factual and editorial walkthrough. Rechecked the prompt-care wording and the separate emergency signs in line 25 against Mayo Clinic and MSD. Reopened the hormone consultation link successfully and confirmed the practice phone and the conditional request for Camplen. No call or request was submitted.
 
-The final main article contains 900 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ. Customer Docs, sharing and review-index delivery are outside this rewrite.
+The final main article contains 900 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ.
+
+## Customer Delivery
+
+Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/1eRYenUQ_P4qav5G_7HaJ3dDQm0qZR2FSBzPvlWXr6CY/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.
+
+Verified [review index row 3](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit#gid=301027282&range=A3:E3). The title links to the v004 Doc. The Status cell is blank with the standard fill for Ready for Review.

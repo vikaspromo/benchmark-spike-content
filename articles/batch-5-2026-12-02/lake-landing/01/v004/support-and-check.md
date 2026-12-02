@@ -6,7 +6,7 @@
 
 **Production inputs:** Governing requirements at `842768267baa4f34db5bb40c90d86afb0473f98c`. The operator directed fresh drafting and prohibited earlier drafts and support records as inputs. The Batch 5 coordinator’s overlap brief assigned 01 the first consultation and clinician choice, 02 bleeding patterns and when to seek care, 03 sleep and hormones, and 04 cost. The coordinator checked the [review index Dossiers tab](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit) on Dec. 2, 2026, and found no Lake Landing dossier.
 
-**Article checked:** [v004](article.md), SHA-256 `060312c8aaf2f999785688af8f66509f26a321f13b6e514837f8c093ec10f654`. Customer Doc and review-index delivery are outside this draft’s scope.
+**Article checked:** [v004](article.md), SHA-256 `060312c8aaf2f999785688af8f66509f26a321f13b6e514837f8c093ec10f654`.
 
 ## Working Brief
 
@@ -38,10 +38,16 @@ All practice and clinical pages below were reviewed Dec. 2, 2026.
 | Clinical and practice accuracy | Initial pass after correction. The opening keeps the actual Spring Branch location distinct from nearby New Braunfels. The treatment section gives different paths for hot flashes and vaginal symptoms and attaches uterine protection to systemic estrogen. A blood test is linked to the question it would answer. Lead and supplemental sources support the remaining clinical claims in context. No optional prices, testimonials or outcome promises relied upon. |
 | Voice, section focus, readability and proof | Initial pass after correction. The hot-flash example shows the difference between naming a symptom and explaining its effect. The preparation details scan as three parallel bullets. The H2s move from selecting a clinician to the evaluation, potential treatment and scheduling. 17 of 20 prose paragraphs contain one or two sentences (85%, excluding bullets and headings). The draft explains “perimenopause” and uses terms such as “estrogen that works throughout the body” rather than relying on clinical labels. The correction clarified the preparation versus testing distinction, separated systemic and vaginal options, and shortened longer passages. The exact version was reread for punctuation, title and headings, geography, phone format, credentials and repetition. |
 | Length, links, CTA and FAQ | Pass. 912 main body words, excluding H1, headings and FAQ and counting visible link labels, bullets and CTA. Four distinct practice content links cover menopause consultation, team, gynecology and hormone replacement; two medical reference links and the form CTA are additional. The phone and form perform different scheduling functions. Four self-contained FAQ answers follow the CTA. |
-| Local presentation | Pass. The drafting preview used the base named styles. The final preview used the template’s explicit 20-point title and 12-point body overrides. The title, headings, bullets, link anchors, CTA and FAQ rendered clearly. Checked all seven destination URLs separately. Native Google Doc transfer, sharing and index checks are outside this delivery scope. |
+| Local presentation | Pass. The drafting preview used the base named styles. The final preview used the template’s explicit 20-point title and 12-point body overrides. The title, headings, bullets, link anchors, CTA and FAQ rendered clearly. Checked all seven destination URLs separately. |
 
 ## Final Walkthrough
 
 Passed the independent factual and editorial walkthrough. The published menopause number supports a named clinician request. The linked form offers a Hormone Consultation request and has no time or clinician selector. Public clinician profiles did not offer online scheduling. The office confirms appointment availability and the specific visit with Camplen.
 
-The final main article contains 912 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ. Customer Docs, sharing and review-index delivery are outside this rewrite.
+The final main article contains 912 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ.
+
+## Customer Delivery
+
+Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/1cqC8iLWlpXx6a47QfaM-JaEvAITvUyi1Q_kC0ECMbLc/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.
+
+Verified [review index row 2](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit#gid=301027282&range=A2:E2). The title links to the v004 Doc. The Status cell is blank with the standard fill for Ready for Review.
