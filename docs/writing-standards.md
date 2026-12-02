@@ -20,7 +20,7 @@ Prioritize information according to the reader's main question:
 
 Include other information only when it helps answer that main question.
 
-Answer the assigned question clearly, accurately and thoroughly. Explain what the reader can understand or decide from the evidence, where the practice’s service or clinicians fit, and what remains to confirm. Use a concrete example when it helps a reader apply the answer, such as choosing an appointment or comparing itemized quotes.
+Answer the assigned question clearly, accurately and thoroughly. Explain what the reader can understand or decide from the evidence and where the practice’s service or clinicians fit. Put what the reader needs to confirm next to the first answer it affects. Give a way to check it when the evidence supports one. Use a concrete example when it helps a reader apply the answer, such as choosing an appointment or comparing itemized quotes.
 
 ## Article Voice
 
