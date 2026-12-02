@@ -38,7 +38,7 @@ Read the original assignment and applicable shared and client instructions. Appl
 
 Before individual topic research, identify the target reader and the main question or decision in the assignment. Record one working interpretation and the evidence for it. Refine it as topic and practice research develops.
 
-Record one primary keyword and a short list of supporting keywords. Use Benchmark’s primary keyword when supplied. Otherwise, choose a natural phrase from the full title that captures the main search intent and relevant location. Use the title opening when it fits that intent. For each supporting keyword, record the specific question, comparison or concern it represents and the planned section that will answer it. Update the mapping as research and the outline develop.
+Record one primary keyword and a short list of supporting keywords. Use Benchmark’s primary keyword when supplied. Otherwise, choose a natural phrase from the full title that captures the main search intent and relevant location. Use the title opening when it fits that intent. Choose the supporting keywords from the title and assignment. For each, record the question, comparison or concern it represents. Use those questions to guide research and the outline.
 
 Identify implied claims that need support, such as superiority, permanence, price, availability or clinician expertise. Record material mismatches between the assigned title and the evidence in the support-and-check record. Identify missing inputs that affect the answer or a requirement. Keep the assigned topic and handle evidence gaps under [Research and Resolve](#research-and-resolve).
 
@@ -94,7 +94,7 @@ Draft the complete article from the outline and supporting evidence under [Writi
 
 Check each new or revised article against [Writing Standards](writing-standards.md), the assignment and applicable [presentation requirements](userdesign.md#article-content-and-writing-standards). For a new article, use two passes before first delivery. The drafting agent completes the initial [assessment](engineering.md#article-verification) before repair. Record keyword use and the quality of the reader’s answer as separate results in the same assessment. Include unavailable evidence and unperformed checks.
 
-Make one focused correction pass from the combined findings. Recheck affected passages and requirements, then verify the body word count and rendered presentation under [Engineering](engineering.md#word-count-and-presentation).
+Make one focused correction pass from the combined findings. After the full article is drafted, review it against the supporting keywords in the brief. Where a passage already expresses the same concept, revise its wording if a supporting keyword or natural variation fits. Preserve the passage’s meaning, specificity, factual qualifications and voice. Keep the existing wording when it already provides a natural match or a revision would make the passage less clear or add repetition. Recheck affected passages and requirements, then verify the body word count and rendered presentation under [Engineering](engineering.md#word-count-and-presentation).
 
 For the final walkthrough, give a different agent the exact revised draft, assignment and supporting sources in a fresh context. The agent fact-checks the article’s claims and verifies the supported answers to the assignment. One independent agent can check the articles in a batch.
 
