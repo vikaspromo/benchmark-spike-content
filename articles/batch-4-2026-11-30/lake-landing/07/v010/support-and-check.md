@@ -3,9 +3,9 @@
 | Item | Record |
 |---|---|
 | Client and original assignment | Lake Landing Aesthetics & Wellness, [Marta’s December 2026 assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), prompt 07. Exact title and supplied starting reference verified by coordinator and recorded in ../assignments.json. |
-| Article and status | v010, article.md. Ready for Review in the local trial. SHA-256 f6a6df0d0e1e158ca069c50263f7e968ef7a291d088fc7926082a47d0fe34488. |
+| Article and status | v010, article.md. Ready for Review. SHA-256 f6a6df0d0e1e158ca069c50263f7e968ef7a291d088fc7926082a47d0fe34488. |
 | Agent version and other inputs | 269378213b9c45e706562b1d57f1e03f9132afc5, ../instructions.md, exact row 07 in ../assignments.json, and coordinator handoff for the drug-specific price comparison. No dossier available in the coordinator’s Dossiers lookup. |
-| Review location | Local candidate. Customer Doc and review index outside this trial. |
+| Review location | See the verified review Doc and index row under Delivery. |
 
 ## Claim support
 
@@ -37,6 +37,10 @@ The reviewer reopened both manufacturers and checked the standard advertised fou
 
 ## Approved correction and final recheck
 
-The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `f6a6df0d0e1e158ca069c50263f7e968ef7a291d088fc7926082a47d0fe34488`. The batch checker counted 836 body words and found the bold phrase through word 67. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification is outside this trial.
+The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `f6a6df0d0e1e158ca069c50263f7e968ef7a291d088fc7926082a47d0fe34488`. The batch checker counted 836 body words and found the bold phrase through word 67. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification took place during the later delivery below.
 
 **Direct organic search recheck, December 1, 2026.** The coordinator used ordinary Chrome after the drafting fallback. The query “GLP-1 weight loss injection pricing near New Braunfels TX” surfaced [Skin Deep’s New Braunfels service](https://skindeepnb.com/weight-loss-injections-new-braunfels/), [Uplifting’s Spring Branch cost article](https://upliftingmedispa.com/blog/weight-loss-injections-price-spring-branch-tx), and [Star Wellness’s local clinic page](https://starwellnessmd.com/medical-weight-loss-clinic-new-braunfels-texas/). Local service and general price pages overlap. The draft adds standard brand prices on a common four-week basis. Google results did not supply price evidence. No article wording changed.
+
+## Delivery
+
+Delivered **v010** in the [existing Google Doc](https://docs.google.com/document/d/1vIRvrsFBj6ytNN59HhoYh39HR7eBgNh-sOt4y-xOvFM/edit?usp=drivesdk) on December 1, 2026. The [review index, row 21](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A21:D21) opens that Doc. Verified the filename, exact article text, headings, links, bolding, native lists, 12-point body text and pageless setup. Vikas is Owner and Alex and Peter are Commenters. Resolved 2 prior review threads at Vikas’s request. Status is Ready for Review.

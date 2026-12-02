@@ -4,7 +4,7 @@
 
 - **Original assignment:** [Marta's December 2026 assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), Lake Landing, SEO 06. The coordinator verified the title and the 900-word instruction. [Local assignment mapping](../assignments.json), row 06. [Supplied research starting point](https://www.healthline.com/health/physical-examination).
 - **Exact article checked:** [article.md](article.md), SHA-256 `1d2bdc18f8db7e7d2817d6f3d2d7682e5478fc067cf3796e86df8565188bdd35`.
-- **Status:** Ready for Review in the local trial. This trial ends with local files and has no customer Doc or index entry.
+- **Status:** Ready for Review.
 - **Production inputs:** Governing agent version `269378213b9c45e706562b1d57f1e03f9132afc5`; [Merged trial instructions](../instructions.md); coordinator handoff to emphasize ongoing household care, type of visit, practical screenings and handoffs, and how parents confirm child eligibility. The coordinator's Dossiers-tab check found no Lake Landing dossier. No nonpublic fact is used.
 
 ## Claim support and limits
@@ -53,6 +53,10 @@ The reviewer verified the practice phone for routine adult visits and chronic ca
 
 ## Approved correction and final recheck
 
-The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `1d2bdc18f8db7e7d2817d6f3d2d7682e5478fc067cf3796e86df8565188bdd35`. The batch checker counted 894 body words and found the bold phrase through word 65. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification is outside this trial.
+The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `1d2bdc18f8db7e7d2817d6f3d2d7682e5478fc067cf3796e86df8565188bdd35`. The batch checker counted 894 body words and found the bold phrase through word 65. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification took place during the later delivery below.
 
 **Direct organic search recheck, December 1, 2026.** The coordinator used ordinary Chrome after the drafting fallback. The query “primary care practitioner Bulverde Spring Branch routine chronic care wellness screenings” surfaced [Medberry’s primary care service](https://medberryprimarycare.com/primary-care-spring-branch/), [Hillside’s screening article](https://www.hillsideprimarycare.com/preventive-screenings-your-primary-care-doctor/), and [Renew’s Comal County clinic page](https://renewhealthcenters.com/comal-county-primary-care/). Broad service and screening resources are already present. Adult condition follow-up and handoffs across offices give the draft a different purpose. No article wording changed.
+
+## Delivery
+
+Delivered **v005** in the [existing Google Doc](https://docs.google.com/document/d/1y0QADbHKvIpkRj3bakt-IBD4IHTpM8ux_-eyu6y-QzQ/edit?usp=drivesdk) on December 1, 2026. The [review index, row 20](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A20:D20) opens that Doc. Verified the filename, exact article text, headings, links, bolding, native lists, 12-point body text and pageless setup. Vikas is Owner and Alex and Peter are Commenters. Resolved 1 prior review thread at Vikas’s request. Status is Ready for Review.

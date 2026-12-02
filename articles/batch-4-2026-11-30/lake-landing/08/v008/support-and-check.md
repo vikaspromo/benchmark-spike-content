@@ -4,7 +4,7 @@
 
 - Assignment: [Marta's December 2026 assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), Lake Landing prompt 08. Assigned starting reference: [Healthline's Mounjaro cost article](https://www.healthline.com/health/drugs/mounjaro-cost). It guided initial questions about pharmacy pricing, insurance and the difference between a price and personal out-of-pocket cost.
 - Exact article: [article.md](article.md), SHA-256 `f5ef58e1f30f8d16194dce005f6e9f5f0b8ee4e9ced3f7b96d0c93011f3b156b`. Agent version `269378213b9c45e706562b1d57f1e03f9132afc5`. Inputs are the Merged trial instructions and assignment row 08. No accessible dossier in the coordinator's Dossiers lookup. Public evidence only.
-- Status: Ready for Review in the local trial. No customer Doc exists for the trial.
+- Status: Ready for Review.
 
 ## Source evidence and decisions
 
@@ -48,6 +48,10 @@ The reviewer recomputed both hypothetical 12-week totals on the same medication,
 
 ## Approved correction and final recheck
 
-The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `f5ef58e1f30f8d16194dce005f6e9f5f0b8ee4e9ced3f7b96d0c93011f3b156b`. The batch checker counted 888 body words and found the bold phrase through word 64. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification is outside this trial.
+The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `f5ef58e1f30f8d16194dce005f6e9f5f0b8ee4e9ced3f7b96d0c93011f3b156b`. The batch checker counted 888 body words and found the bold phrase through word 64. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification took place during the later delivery below.
 
 **Direct organic search recheck, December 1, 2026.** The coordinator used ordinary Chrome after the drafting fallback. The query “GLP-1 program costs near Bulverde and Canyon Lake TX” surfaced [Uplifting’s nearby cost guide](https://upliftingmedispa.com/blog/weight-loss-injections-price-spring-branch-tx) and [Lake Landing’s San Antonio injection-cost article](https://lakelandingondemand.health/weight-loss-injections-cost-san-antonio-tx/). Adjacent price-guide coverage reinforces the value of comparing full program quotes with the drug and dose held constant. The results do not establish actual program fees. No article wording changed.
+
+## Delivery
+
+Delivered **v008** in the [existing Google Doc](https://docs.google.com/document/d/1Y_U964BFxZgL8qTth2a-vZIjejL6ByJLUQfrOIek1kU/edit?usp=drivesdk) on December 1, 2026. The [review index, row 22](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A22:D22) opens that Doc. Verified the filename, exact article text, headings, links, bolding, native lists, 12-point body text and pageless setup. Vikas is Owner and Alex and Peter are Commenters. Resolved 1 prior review thread at Vikas’s request. Status is Ready for Review.

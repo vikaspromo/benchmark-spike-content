@@ -3,7 +3,7 @@
 ## Identity and status
 
 - Lake Landing Aesthetics & Wellness, Benchmark December 2026 assignment, prompt 02, local article version v006. [Original assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65).
-- Article SHA-256: `5be3e9b4e4a1cac251b8d61f0f92fa69cc0ec91d7fa26da594d2431c20dd251a`. Status: **Ready for Review** in the local trial. No customer Doc or delivery in this trial.
+- Article SHA-256: `5be3e9b4e4a1cac251b8d61f0f92fa69cc0ec91d7fa26da594d2431c20dd251a`. Status: **Ready for Review**.
 - Agent version: `269378213b9c45e706562b1d57f1e03f9132afc5`. Production inputs: the trial coordinator’s `instructions.md`, `assignments.json` row 02, and the role handoff to prioritize the reader still having periods. The coordinator found no Lake Landing dossier in the Dossiers tab. No prior article, support record, assessment or comparison was used. Research and booking checked Dec. 1, 2026.
 
 ## Claim support
@@ -39,4 +39,8 @@ The reviewer confirmed Lake Landing’s phone and the two public request categor
 
 ## Approved correction and final recheck
 
-The possible-pregnancy paragraph now lists heavy bleeding, severe belly or pelvic pain, shoulder pain, severe lightheadedness, and fainting as emergency signs. The preceding sentence retains the instruction to contact a clinician even without a positive test. The independent reviewer rechecked the passage against the linked pregnancy guidance. The final article hash is `5be3e9b4e4a1cac251b8d61f0f92fa69cc0ec91d7fa26da594d2431c20dd251a`. The batch checker counted 915 body words and found the bold phrase through word 76. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification is outside this trial.
+The possible-pregnancy paragraph now lists heavy bleeding, severe belly or pelvic pain, shoulder pain, severe lightheadedness, and fainting as emergency signs. The preceding sentence retains the instruction to contact a clinician even without a positive test. The independent reviewer rechecked the passage against the linked pregnancy guidance. The final article hash is `5be3e9b4e4a1cac251b8d61f0f92fa69cc0ec91d7fa26da594d2431c20dd251a`. The batch checker counted 915 body words and found the bold phrase through word 76. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification took place during the later delivery below.
+
+## Delivery
+
+Delivered **v006** in the [existing Google Doc](https://docs.google.com/document/d/1crlX75ehtIRv0ovC-tn-yZ_z7-ag9sZdmywkfY5bLCU/edit?usp=drivesdk) on December 1, 2026. The [review index, row 16](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A16:D16) opens that Doc. Verified the filename, exact article text, headings, links, bolding, native lists, 12-point body text and pageless setup. Vikas is Owner and Alex and Peter are Commenters. There were no active review threads to resolve. Status is Ready for Review.

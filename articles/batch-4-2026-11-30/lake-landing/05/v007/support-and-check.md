@@ -2,7 +2,7 @@
 
 - **Original assignment** — [Marta, December 2026](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), row 05 in the trial assignment table.
 - **Production inputs** — Governing agent commit 269378213b9c45e706562b1d57f1e03f9132afc5, [Lake Landing Merged instructions](../instructions.md), and the coordinator’s prompt 05 direction to make first-visit choices explicit. Coordinator documented no Lake Landing dossier in the Dossiers tab. No dossier facts used.
-- **Article and status** — [article.md](article.md), SHA-256 `e717ded761f7924856af5b9a59169e96cf90487b262a2566d07947fdcae7450b`. Ready for Review in the local trial. Customer Google Doc and review-index verification are outside scope.
+- **Article and status** — [article.md](article.md), SHA-256 `e717ded761f7924856af5b9a59169e96cf90487b262a2566d07947fdcae7450b`. Ready for Review.
 
 ## Research and positioning
 
@@ -48,4 +48,8 @@ The reviewer found the visit-choice coverage substantive despite the shorter cou
 
 ## Approved correction and final recheck
 
-The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `e717ded761f7924856af5b9a59169e96cf90487b262a2566d07947fdcae7450b`. The batch checker counted 759 body words and found the bold phrase through word 67. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification is outside this trial.
+The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `e717ded761f7924856af5b9a59169e96cf90487b262a2566d07947fdcae7450b`. The batch checker counted 759 body words and found the bold phrase through word 67. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification took place during the later delivery below.
+
+## Delivery
+
+Delivered **v007** in the [existing Google Doc](https://docs.google.com/document/d/1ZZG16kkCUn6DLOzcy91zwtPSz9VBjd1jHQSd3h9yTMI/edit?usp=drivesdk) on December 1, 2026. The [review index, row 19](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A19:D19) opens that Doc. Verified the filename, exact article text, headings, links, bolding, native lists, 12-point body text and pageless setup. Vikas is Owner and Alex and Peter are Commenters. There were no active review threads to resolve. Status is Ready for Review.

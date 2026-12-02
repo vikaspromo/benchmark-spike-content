@@ -5,7 +5,7 @@
 - Source assignment: [Marta’s December 2026 assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), exact title and starting reference in row 01 of the batch manifest. [Healthline’s menopause guide](https://www.healthline.com/health/menopause) was the starting reference.
 - Governing agent revision: `269378213b9c45e706562b1d57f1e03f9132afc5`.
 - Exact file: `article.md`. SHA-256 `65aefc6795c1affee22bfa54dd7def3a4ecbd9845b5b78110a79de5884bfc870`.
-- Status: Ready for Review in the local trial. The trial scope excludes outreach, reservation or form submission, customer delivery, Git operations, and customer acceptance.
+- Status: Ready for Review.
 
 ## Scope and differentiation
 
@@ -53,4 +53,8 @@ The reviewer confirmed that the Camplen and Garcia biographies and related hormo
 
 ## Approved correction and final recheck
 
-The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `65aefc6795c1affee22bfa54dd7def3a4ecbd9845b5b78110a79de5884bfc870`. The batch checker counted 889 body words and found the bold phrase through word 69. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification is outside this trial.
+The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `65aefc6795c1affee22bfa54dd7def3a4ecbd9845b5b78110a79de5884bfc870`. The batch checker counted 889 body words and found the bold phrase through word 69. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification took place during the later delivery below.
+
+## Delivery
+
+Delivered **v007** in the [existing Google Doc](https://docs.google.com/document/d/1vvv6IqH3zgjp_05GgEUJ6HX2mr9pwWjcyQUkjnhYSm4/edit?usp=drivesdk) on December 1, 2026. The [review index, row 15](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A15:D15) opens that Doc. Verified the filename, exact article text, headings, links, bolding, native lists, 12-point body text and pageless setup. Vikas is Owner and Alex and Peter are Commenters. Resolved 1 prior review thread at Vikas’s request. Status is Ready for Review.

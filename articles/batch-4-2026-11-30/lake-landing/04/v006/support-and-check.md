@@ -2,7 +2,7 @@
 
 **Assignment:** [Marta's December 2026 assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), row 04 of the trial assignments. Exact title begins “Hormone Replacement Therapy Cost Near Boerne, TX.”
 **Article:** [article.md](article.md). SHA-256 `ae418882d41ec2d6b0f71f967f311d2f5c6f0478ece301284f99782cbed2f3d5`.
-**Status:** Ready for Review in the local trial. No customer Doc was created.
+**Status:** Ready for Review.
 **Production inputs:** Governing agent version `269378213b9c45e706562b1d57f1e03f9132afc5`. [Merged instructions](../instructions.md), SHA-256 `88e7fecfbba477e587cd81017175e9b8ae723037a12b80498ce0aca8d66b36ac`, and [assignments](../assignments.json), SHA-256 `3e9c30af40d76fcdbe3637c8fe4c42b4983ba12aae4dd5a6cc607ff504ea436e`. The coordinator reported no dossier in the documented Dossiers-tab lookup. No earlier article or comparison informed this draft.
 
 ## Claim support and limits
@@ -39,6 +39,10 @@ The reviewer recomputed the hypothetical $385 total, $325 without labs, and $250
 
 ## Approved correction and final recheck
 
-The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `ae418882d41ec2d6b0f71f967f311d2f5c6f0478ece301284f99782cbed2f3d5`. The batch checker counted 901 body words and found the bold phrase through word 77. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification is outside this trial.
+The approved edit limits emphasis in the final introduction sentence to the primary keyword or its natural variation. The independent reviewer verified the wording and links after the formatting change. The final article hash is `ae418882d41ec2d6b0f71f967f311d2f5c6f0478ece301284f99782cbed2f3d5`. The batch checker counted 901 body words and found the bold phrase through word 77. The local render of this exact version was inspected. Exact title, heading structure, links, CTA, and FAQ checks passed. Customer Doc verification took place during the later delivery below.
 
 **Direct organic search recheck, December 1, 2026.** The coordinator used ordinary Chrome after the drafting fallback. The query “hormone replacement therapy cost near Boerne TX” returned [Thryve’s San Antonio price guide](https://thryveclinic.com/blog/hormone-replacement-therapy-cost-san-antonio), [Hormones By Design’s Boerne page](https://hormonesbydesign.com/location/boerne/), and [Midi’s finance FAQ](https://www.joinmidi.com/post/hrt-cost). Local service and broader price-estimate results coexist. The draft answers costs through a worked three-month example and names who bills each charge. The results do not establish Lake Landing fees. No article wording changed.
+
+## Delivery
+
+Delivered **v006** in the [existing Google Doc](https://docs.google.com/document/d/1nmxrKBF4B4EPWqRFJjIbKAa9jNz2SD-eqAx-lz2_t_U/edit?usp=drivesdk) on December 1, 2026. The [review index, row 18](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A18:D18) opens that Doc. Verified the filename, exact article text, headings, links, bolding, native lists, 12-point body text and pageless setup. Vikas is Owner and Alex and Peter are Commenters. Resolved 1 prior review thread at Vikas’s request. Status is Ready for Review.
