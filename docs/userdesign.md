@@ -20,7 +20,7 @@ When Vikas asks to put the articles on the review index, include each available 
 
 When the overlap review identifies a material overlap that could affect where or how the draft is published, enter `Potential Overlap: ` followed by one sentence in the same Status cell (column E). State what overlaps and name the related published page or draft. Link that name to the published page or the related draft in the review index. Keep the supporting comparison in the support-and-check record. When replacing an overlap note created for the same draft, verify the Status entry before clearing the note.
 
-If both entries apply, put `Missing Information: ` first and begin `Potential Overlap: ` on its own line in the same cell. Wrap the cell so every line is visible. Use muted orange fill while the Missing Information line is present and standard fill otherwise. Leave the cell blank when neither entry applies. When the draft or overlap finding changes, recheck each entry against the linked draft and its current support-and-check record. Remove only the line that no longer applies and restore the standard fill when the Missing Information line is removed.
+If both entries apply, put `Missing Information: ` first and begin `Potential Overlap: ` on its own line in the same cell. Wrap the cell so every line is visible. Use the standard fill for every article Status cell. Leave the cell blank when neither entry applies. When the draft or overlap finding changes, recheck each entry against the linked draft and its current support-and-check record. Remove only the line that no longer applies.
 
 Separate adjacent batches with one empty row filled light gray across all review-index columns.
 
