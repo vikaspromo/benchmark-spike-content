@@ -1,5 +1,7 @@
 # Batch 4 — Lake Landing Aesthetics & Wellness
 
+**Selected local set:** Use all eight Merged articles listed in the [trial decision and version table](merged-trial-comparison.md). The review Doc references below identify the original Baseline delivery.
+
 Eight article drafts in the order of [Marta’s December 2026 assignment](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65). Production used the same Batch 4 article requirements at agent version `a036ecb38d483bdc7bbb942d7c081e00b9931625`, including the established length standards, title-first format, and four FAQs. The Dossiers tab and a targeted email search yielded no Lake Landing dossier. The article checks record the verified sources and any open questions.
 
 All eight drafts are Ready for Review in the [review index, rows 15–22](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A15:D22). The index has overlap comments for prompts 01, 05, 07, and 08. Each check record links to its verified Google Doc. The table links the current versions in the review Docs. See the [baseline and revised introductions](keyword-comparison.md).
