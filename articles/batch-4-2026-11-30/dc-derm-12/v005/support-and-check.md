@@ -1,0 +1,15 @@
+# DC Derm Docs Batch 4 Prompt 12 v005
+
+**Status** Ready for Review locally. Vikas approved the corrections on December 1, 2026, and the independent exact-version recheck passed.
+
+**Article** [v005](article.md). SHA-256 `b5aa0452134baa443510df7ea98f89ac089be7448282491bd9efdd9cf79b324f`. 578 main-body words, excluding the title, headings and FAQ.
+
+**Assignment and production inputs** The [v004 record](../v004/support-and-check.md) contains the original assignment, governing commit, research evidence, keyword map, original assessment, and independent findings. Vikas approved the localized changes below. The original assignment title, keyword choices, CTA and scope continue to apply.
+
+## Approved changes and supporting evidence
+
+The approved edit applies the roles questions to repeat injections, gives Pabby’s documented example of reviewing medicines, allergies and prior treatment, and adds stroke signs to the FDA urgent warning. The public practice evidence leaves after-hours arrangements and individual availability for the reader to confirm. [FDA filler guidance](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers) · [Practice injectable consultations](https://dc-dermdocs.com/dermatologist-injectables-washington-dc/)
+
+## Exact version checks
+
+The coordinator verified the limited differences against [v004](../v004/article.md), exact title, contact pathway, structure and unchanged hyperlinks, and counted the visible body. Native Docs and customer delivery remain outside this trial. The independent reviewer checked the hash above and the three approved changes. The FDA supports the symptoms, examples and timing in the urgent warning. Indexed public practice text confirms Pabby’s medication, allergy and treatment history review. The roles questions cover repeat injections. The reviewer verified 578 body words, 10 of 12 short prose paragraphs, the six destinations, the keyword and CTA, and three FAQs. The exact pageless Arial preview showed the complete text and links. No required fact is pending.
