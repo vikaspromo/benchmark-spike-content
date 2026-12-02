@@ -1,0 +1,18 @@
+# DC Derm Docs Batch 4 Prompt 13 v006
+
+**Status** Needs Information locally. Vikas approved the evidence repair and the independent exact-version recheck passed. The clinic’s fee or quote policy remains open with Alex.
+
+**Exact article** [v006](article.md), SHA-256 `06ee7ec448acdd00543e822fab95295bee957718fdf9496dcd7dd6281a9572de`. The [v004 record](../v004/support-and-check.md) preserves assignment identity, keyword choices, production inputs, verified evidence and the prior exact review. This local revision applies the updated [reader’s-answer check](../../../../docs/engineering.md#editorial-assessment-and-repair) at `8198f8b1dcf5d06a53cbe6c36d3749079d2ae57e`.
+
+## Evidence and approved change
+
+The 2026 research commissioned by CareCredit states a District average per Thermage procedure and notes that in-office visit fees may be separate. The site has no per-area figures or clinic-specific quote. The clinic’s broader category range remains evidence of scope only. The original practice price marker and prepared comment for Alex carry forward. The AAD source still supports the general radiofrequency timeline in the body. The reader links now prioritize CareCredit for price and Solta for device-specific duration. [CareCredit 2026 estimate](https://www.carecredit.com/well-u/health-wellness/thermage-cost/) · [Practice guide](https://dc-dermdocs.com/best-cosmetic-dermatology-treatments-in-washington-dc-at-dc-derm-docs/) · [AAD general timeline](https://www.aad.org/public/cosmetic/younger-looking/firm-sagging-skin).
+
+## Exact checks
+
+The coordinator verified the localized changes, original title, existing keyword placement and public call route, and counted 586 visible body words including the eight-word marker, or 578 reader-facing words. The opening ends at word 82. The independent v005 review passed the material reader-answer, evidence and presentation checks. It identified one repeated direction to request a quote. The v006 proofread removes that sentence and retains the introduction, price marker, area examples and quote checklist. The independent reviewer verified the exact hash and that only the redundant instruction changed from v005. The reviewer confirmed 586 words including the marker, four internal links, two external links, the public call instruction and four FAQs, and reinspected the continuous local render with Arial fallback. The 600-word drafting target is adequately met in scope because the shorter copy covers the supported price, what a quote buys, duration, and the repeat-session decision.
+
+## Required information before publication
+
+- **Thermage-specific fees.** The overall range gives budget context, but the assigned Thermage cost answer needs the practice’s current, publishable price or a confirmed statement about how the office quotes it when standard amounts do not exist. The answer is insertable without changing the direction. **Owner.** Alex. Anchor a Google Doc comment to the unique marker `[Confirm current Thermage pricing at DC Derm Docs.]` under the cost H2 when authorized.
+- **Prepared comment.** “Alex, what current Thermage fee or range can we publish for DC Derm Docs, and which area or areas, session count, and fees does it cover? Please confirm whether the consultation or follow-up is separate, whether the consultation fee goes toward treatment, and whether a repeat session is priced separately, if known. If the practice quotes every Thermage case individually and has no publishable standard amount, please confirm that policy so we can replace the marker with it. The website’s $1,500–$4,000 figure covers skin tightening generally.”

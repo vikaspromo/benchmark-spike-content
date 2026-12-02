@@ -4,6 +4,8 @@ The [local Merged workflow trial](dc-derm-merged-trial-comparison.md) compares f
 
 The [follow-up trial](dc-derm-merged-follow-up.md) compares fresh rewrites of prompts 04, 11, and 12 with their customer review versions.
 
+The [reader’s-answer validation](dc-derm-readers-answer-validation.md) tests the updated Engineering check on prompts 04, 07, 09, and 13.
+
 Thirteen article drafts from [Marta’s December 2026 assignments](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), in email order. Production used agent version `a036ecb38d483bdc7bbb942d7c081e00b9931625`. Vikas directed the existing article workflow and length standards, including for the three prompts carrying a 600-word note. All thirteen drafts are Ready for Review in the [review index](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A2:D14). The existing review Docs now contain the selected keyword versions shown below. See the [baseline and revised introductions](dc-derm-keyword-comparison.md) and each check record for source evidence, verification, and unresolved matters.
 
 | Prompt | Article title | Main words | Local files |
