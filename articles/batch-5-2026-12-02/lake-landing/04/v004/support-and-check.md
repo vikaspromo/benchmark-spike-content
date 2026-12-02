@@ -35,6 +35,10 @@ The independent walkthrough verified the supported fee inquiry, consultation and
 
 The final main article contains 899 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ.
 
+## Batch Overlap Review
+
+Compared the exact v004 draft with the other seven Batch 5 drafts and the live practice site on December 2, 2026. The published page focuses on when to seek a consultation and what happens during it. The v004 draft adds a fee and insurance comparison, medication and testing costs, and an illustrative three-month budget. Prompt 01 gives a first-visit overview and 08 uses a similar comparison method for a different treatment. The HRT price question has a distinct purpose. The current consultation fee and inclusions remain Needs Information. [Menopause Consultation Appointments in Boerne, TX](https://lakelandingondemand.health/menopause-consultation-appointments-boerne-tx/)
+
 ## Customer Delivery
 
 Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/18D8uv9iYByBrG3ceHtcnDr3FeWgCi3yXQ4Hk6eQoTi8/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.

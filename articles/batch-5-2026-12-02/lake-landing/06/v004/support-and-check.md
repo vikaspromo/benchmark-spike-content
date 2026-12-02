@@ -33,6 +33,10 @@ Passed the independent factual and editorial walkthrough. Reopened the adult-int
 
 The final main article contains 885 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ.
 
+## Batch Overlap Review
+
+Compared the exact v004 draft with the other seven Batch 5 drafts and the live practice site on December 2, 2026. The published Spring Branch page covers preventive visits, chronic disease management, follow-up appointments and continuity, which overlap with the v004 draft’s central purpose. The v004 draft adds a home blood pressure log, a distinction between screening and monitoring, and instructions for getting results from another office and confirming who will follow up. Prompt 05 concentrates on which first visit to book. Consider adding the follow-up examples to the existing Spring Branch page before creating another broad primary care article. [Primary Care and Internal Medicine Appointments in Spring Branch, TX](https://lakelandingondemand.health/internal-medicine-appointments-spring-branch-tx/)
+
 ## Customer Delivery
 
 Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/1UogE6M3MqGyHZFN7ppfvuQIK7AdIFA7j_SB12-uVnbs/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.

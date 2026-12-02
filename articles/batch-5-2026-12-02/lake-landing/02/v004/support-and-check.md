@@ -47,6 +47,10 @@ Passed the independent factual and editorial walkthrough. Rechecked the prompt-c
 
 The final main article contains 900 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ.
 
+## Batch Overlap Review
+
+Compared the exact v004 draft with the other seven Batch 5 drafts and the live practice site on December 2, 2026. The published overview lists irregular cycles, hot flashes and general consultation options. The v004 draft gives a specific bleeding and spotting decision, including when to call sooner and how to describe what happened. Prompt 01 uses cycle history for a general consultation. Prompt 03 uses cycle history to interpret night waking and lab tests. A symptom-led bleeding and hot-flash guide is distinct from the general service overview. [Perimenopause Doctor in Spring Branch, TX](https://lakelandingondemand.health/perimenopause-doctor-spring-branch-tx/)
+
 ## Customer Delivery
 
 Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/1eRYenUQ_P4qav5G_7HaJ3dDQm0qZR2FSBzPvlWXr6CY/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.

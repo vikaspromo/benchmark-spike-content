@@ -38,6 +38,10 @@ Passed the independent factual and editorial walkthrough. Rechecked lines 7, 51 
 
 The final main article contains 890 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ.
 
+## Batch Overlap Review
+
+Compared the exact v004 draft with the other seven Batch 5 drafts and the live practice site on December 2, 2026. The published page already serves New Braunfels adults choosing and booking a first primary care visit and describes the evaluation and age-appropriate screenings. The v004 draft adds the choice between an intake, a preventive physical and a problem-focused visit, plus how to ask about combining reasons for a visit. Prompt 06 shares adult intake and screening context and develops follow-up over time. Consider integrating the booking choices into the existing New Braunfels page. [New Patient Internal Medicine in New Braunfels, TX](https://lakelandingondemand.health/new-patient-internal-medicine-new-braunfels-tx/)
+
 ## Customer Delivery
 
 Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/16P64J7EMSYKZFnQFBHl6RyOe4lvFo8LNQb-JJzrTGAY/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.

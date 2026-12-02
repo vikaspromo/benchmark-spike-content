@@ -42,6 +42,10 @@ The independent walkthrough confirmed standard 28-day tiers from NovoCare and Li
 
 The final main article contains 885 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ.
 
+## Batch Overlap Review
+
+Compared the exact v004 draft with the other seven Batch 5 drafts and the live practice site on December 2, 2026. The Spring Branch price comparison already discusses semaglutide, tirzepatide, dose, insurance and additional fees. The existing New Braunfels article also targets GLP-1 program and injection pricing. The v004 draft adds named manufacturer pharmacy rates by dose and device for four weekly injections. Prompt 08 shares starter versus refill prices, insurance and clinic fees, and uses those inputs to compare complete quotes. Recommend choosing an existing page to refresh with the medication figures and preserving the complete quote comparison as a distinct reader task. Clinic rates, products and billing remain Needs Information. [Weight Loss Injections Spring Branch, TX Pricing: Comparing Your Options](https://lakelandingondemand.health/weight-loss-injections-pricing-spring-branch/) [GLP-1 Weight Loss Program and Injection Pricing Near New Braunfels, TX](https://lakelandingondemand.health/glp-1-weight-loss-program-and-injection-pricing-near-new-braunfels-tx/)
+
 ## Customer Delivery
 
 Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/1pKd60nqNhDf6RBZxc0t_XCj7ZTUeTJErXgRLgIjakGU/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.

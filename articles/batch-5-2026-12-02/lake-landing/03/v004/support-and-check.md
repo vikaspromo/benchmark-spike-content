@@ -40,6 +40,10 @@ Passed the independent factual and editorial walkthrough. Rechecked the qualifie
 
 The final main article contains 901 body words and four FAQ answers. The count includes visible link text and the CTA, excludes headings and the FAQ, and treats hyphenated words and decimals as single words. The exact draft was visually checked in a local pageless preview with the template’s 20-point main heading, 12-point body and paragraph spacing. Arial substituted for Proxima Nova. The rendered preview preserves the heading hierarchy, link styling, CTA and FAQ.
 
+## Batch Overlap Review
+
+Compared the exact v004 draft with the other seven Batch 5 drafts and the live practice site on December 2, 2026. The published page serves the same market and includes sleep in a broader list of midlife symptoms. The v004 draft separates night sweats, gasping or suspected sleep apnea, and insomnia, then explains what a low estradiol result can establish and where to start. Prompt 01 also covers clinician choice and routine testing, while 02 covers hot flashes and bleeding. Keep the sleep pattern and choice of evaluation prominent if publishing separately from the general Canyon Lake hormone page. [Hormone Doctor in Canyon Lake, TX](https://lakelandingondemand.health/hormone-doctor-canyon-lake-tx/)
+
 ## Customer Delivery
 
 Delivered on December 2, 2026 in the [pageless Google Doc](https://docs.google.com/document/d/1sg4f5IXpk_9YJh9HSEgyabYeJUVb4GuaVnNkIz5BTV0/edit). Compared the live Doc with the evaluated v004 article and verified the exact title, article text, links, heading hierarchy, lists, and template font settings. Confirmed Alex Burgos and Peter Psillos have Commenter access and Vikas remains the owner. Sharing notifications were disabled.
