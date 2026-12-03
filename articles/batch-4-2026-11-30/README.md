@@ -8,7 +8,7 @@ The [reader’s-answer validation](dc-derm-readers-answer-validation.md) tests t
 
 The [rest-of-batch audit](dc-derm-readers-answer-batch-audit.md) records the local versions and decisions for the other nine SEO prompts.
 
-Thirteen article drafts from [Marta’s December 2026 assignments](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), in email order. Prompts 01–12 were updated in their existing Google review Docs on December 1, 2026. Prompt 13 was updated to v007 on December 2. All thirteen are Ready for Review. On December 3, the existing Docs moved to the [DC Derm Docs folder in Batch 5](https://drive.google.com/drive/folders/1OUjaUH-o8OQ_E4gV7EyEqAf0YZJucn1G) and their entries moved to [Batch 5 in the review index](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A10:E22).
+Thirteen article drafts from [Marta’s December 2026 assignments](https://mail.google.com/mail/u/?authuser=vikassood%40gmail.com#all/1a223f88df74ea65), in email order. Prompts 01–12 were updated in their existing Google review Docs on December 1, 2026. Prompt 13 was updated to v007 on December 2. All thirteen are Ready for Review. The existing Docs are in the [DC Derm Docs folder in Batch 4](https://drive.google.com/drive/folders/1OUjaUH-o8OQ_E4gV7EyEqAf0YZJucn1G) and their entries appear under [Batch 4 in the review index](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A11:E23).
 
 | Prompt | Article title | Main words | Local files |
 |---|---|---:|---|
