@@ -2,7 +2,7 @@
 
 ## Purpose and Scope
 
-Enable Vikas to fulfill Benchmark Medical Partners’ assigned long-form SEO and AEO writing work.
+Enable Vikas to fulfill Benchmark Medical Partners’ assigned long-form SEO and AEO articles and landing pages.
 
 The product starts with supplied article assignments and covers their research, drafting, evaluation, revision, and customer delivery. Alex’s keyword research, his third-party research tools and data workflows, and decisions about which articles to commission remain outside this version’s scope.
 

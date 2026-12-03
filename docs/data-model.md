@@ -18,13 +18,15 @@ In the production inputs for each new article, record whether a [dossier](#clien
 
 Identify an assignment by its original assignment reference, client and supplied prompt number. The prompt number remains fixed through revisions. [User Design](userdesign.md#assignment-delivery-and-tracking) defines how assignment identity appears in article filenames and the review index.
 
+The **assignment type** is the resolved label that selects the applicable [Writing Standards](writing-standards.md). Record one of `SEO`, `AEO` or `Landing Page` for new assignments. [Architecture](architecture.md#understand-the-assignment) defines how to resolve the label and how to handle earlier assignments.
+
 An **article version** identifies a retained draft or revision of one assignment. The **agent version** is the repository commit identifying the governing requirements actually used to produce that article version. The customer Doc URL identifies the shared review document, which can contain later article versions under [User Design’s revision experience](userdesign.md#review-revision-and-writing-feedback).
 
 Retain the article and one compact support-and-check record for each drafted version. If a required fact prevents drafting, retain the record for the assignment. Keep posted customer comments in the linked Google Doc. The record contains:
 
 - **Identity:** The original assignment reference, the exact article version checked when a draft exists and the customer Doc URL once the Doc exists.
 - **Article status:** The current status under the meanings below.
-- **Production inputs:** The agent version and exact references to any additional operator-approved production instructions used. If relevant production inputs were uncommitted, include their exact diff; the commit alone does not identify those inputs.
+- **Production inputs:** The assignment type, the agent version and exact references to any additional operator-approved production instructions used. If relevant production inputs were uncommitted, include their exact diff; the commit alone does not identify those inputs.
 - **Claim support:** The source evidence required by [Article Research Material](#article-research-material).
 - **Final checks:** The outcome and concise evidence for every applicable requirement, with the body-word count when a draft exists. For a failure, identify the affected requirement, the location when applicable and what would resolve it. Distinguish facts that prevent compliance from other failures, inapplicable requirements and checks that were unavailable or unverified.
 - **Unresolved issues:** Issues that still affect verification, revision or delivery. For a missing fact that prevents a compliant article, record the decision and evidence under [Architecture](architecture.md#research-and-resolve).

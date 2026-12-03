@@ -1,6 +1,13 @@
 # Writing Standards
 
-## Article Audience
+**Required reading before research and outlining.** Read the assignment type in the working brief. Read Shared Writing Rules and the assignment section listed below. Resolve a missing or conflicting type through [Architecture](architecture.md#understand-the-assignment) before research or drafting.
+
+| Assignment type | Read both sections |
+|---|---|
+| `SEO` or `AEO` | [Shared Writing Rules](#shared-writing-rules) and [SEO/AEO Articles](#seoaeo-articles) |
+| `Landing Page` | [Shared Writing Rules](#shared-writing-rules) and [Landing Pages](#landing-pages) |
+
+## Shared Writing Rules
 
 ### Target Reader
 
@@ -10,49 +17,23 @@ For patient-facing articles, address a capable adult making a personal health or
 
 Adapt the depth of explanation to the reader's likely knowledge and decision stage. Do not invent demographics, emotions, previous treatment experiences, or preferences. Simple language must still convey useful substance; do not reduce the article to a sequence of obvious tips.
 
-### Reader Priorities
-
-Prioritize information according to the reader's main question:
-
-- For a treatment comparison, explain the differences that affect the choice.
-- For a first-time treatment article, explain expected results, the treatment experience, and meaningful commitments or risks. Make the relevant sequence of consultation, treatment, recovery, and follow-up understandable using supported details. Distinguish general treatment expectations from the practice's confirmed process; describe consultation and treatment as occurring at the same visit only when confirmed. Include only the stages that help answer the article's question.
-- For a clinician-selection article, explain supported expertise and the practice's approach.
-
-Include other information only when it helps answer that main question.
-
-Answer the assigned question clearly, accurately and thoroughly. Explain what the reader can understand or decide from the evidence and where the practice’s service or clinicians fit. Put what the reader needs to confirm next to the first answer it affects. Give a way to check it when the evidence supports one. Use a concrete example when it helps a reader apply the answer, such as choosing an appointment or comparing itemized quotes.
-
-## Article Voice
-
-Write as an informed health and aesthetics writer explaining the assigned topic and the practice to the intended reader. Be warm, direct, and assured, with the depth appropriate to [Article Audience](#article-audience). Respect the reader's judgment; do not adopt the tone of a basic how-to script.
+### Clear Explanations
 
 Give concrete answers using supported treatment facts, practical expectations, and relevant differences. Explain how important details affect the result, experience, choice, or commitment when the evidence supports that connection. Do not replace an available answer with advice about what a good consultation should explain or what the reader should ask. Reserve consultation advice for individual suitability and treatment planning under [Medical Claims](#medical-claims).
 
 Integrate supported practice information into the explanation. Make the practice, clinician, treatment, or patient experience the subject of the sentence rather than routinely narrating what a website “says,” “lists,” or “describes.” Use relevant features to explain the topic instead of reciting equipment, credentials, or services. Preserve attribution and uncertainty under [Content Types](#content-types) and [Medical Claims](#medical-claims).
 
-Use conversational language, active voice, natural transitions, and real-world examples when appropriate. Develop the answer across sections of the main article: a later passage must add information, apply an earlier point to a different situation, or supply a necessary qualification. Combine passages that make the same point without developing it. Remove closing statements that merely announce the value of the preceding explanation. State necessary qualifications beside the affected claim; do not follow a clear limitation with another generic warning that adds no information.
+Use conversational language, active voice, natural transitions, and real-world examples when appropriate. Develop the answer across sections of the body: a later passage must add information, apply an earlier point to a different situation, or supply a necessary qualification. Combine passages that make the same point without developing it. Remove closing statements that merely announce the value of the preceding explanation. State necessary qualifications beside the affected claim; do not follow a clear limitation with another generic warning that adds no information.
 
-Create warmth through attention to the reader's concerns and specific explanations. Avoid stock enthusiasm, inflated praise, a sales-script tone, repetitive wording, keyword stuffing, generic AI phrases, unnecessary technical language, long walls of text, excessive keyword bolding, and introductions that immediately start selling. Avoid generic phrases such as "In today's fast-paced world," "When it comes to," "Unlock the secrets," "Delve into," and "Game-changing." Develop original explanations from source facts rather than copying or rewriting published prose. Use quotations under [Content Types](#content-types).
+Develop a warm, direct, and assured voice suited to the reader’s knowledge and decision stage. Create warmth through attention to the reader's concerns and specific explanations. Avoid stock enthusiasm, inflated praise, a sales-script tone, repetitive wording, keyword stuffing, generic AI phrases, unnecessary technical language, long walls of text, excessive keyword bolding, and introductions that immediately start selling. Avoid generic phrases such as "In today's fast-paced world," "When it comes to," "Unlock the secrets," "Delve into," and "Game-changing." Develop original explanations from source facts rather than copying or rewriting published prose. Use quotations under [Content Types](#content-types).
 
-## Article Structure
-
-### Body Word Count
-
-The **main article** is the content before the appended [FAQ](#faq). Count the introduction, paragraphs, bullets and closing call to action. Exclude the title, headings and document comments.
-
-For the initial workload, aim for 1,150–1,250 substantive body words in the first complete draft. For later assignments, use the supplied drafting target when available. The final main article must stay within 1,250 body words. A shorter article can pass when it answers the assignment thoroughly with useful practice detail and necessary qualifications. Use the length needed to develop the answer. [Engineering](engineering.md#word-count-and-presentation) defines how to verify length and coverage.
-
-### Opening
-
-Give the reader a direct starting answer to the assigned question in the introduction. Start a new paragraph when shifting to the practice’s relevant service, clinician or approach, and include the relevant location naturally.
+### Headings and Keywords
 
 Use the primary keyword or a natural variation within the first 100 words. If the final sentence of the introduction falls within that limit, put the phrase there. For a longer introduction, also give the main topic phrase in its final sentence. In the final sentence, bold only the phrase.
 
-### Section Focus
+Use descriptive, specific, reader-focused headings that answer relevant questions. Organize the body into logical H2 sections. Use a clear H1/H2/H3 hierarchy as needed; H3s are conditional on improving organization or answering reader questions. Do not require every heading level.
 
-Use descriptive, specific, reader-focused headings that answer relevant questions. Organize the main article into logical H2 sections. Use a clear H1/H2/H3 hierarchy as needed; H3s are conditional on improving organization or answering reader questions. Do not require every heading level.
-
-Use the primary keyword or a natural variation in at least one relevant H2. Use supporting keywords or natural variations where the article gives substantive answers to the questions they represent. Repeat a phrase when it helps the reader follow the answer.
+Use the primary keyword or a natural variation in at least one relevant H2. Use supporting keywords or natural variations where the draft gives substantive answers to the questions they represent. Repeat a phrase when it helps the reader follow the answer.
 
 Each section must answer the question or cover the subject stated in its heading and add distinct reader value. Every paragraph, bullet, and example must develop that answer through explanation, evidence, a relevant distinction, or a necessary qualification. Organize treatment details by the question they answer: appointment steps explain the visit, onset and duration explain results, and aftercare explains recovery. Choose headings and groupings suited to the article; these distinctions do not require separate sections or a fixed outline. Move useful material to the section it answers, combine overlapping sections, and remove tangents and repetition. Place necessary medical qualifications and safety advice beside the information they qualify under the relevant heading.
 
@@ -62,27 +43,9 @@ Keep paragraphs short. Most body paragraphs must contain one or two sentences. L
 
 Use bullets when parallel items are easier to scan or compare than prose, such as treatment options, preparation steps, risks, or package coverage. Use connected prose for explanations that depend on sequence or cause and effect. Keep each item's necessary qualifications with that item.
 
-### Links
-
-Include two to four internal content links, with two for a 300-word article and four for an article of 600 or more words. The initial workload therefore requires four internal content links. The call-to-action link does not count toward that total. Prioritize the main service page, related service pages, and relevant educational articles. Main services are the treatments or services central to the assignment’s question. Link each main service on its first mention in the article’s prose or lists to the practice’s most relevant service or treatment overview page, when one exists. Do not link to the same internal destination twice.
-
-Clinician, contact, and booking pages are also useful internal destinations where relevant. Choose links for reader usefulness rather than inserting unrelated destinations to meet the count.
-
-Include one or two external links when appropriate. Prefer authoritative sources such as the American Academy of Dermatology, Mayo Clinic, NIH, CDC, FDA, and the American Society of Plastic Surgeons. Other authoritative sources may be used. Do not link to direct competitors or directories such as Wikipedia.
-
-### Call to Action
-
-Close the main article with a clear, customized invitation and a scheduling link and/or phone number. Direct the reader toward an appropriate consultation or booking pathway. Do not invent procedure associations or consultation terms to make the invitation more specific.
-
-### FAQ
-
-Append a section headed “Frequently Asked Questions” to every blog and page, after the main article’s closing call to action. Include three or four questions the target reader is likely to ask, chosen primarily to recap the main article’s most important answers. Phrase questions about results around realistic expectations; use an absolute outcome as the question’s premise only when it addresses a likely reader misconception. A recap provides direct access to a key answer and may repeat information from the main article. Include an additional question only when it belongs within the assignment.
-
-Use general treatment questions, practice-specific questions, or both, according to reader usefulness. Make each answer independently understandable and as concise as its question permits, with practice and location details included naturally where relevant. Keep answers factually supported and preserve necessary qualifications. The FAQ is additional to the main article’s word allowance and has no separate word target.
-
 ### Style Conventions
 
-Follow AP Style for spelling, grammar, punctuation, capitalization, and usage, subject to BMP's conventions below. [Article Audience](#article-audience) and [Article Voice](#article-voice) govern the article's audience, tone, depth, and explanations.
+Follow AP Style for spelling, grammar, punctuation, capitalization, and usage, subject to BMP's conventions below. Use the selected assignment section for voice and coverage.
 
 - Spell out numbers one through nine; use numerals for 10 and above.
 - Use BMP's custom state abbreviations when appropriate, such as MD, VA, and DC.
@@ -95,8 +58,6 @@ Follow AP Style for spelling, grammar, punctuation, capitalization, and usage, s
 - Use AP headline-style capitalization for headings.
 - Spell business names correctly and preserve practice terminology.
 - Use clinician as the general term for a person providing or overseeing clinical care. Preserve specific professional titles and credentials when relevant.
-
-## Practice-Specific Content
 
 ### Customization
 
@@ -133,3 +94,65 @@ Support each medical claim with either a link to a reputable independent medical
 Check claims from both sources before using them. Remove guarantees, misleading promises, unsupported statistics, and claims that treatment is risk-free. If the evidence leaves a claim doubtful, omit it. Use qualifications only when they accurately reflect the evidence.
 
 Answer general treatment questions directly. Refer the reader to a clinician for individual suitability and treatment planning. Include safety advice when relevant to the article’s question; do not add unrelated warnings or repeatedly substitute “ask your clinician” for an available answer.
+
+### Body Word Count
+
+Count the introduction, body paragraphs, bullets and call to action. Exclude the title, headings, document comments and FAQ. [Engineering](engineering.md#word-count-and-presentation) defines how to verify length and coverage.
+
+### Call to Action and FAQ
+
+Close the body with a clear, customized invitation and a verified scheduling link and/or phone number. Direct the reader toward an appropriate consultation or booking pathway. Use confirmed procedure associations and consultation terms.
+
+Append a section headed “Frequently Asked Questions” after the call to action. Include three or four questions the target reader is likely to ask. Choose questions primarily to recap the body’s most important answers. A recap provides direct access to a key answer and may repeat information from the body. Include an additional question only when it belongs within the assignment.
+
+Make each answer independently understandable and as concise as its question permits. Include practice and location details naturally where relevant. Choose general treatment questions, practice-specific questions, or both according to reader usefulness. Phrase results questions around realistic expectations. Use an absolute outcome as a premise only when it addresses a likely misconception. Support answers with evidence and preserve necessary qualifications.
+
+### Internal Links
+
+Include two to four internal content links, with two for a 300-word piece and four for a piece of 600 or more words. Count the call-to-action link separately. Prioritize the main service page, related service pages, and relevant educational articles. Main services are the treatments or services central to the assignment. Link each main service on its first mention in the prose or lists to the practice’s most relevant service or treatment overview page, when one exists. If that destination is the page being drafted, skip that link and choose other useful destinations under the same link-count rule. Use each internal destination at most once.
+
+Clinician, contact, and booking pages are also useful internal destinations where relevant. Choose links for reader usefulness rather than inserting unrelated destinations to meet the count.
+
+### External Links
+
+Include one or two external links when appropriate. Prefer authoritative sources such as the American Academy of Dermatology, Mayo Clinic, NIH, CDC, FDA, and the American Society of Plastic Surgeons. Other authoritative sources may be used. Exclude direct competitors and directories such as Wikipedia.
+
+## SEO/AEO Articles
+
+### Reader Priorities
+
+Prioritize information according to the reader's main question:
+
+- For a treatment comparison, explain the differences that affect the choice.
+- For a first-time treatment article, explain expected results, the treatment experience, and meaningful commitments or risks. Make the relevant sequence of consultation, treatment, recovery, and follow-up understandable using supported details. Distinguish general treatment expectations from the practice's confirmed process; describe consultation and treatment as occurring at the same visit only when confirmed. Include only the stages that help answer the article's question.
+- For a clinician-selection article, explain supported expertise and the practice's approach.
+
+Include other information only when it helps answer that main question.
+
+Answer the assigned question clearly, accurately and thoroughly. Explain what the reader can understand or decide from the evidence and where the practice’s service or clinicians fit. Put what the reader needs to confirm next to the first answer it affects. Give a way to check it when the evidence supports one. Use a concrete example when it helps a reader apply the answer, such as choosing an appointment or comparing itemized quotes.
+
+Write as an informed health and aesthetics writer explaining the assigned topic and the practice to the intended reader. Be warm, direct, and assured, with the depth appropriate to [Target Reader](#target-reader). Respect the reader's judgment; do not adopt the tone of a basic how-to script.
+
+### Article Length
+
+Aim for 1,150–1,250 substantive body words in the first complete draft. Use this target for SEO and AEO assignments regardless of the word count printed in the assignment. The final main article must stay within 1,250 body words. A shorter article can pass when it answers the assignment thoroughly with useful practice detail and necessary qualifications. Use the length needed to develop the answer. [Engineering](engineering.md#word-count-and-presentation) defines how to verify length and coverage.
+
+### Opening
+
+Give the reader a direct starting answer to the assigned question in the introduction. Start a new paragraph when shifting to the practice’s relevant service, clinician or approach, and include the relevant location naturally.
+
+## Landing Pages
+
+### Practice Voice
+
+Write as the practice. Describe the services, clinicians, treatment choices and patient experience from the practice’s perspective. Use “we” and “our” where natural. Use verified details about the practice’s approach, expertise and technology to help patients understand their options and decide whether to book. Keep the page useful over time. Avoid launch language, temporary promotions and date-dependent claims.
+
+### Service Overview
+
+Open with the service the practice provides, the relevant location and what a prospective patient can learn or decide.
+
+Explain what the service is, how it works, what it may help with, who may be a candidate, and what patients can expect. Cover each relevant treatment option the practice offers when the assignment covers a group of services or conditions. Distinguish general treatment facts from the practice’s confirmed services and process.
+
+### Landing Page Length
+
+The drafting target for every landing page is 600 body words. Count words under [Body Word Count](#body-word-count).

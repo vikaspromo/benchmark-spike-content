@@ -18,10 +18,12 @@ Use [Data Model’s support-and-check record and assessment distinctions](data-m
 
 ### Editorial Assessment and Repair
 
-Read every sentence, bullet and example in its paragraph, section and article context. Use the established [target reader](writing-standards.md#target-reader) and the article’s [reader priorities](writing-standards.md#reader-priorities), [voice](writing-standards.md#article-voice) and [section focus](writing-standards.md#section-focus).
+Verify the recorded assignment type against the original assignment or recorded operator decision. Use the required [Writing Standards](writing-standards.md) sections for that type. Record a failure if the type cannot be verified or the draft follows the wrong rules. Read every sentence, bullet and example in context using the established [target reader](writing-standards.md#target-reader).
 
-- **Keyword use.** Check the choices against the [working brief](architecture.md#understand-the-assignment) and the exact draft. Check primary keyword placement and formatting against [Opening](writing-standards.md#opening) and [Section Focus](writing-standards.md#section-focus). For each supporting keyword, record the exact wording or natural variation used and its location in the final article. A natural variation preserves the meaning of the supporting keyword, including details that matter to the answer. If wording can be improved within an existing passage, identify that passage and the proposed edit. If the draft leaves a required question unanswered, assess it under the reader’s-answer check.
-- **Reader’s answer.** For each main question in the assignment, verify that the draft gives the most direct, useful answer the available evidence supports. If the research supports a more direct answer, revise the passage, including passages that only tell the reader what to ask. If stronger evidence does not apply, record why.
+- **Keyword use.** Check the choices against the [working brief](architecture.md#understand-the-assignment) and the exact draft. Check keyword placement and formatting against the shared [Headings and Keywords](writing-standards.md#headings-and-keywords) rules. For each supporting keyword, record the exact wording or natural variation used and its location in the final article. A natural variation preserves the meaning of the supporting keyword, including details that matter to the answer. If wording can be improved within an existing passage, identify that passage and the proposed edit. If the draft leaves a required question unanswered, assess it under the coverage check for the recorded assignment type.
+- **Reader’s answer for SEO and AEO.** For each main question in the assignment, verify that the draft gives the most direct, useful answer the available evidence supports. If the research supports a more direct answer, revise the passage, including passages that only tell the reader what to ask. If stronger evidence does not apply, record why.
+
+- **Landing page coverage and voice.** Verify the service overview against the [Landing Pages](writing-standards.md#landing-pages) section. Check the practice’s perspective in the opening and service explanations, the coverage of the service and patient visit, and the evergreen wording.
 
 Check [Clinician Selection](writing-standards.md#clinician-selection) against the exact article and verify the evidence for each featured clinician’s relevance, credentials and attributed approach. Apply the [practice-substitution test](writing-standards.md#customization) by identifying content that would require substantive rewriting for another practice with the same services.
 
@@ -37,13 +39,13 @@ Verify [Readability](writing-standards.md#readability) through paragraph and sen
 
 Assess the [reading-level aim](writing-standards.md#readability) by identifying sentence structures, terms or missing explanations that affect what the intended reader can understand. Use the paragraph counts as supporting evidence.
 
-Proofread each evaluated version against Writing Standards, including its [Article Voice](writing-standards.md#article-voice), reader fit and [Style Conventions](writing-standards.md#style-conventions).
+Proofread each evaluated version against Writing Standards, including the applicable assignment voice, reader fit and [Style Conventions](writing-standards.md#style-conventions).
 
 ### Word Count and Presentation
 
-Measure body words for each evaluated version after editorial assessment and any corrections, using [Writing Standards’ Body Word Count](writing-standards.md#body-word-count) rule and counting scope. Record the count in the [assessment](data-model.md#assignments-and-article-status). If the final body falls below the drafting target, record why the shorter coverage is sufficient and identify evidence that it answers the assigned question thoroughly.
+Measure body words for each evaluated version after editorial assessment and any corrections, using [Writing Standards’ Body Word Count](writing-standards.md#body-word-count) rule and counting scope. Record the count in the [assessment](data-model.md#assignments-and-article-status). If the final body falls below the drafting target, record why the shorter coverage is sufficient and identify evidence that it meets the coverage required for the assignment type. If a landing page exceeds its drafting target, identify cuts that preserve required coverage or explain why the additional words are needed.
 
-Inspect a rendered local preview of each evaluated version against the applicable Writing Standards and [User Design presentation requirements](userdesign.md#article-content-and-writing-standards).
+Inspect a rendered local preview of each evaluated version against the applicable Writing Standards and [User Design presentation requirements](userdesign.md#article-content-and-writing-standards). Verify the shared [call to action and FAQ order](writing-standards.md#call-to-action-and-faq).
 
 ### Customer Delivery Verification
 
