@@ -2,7 +2,7 @@
 
 ## Identity and production inputs
 
-- Article version: v001, [article.md](article.md), SHA-256 `5dafc31ca4430be82325982201f9fbd7c4ca641f064186df56791df0d535613b`. Status: **Ready for Review**. Independent walkthrough and local rendered inspection passed. Customer Doc and review index delivery are deferred.
+- Article version: v001, [article.md](article.md), SHA-256 `5dafc31ca4430be82325982201f9fbd7c4ca641f064186df56791df0d535613b`. Status: **Ready for Review**. Independent walkthrough and local rendered inspection passed.
 - Assignment: Batch 5, DC Derm Docs position 19 of 22, counting assignment labels within the client block. Exact source line: `Landing Page | Sclerotherapy (600 words)`. Verified from [Marta’s December 2026 assignments](https://mail.google.com/mail/u/0/#all/1a223f88df74ea65). Agent version: `f7f3afdb87aa929741186bb9571c99d8a6542563`.
 - [Peter’s landing-page guidance](https://mail.google.com/mail/u/0/#all/1a2275625c04b34a) confirms the approximate length and asks for an evergreen, practice-voiced service anchor that explains how the treatment works, benefits, fit, visit expectations and the consultation pathway. The geographic term, service headings and FAQ serve the reader’s search and booking questions.
 - The [supplied Vein Treatment Clinic reference](https://www.veintreatmentclinic.com/conditions/spider-veins/sclerotherapy?tracking_type=b4utm&msclkid=3dcbcdebe30813548961a6e0e3ee2b50&campaignid=689155343&hsa_acc=150374440&hsa_cam=689155343&hsa_grp=1312819988707776&hsa_ad=&hsa_src=o&hsa_tgt=kwd-82053314343986&hsa_kw=sclerotherapy&hsa_mt=p&hsa_net=bing&hsa_ver=3&utm_source=bing&utm_medium=cpc&utm_campaign=Tier%201B%20MB%20%7C%20National%20Campaign%20%7C%20Broad%20Search%20l_c_c_p_p_o_n_m&utm_term=sclerotherapy&utm_content=%23SV6%20Sclerotherapy) describes injections for spider veins and some small varicose veins and suggests checking fit, discomfort, course and timing. Its treatment protocols, visit routes and provider claims are outside DC Derm Docs' evidence.
@@ -27,7 +27,6 @@
 
 - **Material overlap.** The [existing Sclerotherapy service page](https://dc-dermdocs.com/sclerotherapy-washington-dc/) serves the same broad service intent. This version adds leg-vein fit, how injections compare to a surface laser for very small vessels, what the injection appointment involves, recovery tradeoffs and qualified expectations for fading. Treat the close overlap as a publishing decision if both URLs are contemplated. The [Palisades spider-vein article](https://dc-dermdocs.com/spider-vein-treatments-in-palisades-washington-dc/) overlaps on leg spider veins and assessment but covers multiple approaches generally. Its mention of ablation is educational and does not establish a DC Derm Docs offering. The [cosmetic services roundup](https://dc-dermdocs.com/comprehensive-cosmetic-dermatology-services-with-a-doctors-care-in-dc/) overlaps on the injection benefit but gives no appointment or recovery detail.
 - Public sources leave the specific injected drug, general availability of named foam formulations or liquid treatment at this practice, testing arrangements for symptomatic veins, same-day treatment and current consultation fees unconfirmed. The article can answer the assignment using the available evidence.
-- Customer Google Doc template conformity and review index delivery are outside this task.
 
 ## Initial assessment and focused correction
 
@@ -45,4 +44,10 @@
 
 Independent review confirmed the foam treatment association, length of an injection visit, expected result and recovery windows, and the phone route. The recheck confirmed headline capitalization in the FAQs and the heading that distinguishes general education about varicose veins from the confirmed practice service. The linked forms index and its Patient Intake Form destination were checked. A direct public range request returned HTTP 206 with an application/pdf content type and a PDF 1.7 header. No form was submitted.
 
-Chromium rendered the exact SHA-256 above in a 12-point Arial local preview at 960 and 375 pixels. Visual inspection confirmed heading hierarchy, text and link wrapping, and the telephone invitation before the 3 FAQs. No horizontal overflow. Measured 600 body words and 19 of 21 prose paragraphs with one or two sentences. Live appointment inventory and customer Doc presentation were outside the local checks.
+Chromium rendered the exact SHA-256 above in a 12-point Arial local preview at 960 and 375 pixels. Visual inspection confirmed heading hierarchy, text and link wrapping, and the telephone invitation before the 3 FAQs. No horizontal overflow. Measured 600 body words and 19 of 21 prose paragraphs with one or two sentences. Live appointment inventory was outside the local checks.
+
+## Customer Delivery Verification
+
+- Delivered December 3, 2026 as the [customer Google Doc](https://docs.google.com/document/d/1hN1weoOJiHj0GRKLecGJdUAFv9Lihiawfo_C4RR8K5E/edit?usp=drivesdk) in the Batch 5 DC Derm Docs folder. Native readback matched all 34 paragraphs and headings, all 5 links, emphasis, the pageless template layout, template paragraph styles and 12-point Proxima Nova body text.
+- Verified Vikas as Owner and Alex, Peter, and Marta as Commenters. Sharing requests disabled Google email notifications. The source template remains private.
+- Verified [Review index row 28](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A28:E28) contains the exact assignment title as a blue, underlined link, the Landing Page label, and the wrapped overlap note linked to [Sclerotherapy](https://dc-dermdocs.com/sclerotherapy-washington-dc/).
