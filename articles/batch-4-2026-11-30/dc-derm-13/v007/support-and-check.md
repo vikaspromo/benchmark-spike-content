@@ -15,4 +15,4 @@ On December 2, 2026, the coordinator updated the [existing customer Doc](https:/
 
 The December 2 review index readback confirmed the exact assigned title linked to the existing Doc and the entry had a blank Status cell with the standard fill.
 
-On December 3, 2026, the existing Doc was returned to [Batch 4 in Drive](https://drive.google.com/drive/folders/1OUjaUH-o8OQ_E4gV7EyEqAf0YZJucn1G). Live readback verified the same Doc and title in [Batch 4, review index row 22](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A23:E23). Vikas is Owner. Alex, Peter and Marta are Commenters.
+On December 3, 2026, the existing Doc was returned to [Batch 4 in Drive](https://drive.google.com/drive/folders/1OUjaUH-o8OQ_E4gV7EyEqAf0YZJucn1G). Live readback verified the same Doc and title in [Batch 4, review index row 36](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A36:E36). Vikas is Owner. Alex, Peter and Marta are Commenters.
