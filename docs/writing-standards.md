@@ -149,9 +149,15 @@ Write as the practice. Describe the services, clinicians, treatment choices and 
 
 ### Service Overview
 
+Use a short page heading that names the service in plain language. Include the location in the heading when it helps identify the service.
+
 Open with the service the practice provides, the relevant location and what a prospective patient can learn or decide.
 
 Explain what the service is, how it works, what it may help with, who may be a candidate, and what patients can expect. Cover each relevant treatment option the practice offers when the assignment covers a group of services or conditions. Distinguish general treatment facts from the practice’s confirmed services and process.
+
+External links are optional on landing pages. Keep the evidence required by [Medical Claims](#medical-claims) in the [support-and-check record](data-model.md#assignments-and-article-status). When you include an external source in the copy, link the relevant words.
+
+Keep qualifications that affect treatment suitability, what patients can reasonably expect, or what they should do next. Put each qualification beside the claim it affects.
 
 ### Landing Page Length
 

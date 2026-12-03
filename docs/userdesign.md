@@ -6,13 +6,13 @@ The presentation, delivery and revision rules below apply to SEO articles, AEO a
 
 Present each article using text and links in a pageless Google Doc copied from [Blog Agent — Article Doc Template](https://docs.google.com/document/d/16J68VvFNHnmiE7MPop_gU0Xye-1tzMYwp_RdaedU3L0/edit). Match the template’s fonts, heading sizes, 12-point article body and spacing.
 
-Always start the doc with the exact title from the assignment.
+Start SEO and AEO Docs with the exact title from the assignment. Start landing-page Docs with the [service heading specified in Writing Standards](writing-standards.md#service-overview).
 
 ## Assignment Delivery and Tracking
 
 The system prepares and delivers assigned articles directly to Alex without requiring Vikas to review or approve individual articles. Give Alex Burgos (alex@bmpteam.com), Peter Psillos (peter@bmpteam.com), and Marta (marta@bmpteam.com) Commenter access to each article Doc, with sharing email notifications disabled. Commenter access permits comments and suggested edits while preventing direct text changes. Vikas retains Owner access. The reusable article template remains private.
 
-Keep the articles in a dedicated Benchmark folder on Vikas’s personal Google Drive, with a folder for each batch, client subfolders and one Google Doc per article. Each Doc’s filename includes the client name, assignment prompt number, article title and article version. [Data Model](data-model.md#assignments-and-article-status) defines assignment identity and production inputs.
+Keep the articles in a dedicated Benchmark folder on Vikas’s personal Google Drive, with a folder for each batch, client subfolders and one Google Doc per article. Each Doc’s filename includes the client name, assignment prompt number, exact assigned title and article version. [Data Model](data-model.md#assignments-and-article-status) defines assignment identity and production inputs.
 
 Use the same [review index](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit) across batches so Alex can bookmark it. The index contains one row per article delivered for review. Its columns, in order, are Batch, Client, Assignment, Draft article and Status. In Assignment, show the prompt number followed by the assignment type, separated by a space, a hyphen and a space. Use the recorded prompt number and assignment type, for example `Prompt 07 - SEO`, `Prompt 09 - AEO` or `Prompt 14 - Landing Page`. Draft article contains a blue, underlined link to its Doc. Use the exact assigned title as the link text and keep the standard fill for the Draft article cell. Increment Batch for each new batch and sort complete rows by Batch descending so the newest batch appears first.
 
