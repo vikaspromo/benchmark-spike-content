@@ -13,4 +13,6 @@
 
 On December 2, 2026, the coordinator updated the [existing customer Doc](https://docs.google.com/document/d/1Df4wRz99H_kdQYMQt_JcTRh4RIeAjlnHwLYNDXTGOTU/edit) in place and confirmed the v007 filename. Live readback matched all 32 paragraphs, their heading levels, three native bullets, all seven link targets, the primary keyword bold span and pageless mode. Vikas remains Owner and Alex and Peter remain Commenters. The prior pricing comment remains in the review history and is not an outstanding production requirement.
 
-The [review index](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A14:E14) still opens that Doc from the exact assigned title in D14. E1 is labeled Status and E14 is blank with the standard fill. The gray separator extends across column E. Readback confirmed the titles and links in columns A–D were unchanged.
+The December 2 review index readback confirmed the exact assigned title linked to the existing Doc and the entry had a blank Status cell with the standard fill.
+
+On December 3, 2026, the existing Doc moved to [Batch 5 in Drive](https://drive.google.com/drive/folders/1OUjaUH-o8OQ_E4gV7EyEqAf0YZJucn1G). Live readback verified the same Doc and title in [Batch 5, review index row 22](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A22:E22). Vikas is Owner. Alex, Peter and Marta are Commenters.

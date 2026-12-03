@@ -14,4 +14,6 @@ The coordinator checked the localized diff, exact title, structure, keyword plac
 
 ## Delivery
 
-Delivered **v006** in the [existing Google Doc](https://docs.google.com/document/d/1VmhlY-TD5pGU-yUtF7oBJmEPD55Ou4l35WWVUKakzcc/edit?usp=drivesdk) on December 1, 2026. Verified the [review index, row 11](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A11:D11) retains the original link. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. No open comments remain. Status is Ready for Review.
+Delivered **v006** in the [existing Google Doc](https://docs.google.com/document/d/1VmhlY-TD5pGU-yUtF7oBJmEPD55Ou4l35WWVUKakzcc/edit?usp=drivesdk) on December 1, 2026. Verified the filename, exact article text, headings, links, bolding, native lists where used, 12-point body text and pageless layout in the Google Docs API. Vikas is Owner and Alex and Peter are Commenters. No open comments remain. Status is Ready for Review.
+
+On December 3, 2026, the existing Doc moved to [Batch 5 in Drive](https://drive.google.com/drive/folders/1OUjaUH-o8OQ_E4gV7EyEqAf0YZJucn1G). Live readback verified the same Doc and title in [Batch 5, review index row 19](https://docs.google.com/spreadsheets/d/19pXjqiOHhgViaEOoUtpAzk22LcQqLMmfHFLVjaxbq8Y/edit?gid=301027282&range=A19:E19). Vikas is Owner. Alex, Peter and Marta are Commenters.
